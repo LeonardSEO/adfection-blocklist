@@ -1,9 +1,11 @@
 {
-  "candidate_count": 418,
+  "candidate_count": 442,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
     "specific-assets",
+    "dns:domain:www.volasim.com",
+    "measure:domain:www.volasim.com",
     "dns:domain:abelia.compute.herokuapp.com",
     "dns:domain:acacia.compute.herokuapp.com",
     "dns:domain:agave.compute.herokuapp.com",
@@ -65,70 +67,63 @@
     "dns:domain:shamrock.compute.herokuapp.com",
     "dns:domain:spruce.compute.herokuapp.com",
     "dns:domain:willow.compute.herokuapp.com",
-    "dns:domain:blog.mydsp.io",
-    "measure:domain:blog.mydsp.io",
-    "dns:domain:va02.ingress.herokuapp.com",
-    "measure:domain:va02.ingress.herokuapp.com",
-    "dns:domain:va03.ingress.herokuapp.com",
-    "measure:domain:va03.ingress.herokuapp.com",
     "dns:domain:auth.emag.bg",
     "dns:domain:edge.tenants.auth0.com",
+    "dns:domain:blog.mydsp.io",
+    "measure:domain:blog.mydsp.io",
     "dns:domain:guardian.auth0.com",
     "measure:domain:guardian.auth0.com",
     "dns:domain:webtask.auth0.com",
     "measure:domain:webtask.auth0.com",
-    "urlscan:domain:jobmarcher.com",
-    "dns:domain:jobmarcher.com",
-    "urlscan:domain:journeyjest.net",
-    "dns:domain:journeyjest.net",
-    "urlscan:domain:js.cookie-sync.xyz",
-    "dns:domain:js.cookie-sync.xyz",
-    "urlscan:domain:js.tracookiepixel.xyz",
-    "dns:domain:js.tracookiepixel.xyz",
-    "urlscan:domain:kartingrumble.com",
-    "dns:domain:kartingrumble.com",
-    "urlscan:domain:keyadapter.com",
-    "dns:domain:keyadapter.com",
-    "urlscan:domain:labyrinthextravagance.org",
-    "dns:domain:labyrinthextravagance.org",
-    "urlscan:domain:leafconfuse.net",
-    "dns:domain:leafconfuse.net",
-    "urlscan:domain:lessonhandle.com",
-    "dns:domain:lessonhandle.com",
-    "urlscan:domain:logger.controlium.net",
-    "dns:domain:logger.controlium.net",
-    "urlscan:domain:logger.powerium.net",
-    "dns:domain:logger.powerium.net",
-    "urlscan:domain:macrodrop.net",
-    "dns:domain:macrodrop.net",
-    "urlscan:domain:macromint.net",
-    "dns:domain:macromint.net",
-    "urlscan:domain:maturitygenesis.com",
-    "dns:domain:maturitygenesis.com",
-    "urlscan:domain:measurecabin.com",
-    "dns:domain:measurecabin.com",
-    "urlscan:domain:mtrtb.com",
-    "dns:domain:mtrtb.com",
-    "measure:domain:mtrtb.com",
-    "urlscan:domain:mushroompalm.com",
-    "dns:domain:mushroompalm.com",
-    "urlscan:domain:mydsp.io",
-    "dns:domain:mydsp.io",
-    "measure:domain:mydsp.io",
-    "urlscan:domain:myipinfo.io",
-    "dns:domain:myipinfo.io",
-    "measure:domain:myipinfo.io",
-    "urlscan:domain:myweb3id.io",
-    "dns:domain:myweb3id.io",
-    "urlscan:domain:noas.adtimizer.co",
-    "dns:domain:noas.adtimizer.co",
-    "urlscan:domain:noas.impchkdsp.com",
-    "dns:domain:noas.impchkdsp.com",
-    "urlscan:domain:noas.mtrtb.com",
-    "dns:domain:noas.mtrtb.com",
-    "urlscan:domain:noas.powerium.net",
-    "dns:domain:noas.powerium.net",
-    "measure:domain:remindmewhere.app"
+    "urlscan:domain:ppv2.mtrtb.com",
+    "dns:domain:ppv2.mtrtb.com",
+    "urlscan:domain:pqv2.mtrtb.com",
+    "dns:domain:pqv2.mtrtb.com",
+    "urlscan:domain:prawnbasket.com",
+    "dns:domain:prawnbasket.com",
+    "urlscan:domain:predictproper.com",
+    "dns:domain:predictproper.com",
+    "urlscan:domain:pressaviation.com",
+    "dns:domain:pressaviation.com",
+    "urlscan:domain:noas.trakking.co",
+    "dns:domain:noas.trakking.co",
+    "urlscan:domain:notableexam.org",
+    "dns:domain:notableexam.org",
+    "urlscan:domain:notionnowadays.com",
+    "dns:domain:notionnowadays.com",
+    "urlscan:domain:nutralove.co",
+    "dns:domain:nutralove.co",
+    "urlscan:domain:outdooutcome.com",
+    "dns:domain:outdooutcome.com",
+    "urlscan:domain:pagead.trustlayersdk.com",
+    "dns:domain:pagead.trustlayersdk.com",
+    "urlscan:domain:parkourbus.com",
+    "dns:domain:parkourbus.com",
+    "urlscan:domain:patternperiod.com",
+    "dns:domain:patternperiod.com",
+    "urlscan:domain:penslice.com",
+    "dns:domain:penslice.com",
+    "urlscan:domain:pepperdominate.com",
+    "dns:domain:pepperdominate.com",
+    "urlscan:domain:pickarest.com",
+    "dns:domain:pickarest.com",
+    "urlscan:domain:plasticbells.com",
+    "dns:domain:plasticbells.com",
+    "urlscan:domain:platc-tester.com",
+    "dns:domain:platc-tester.com",
+    "urlscan:domain:powerium.net",
+    "dns:domain:powerium.net",
+    "urlscan:domain:profligatecensure.com",
+    "dns:domain:profligatecensure.com",
+    "urlscan:domain:qa-noas.powerium.net",
+    "dns:domain:qa-noas.powerium.net",
+    "urlscan:domain:relevantech.com",
+    "dns:domain:relevantech.com",
+    "measure:domain:relevantech.com",
+    "urlscan:domain:remindmewhere.app",
+    "dns:domain:remindmewhere.app",
+    "urlscan:domain:rollstrech.com",
+    "dns:domain:rollstrech.com"
   ],
   "errors": [
     {
@@ -390,6 +385,194 @@
     {
       "error": "ValueError",
       "query": "measure:domain:edge.tenants.auth0.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:ppv2.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:ppv2.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:pqv2.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:pqv2.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:prawnbasket.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:prawnbasket.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:predictproper.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:predictproper.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:pressaviation.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:pressaviation.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:noas.trakking.co"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:noas.trakking.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:notableexam.org"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:notableexam.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:notionnowadays.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:notionnowadays.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:nutralove.co"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:nutralove.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:outdooutcome.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:outdooutcome.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:pagead.trustlayersdk.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:pagead.trustlayersdk.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:parkourbus.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:parkourbus.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:patternperiod.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:patternperiod.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:penslice.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:penslice.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:pepperdominate.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:pepperdominate.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:pickarest.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:pickarest.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:plasticbells.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:plasticbells.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:platc-tester.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:platc-tester.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:powerium.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:powerium.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:profligatecensure.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:profligatecensure.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:qa-noas.powerium.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:qa-noas.powerium.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:relevantech.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:remindmewhere.app"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:remindmewhere.app"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:rollstrech.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:rollstrech.com"
     },
     {
       "error": "OSError",
@@ -1769,38 +1952,6 @@
     },
     {
       "error": "OSError",
-      "query": "ct:domain:profligatecensure.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:profligatecensure.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:qa-noas.powerium.net"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:qa-noas.powerium.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:relevantech.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:remindmewhere.app"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:rollstrech.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:rollstrech.com"
-    },
-    {
-      "error": "OSError",
       "query": "ct:domain:romancedrum.com"
     },
     {
@@ -1946,158 +2097,6 @@
     {
       "error": "OSError",
       "query": "ct:domain:tekma-dmp.ai"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:ppv2.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:ppv2.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:pqv2.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:pqv2.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:prawnbasket.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:prawnbasket.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:predictproper.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:predictproper.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:pressaviation.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:pressaviation.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:noas.trakking.co"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:noas.trakking.co"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:notableexam.org"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:notableexam.org"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:notionnowadays.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:notionnowadays.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:nutralove.co"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:nutralove.co"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:outdooutcome.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:outdooutcome.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:pagead.trustlayersdk.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:pagead.trustlayersdk.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:parkourbus.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:parkourbus.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:patternperiod.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:patternperiod.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:penslice.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:penslice.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:pepperdominate.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:pepperdominate.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:pickarest.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:pickarest.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:plasticbells.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:plasticbells.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:platc-tester.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:platc-tester.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:powerium.net"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:powerium.net"
     }
   ],
   "limits": {
@@ -2106,10 +2105,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-11-27T16:42:58.541343+00:00",
-  "pending_tasks": 494,
+  "observed_at": "2026-11-28T15:35:20.569746+00:00",
+  "pending_tasks": 493,
   "providers": {
-    "at": "2026-11-27T15:43:14.257083+00:00",
+    "at": "2026-11-28T14:39:02.098308+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
@@ -2438,7 +2437,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-11-27T15:37:08.607118+00:00",
+    "generated_at": "2026-11-28T14:33:05.701815+00:00",
     "remaining_daily_allowance": {
       "retrieve": 10000,
       "search": 950
