@@ -1,11 +1,15 @@
 {
-  "candidate_count": 442,
+  "candidate_count": 456,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
     "specific-assets",
-    "dns:domain:www.volasim.com",
-    "measure:domain:www.volasim.com",
+    "dns:domain:ipinfo.myweb3id.io",
+    "dns:domain:1787646375424138-3100197338-119.mtrtb.com",
+    "dns:domain:va02.ingress.herokuapp.com",
+    "measure:domain:va02.ingress.herokuapp.com",
+    "dns:domain:va03.ingress.herokuapp.com",
+    "measure:domain:va03.ingress.herokuapp.com",
     "dns:domain:abelia.compute.herokuapp.com",
     "dns:domain:acacia.compute.herokuapp.com",
     "dns:domain:agave.compute.herokuapp.com",
@@ -69,63 +73,73 @@
     "dns:domain:willow.compute.herokuapp.com",
     "dns:domain:auth.emag.bg",
     "dns:domain:edge.tenants.auth0.com",
-    "dns:domain:blog.mydsp.io",
-    "measure:domain:blog.mydsp.io",
     "dns:domain:guardian.auth0.com",
     "measure:domain:guardian.auth0.com",
     "dns:domain:webtask.auth0.com",
     "measure:domain:webtask.auth0.com",
-    "urlscan:domain:ppv2.mtrtb.com",
-    "dns:domain:ppv2.mtrtb.com",
-    "urlscan:domain:pqv2.mtrtb.com",
-    "dns:domain:pqv2.mtrtb.com",
-    "urlscan:domain:prawnbasket.com",
-    "dns:domain:prawnbasket.com",
-    "urlscan:domain:predictproper.com",
-    "dns:domain:predictproper.com",
-    "urlscan:domain:pressaviation.com",
-    "dns:domain:pressaviation.com",
-    "urlscan:domain:noas.trakking.co",
-    "dns:domain:noas.trakking.co",
-    "urlscan:domain:notableexam.org",
-    "dns:domain:notableexam.org",
-    "urlscan:domain:notionnowadays.com",
-    "dns:domain:notionnowadays.com",
-    "urlscan:domain:nutralove.co",
-    "dns:domain:nutralove.co",
-    "urlscan:domain:outdooutcome.com",
-    "dns:domain:outdooutcome.com",
-    "urlscan:domain:pagead.trustlayersdk.com",
-    "dns:domain:pagead.trustlayersdk.com",
-    "urlscan:domain:parkourbus.com",
-    "dns:domain:parkourbus.com",
-    "urlscan:domain:patternperiod.com",
-    "dns:domain:patternperiod.com",
-    "urlscan:domain:penslice.com",
-    "dns:domain:penslice.com",
-    "urlscan:domain:pepperdominate.com",
-    "dns:domain:pepperdominate.com",
-    "urlscan:domain:pickarest.com",
-    "dns:domain:pickarest.com",
-    "urlscan:domain:plasticbells.com",
-    "dns:domain:plasticbells.com",
-    "urlscan:domain:platc-tester.com",
-    "dns:domain:platc-tester.com",
-    "urlscan:domain:powerium.net",
-    "dns:domain:powerium.net",
-    "urlscan:domain:profligatecensure.com",
-    "dns:domain:profligatecensure.com",
-    "urlscan:domain:qa-noas.powerium.net",
-    "dns:domain:qa-noas.powerium.net",
-    "urlscan:domain:relevantech.com",
-    "dns:domain:relevantech.com",
-    "measure:domain:relevantech.com",
-    "urlscan:domain:remindmewhere.app",
-    "dns:domain:remindmewhere.app",
-    "urlscan:domain:rollstrech.com",
-    "dns:domain:rollstrech.com"
+    "dns:domain:blog.mydsp.io",
+    "measure:domain:blog.mydsp.io",
+    "dns:domain:www.volasim.com",
+    "urlscan:domain:romancedrum.com",
+    "dns:domain:romancedrum.com",
+    "urlscan:domain:sacrificeprincipal.net",
+    "dns:domain:sacrificeprincipal.net",
+    "urlscan:domain:salmonpride.net",
+    "dns:domain:salmonpride.net",
+    "urlscan:domain:scoreparade.com",
+    "dns:domain:scoreparade.com",
+    "urlscan:domain:selectedpazzle.com",
+    "dns:domain:selectedpazzle.com",
+    "urlscan:domain:server-ngrok.tracookiepixel.xyz",
+    "dns:domain:server-ngrok.tracookiepixel.xyz",
+    "urlscan:domain:shareitwork.com",
+    "dns:domain:shareitwork.com",
+    "urlscan:domain:sharethere.net",
+    "dns:domain:sharethere.net",
+    "urlscan:domain:signifyslight.com",
+    "dns:domain:signifyslight.com",
+    "urlscan:domain:sincereaccertain.com",
+    "dns:domain:sincereaccertain.com",
+    "urlscan:domain:spongefruit.com",
+    "dns:domain:spongefruit.com",
+    "urlscan:domain:stablesurface.com",
+    "dns:domain:stablesurface.com",
+    "urlscan:domain:strangegarden.org",
+    "dns:domain:strangegarden.org",
+    "urlscan:domain:stylebrakedown.com",
+    "dns:domain:stylebrakedown.com",
+    "urlscan:domain:suggestutterly.com",
+    "dns:domain:suggestutterly.com",
+    "urlscan:domain:sun.cn.mtrtb.com",
+    "dns:domain:sun.cn.mtrtb.com",
+    "urlscan:domain:sunsetpotential.com",
+    "dns:domain:sunsetpotential.com",
+    "urlscan:domain:tacticscheap.net",
+    "dns:domain:tacticscheap.net",
+    "urlscan:domain:tekma-dmp.ai",
+    "dns:domain:tekma-dmp.ai",
+    "measure:domain:tekma-dmp.ai",
+    "urlscan:domain:tekma.adtimizer.co",
+    "dns:domain:tekma.adtimizer.co",
+    "urlscan:domain:tidalscreen.com",
+    "dns:domain:tidalscreen.com",
+    "urlscan:domain:tracker-eu.mtrtb.com",
+    "dns:domain:tracker-eu.mtrtb.com",
+    "urlscan:domain:tracker.mtrtb.com",
+    "dns:domain:tracker.mtrtb.com",
+    "urlscan:domain:tracookiepixel.xyz",
+    "dns:domain:tracookiepixel.xyz",
+    "measure:domain:remindmewhere.app"
   ],
   "errors": [
+    {
+      "error": "ValueError",
+      "query": "measure:domain:ipinfo.myweb3id.io"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:1787646375424138-3100197338-119.mtrtb.com"
+    },
     {
       "error": "ValueError",
       "query": "measure:domain:abelia.compute.herokuapp.com"
@@ -372,19 +386,203 @@
     },
     {
       "error": "ValueError",
-      "query": "measure:domain:ipinfo.myweb3id.io"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:1787646375424138-3100197338-119.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
       "query": "measure:domain:auth.emag.bg"
     },
     {
       "error": "ValueError",
       "query": "measure:domain:edge.tenants.auth0.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:www.volasim.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:romancedrum.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:romancedrum.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:sacrificeprincipal.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:sacrificeprincipal.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:salmonpride.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:salmonpride.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:scoreparade.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:scoreparade.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:selectedpazzle.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:selectedpazzle.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:server-ngrok.tracookiepixel.xyz"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:server-ngrok.tracookiepixel.xyz"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:shareitwork.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:shareitwork.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:sharethere.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:sharethere.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:signifyslight.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:signifyslight.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:sincereaccertain.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:sincereaccertain.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:spongefruit.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:spongefruit.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:stablesurface.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:stablesurface.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:strangegarden.org"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:strangegarden.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:stylebrakedown.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:stylebrakedown.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:suggestutterly.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:suggestutterly.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:sun.cn.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:sun.cn.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:sunsetpotential.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:sunsetpotential.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:tacticscheap.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:tacticscheap.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:tekma-dmp.ai"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:tekma.adtimizer.co"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:tekma.adtimizer.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:tidalscreen.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:tidalscreen.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:tracker-eu.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:tracker-eu.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:tracker.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:tracker.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:tracookiepixel.xyz"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:tracookiepixel.xyz"
     },
     {
       "error": "OSError",
@@ -561,10 +759,6 @@
     {
       "error": "OSError",
       "query": "ct:domain:remindmewhere.app"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:remindmewhere.app"
     },
     {
       "error": "OSError",
@@ -1780,46 +1974,6 @@
     },
     {
       "error": "OSError",
-      "query": "ct:domain:tekma.adtimizer.co"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:tekma.adtimizer.co"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:tidalscreen.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:tidalscreen.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:tracker-eu.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:tracker-eu.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:tracker.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:tracker.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:tracookiepixel.xyz"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:tracookiepixel.xyz"
-    },
-    {
-      "error": "OSError",
       "query": "ct:domain:tubeshape.com"
     },
     {
@@ -1949,154 +2103,6 @@
     {
       "error": "ValueError",
       "query": "measure:domain:ads-impressions.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:romancedrum.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:romancedrum.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:sacrificeprincipal.net"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:sacrificeprincipal.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:salmonpride.net"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:salmonpride.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:scoreparade.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:scoreparade.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:selectedpazzle.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:selectedpazzle.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:server-ngrok.tracookiepixel.xyz"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:server-ngrok.tracookiepixel.xyz"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:shareitwork.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:shareitwork.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:sharethere.net"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:sharethere.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:signifyslight.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:signifyslight.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:sincereaccertain.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:sincereaccertain.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:spongefruit.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:spongefruit.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:stablesurface.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:stablesurface.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:strangegarden.org"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:strangegarden.org"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:stylebrakedown.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:stylebrakedown.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:suggestutterly.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:suggestutterly.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:sun.cn.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:sun.cn.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:sunsetpotential.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:sunsetpotential.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:tacticscheap.net"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:tacticscheap.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:tekma-dmp.ai"
     }
   ],
   "limits": {
@@ -2105,10 +2111,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-11-28T15:35:20.569746+00:00",
+  "observed_at": "2026-11-29T15:36:38.231059+00:00",
   "pending_tasks": 493,
   "providers": {
-    "at": "2026-11-28T14:39:02.098308+00:00",
+    "at": "2026-11-29T14:40:58.539878+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
@@ -2437,7 +2443,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-11-28T14:33:05.701815+00:00",
+    "generated_at": "2026-11-29T14:34:56.425253+00:00",
     "remaining_daily_allowance": {
       "retrieve": 10000,
       "search": 950
