@@ -1,15 +1,13 @@
 {
-  "candidate_count": 456,
+  "candidate_count": 481,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
     "specific-assets",
+    "dns:domain:www.commonclever.com",
+    "measure:domain:www.commonclever.com",
     "dns:domain:ipinfo.myweb3id.io",
     "dns:domain:1787646375424138-3100197338-119.mtrtb.com",
-    "dns:domain:va02.ingress.herokuapp.com",
-    "measure:domain:va02.ingress.herokuapp.com",
-    "dns:domain:va03.ingress.herokuapp.com",
-    "measure:domain:va03.ingress.herokuapp.com",
     "dns:domain:abelia.compute.herokuapp.com",
     "dns:domain:acacia.compute.herokuapp.com",
     "dns:domain:agave.compute.herokuapp.com",
@@ -73,63 +71,73 @@
     "dns:domain:willow.compute.herokuapp.com",
     "dns:domain:auth.emag.bg",
     "dns:domain:edge.tenants.auth0.com",
+    "measure:domain:www.volasim.com",
+    "dns:domain:www.volasim.com",
     "dns:domain:guardian.auth0.com",
     "measure:domain:guardian.auth0.com",
     "dns:domain:webtask.auth0.com",
     "measure:domain:webtask.auth0.com",
     "dns:domain:blog.mydsp.io",
     "measure:domain:blog.mydsp.io",
-    "dns:domain:www.volasim.com",
-    "urlscan:domain:romancedrum.com",
-    "dns:domain:romancedrum.com",
-    "urlscan:domain:sacrificeprincipal.net",
-    "dns:domain:sacrificeprincipal.net",
-    "urlscan:domain:salmonpride.net",
-    "dns:domain:salmonpride.net",
-    "urlscan:domain:scoreparade.com",
-    "dns:domain:scoreparade.com",
-    "urlscan:domain:selectedpazzle.com",
-    "dns:domain:selectedpazzle.com",
-    "urlscan:domain:server-ngrok.tracookiepixel.xyz",
-    "dns:domain:server-ngrok.tracookiepixel.xyz",
-    "urlscan:domain:shareitwork.com",
-    "dns:domain:shareitwork.com",
-    "urlscan:domain:sharethere.net",
-    "dns:domain:sharethere.net",
-    "urlscan:domain:signifyslight.com",
-    "dns:domain:signifyslight.com",
-    "urlscan:domain:sincereaccertain.com",
-    "dns:domain:sincereaccertain.com",
-    "urlscan:domain:spongefruit.com",
-    "dns:domain:spongefruit.com",
-    "urlscan:domain:stablesurface.com",
-    "dns:domain:stablesurface.com",
-    "urlscan:domain:strangegarden.org",
-    "dns:domain:strangegarden.org",
-    "urlscan:domain:stylebrakedown.com",
-    "dns:domain:stylebrakedown.com",
-    "urlscan:domain:suggestutterly.com",
-    "dns:domain:suggestutterly.com",
-    "urlscan:domain:sun.cn.mtrtb.com",
-    "dns:domain:sun.cn.mtrtb.com",
-    "urlscan:domain:sunsetpotential.com",
-    "dns:domain:sunsetpotential.com",
-    "urlscan:domain:tacticscheap.net",
-    "dns:domain:tacticscheap.net",
-    "urlscan:domain:tekma-dmp.ai",
-    "dns:domain:tekma-dmp.ai",
-    "measure:domain:tekma-dmp.ai",
-    "urlscan:domain:tekma.adtimizer.co",
-    "dns:domain:tekma.adtimizer.co",
-    "urlscan:domain:tidalscreen.com",
-    "dns:domain:tidalscreen.com",
-    "urlscan:domain:tracker-eu.mtrtb.com",
-    "dns:domain:tracker-eu.mtrtb.com",
-    "urlscan:domain:tracker.mtrtb.com",
-    "dns:domain:tracker.mtrtb.com",
-    "urlscan:domain:tracookiepixel.xyz",
-    "dns:domain:tracookiepixel.xyz",
-    "measure:domain:remindmewhere.app"
+    "dns:domain:va02.ingress.herokuapp.com",
+    "measure:domain:va02.ingress.herokuapp.com",
+    "dns:domain:va03.ingress.herokuapp.com",
+    "measure:domain:va03.ingress.herokuapp.com",
+    "urlscan:domain:tubeshape.com",
+    "dns:domain:tubeshape.com",
+    "urlscan:domain:ultimatematter.info",
+    "dns:domain:ultimatematter.info",
+    "urlscan:domain:velvetpremier.com",
+    "dns:domain:velvetpremier.com",
+    "urlscan:domain:viewa.mtrtb.com",
+    "dns:domain:viewa.mtrtb.com",
+    "urlscan:domain:viewp.mtrtb.com",
+    "dns:domain:viewp.mtrtb.com",
+    "urlscan:domain:volasim.com",
+    "dns:domain:volasim.com",
+    "measure:domain:volasim.com",
+    "urlscan:domain:vpn.mtrtb.com",
+    "dns:domain:vpn.mtrtb.com",
+    "urlscan:domain:windomination.com",
+    "dns:domain:windomination.com",
+    "urlscan:domain:www.adtimizer.co",
+    "dns:domain:www.adtimizer.co",
+    "measure:domain:www.adtimizer.co",
+    "urlscan:domain:www.controlium.net",
+    "dns:domain:www.controlium.net",
+    "urlscan:domain:www.discover-tech.io",
+    "dns:domain:www.discover-tech.io",
+    "measure:domain:www.discover-tech.io",
+    "urlscan:domain:www.mtrtb.com",
+    "dns:domain:www.mtrtb.com",
+    "measure:domain:www.mtrtb.com",
+    "urlscan:domain:www.myipinfo.io",
+    "dns:domain:www.myipinfo.io",
+    "measure:domain:www.myipinfo.io",
+    "urlscan:domain:www.tracker.mtrtb.com",
+    "dns:domain:www.tracker.mtrtb.com",
+    "urlscan:domain:www.tracookiepixel.xyz",
+    "dns:domain:www.tracookiepixel.xyz",
+    "urlscan:domain:1790180408009733-8822372887-52.ppv2.mtrtb.com",
+    "dns:domain:1790180408009733-8822372887-52.ppv2.mtrtb.com",
+    "urlscan:domain:1790814041700313-3401190136-138.ppv2.mtrtb.com",
+    "dns:domain:1790814041700313-3401190136-138.ppv2.mtrtb.com",
+    "urlscan:domain:admin.mtrtb.com",
+    "dns:domain:admin.mtrtb.com",
+    "urlscan:domain:ads-impressions.com",
+    "dns:domain:ads-impressions.com",
+    "urlscan:domain:ads-monitor.xyz",
+    "dns:domain:ads-monitor.xyz",
+    "urlscan:domain:adtimizer.co",
+    "dns:domain:adtimizer.co",
+    "measure:domain:adtimizer.co",
+    "urlscan:domain:adv45.volasim.com",
+    "dns:domain:adv45.volasim.com",
+    "urlscan:domain:adv50.volasim.com",
+    "dns:domain:adv50.volasim.com",
+    "urlscan:domain:akedo.gg",
+    "dns:domain:akedo.gg",
+    "measure:domain:akedo.gg"
   ],
   "errors": [
     {
@@ -393,8 +401,168 @@
       "query": "measure:domain:edge.tenants.auth0.com"
     },
     {
+      "error": "OSError",
+      "query": "ct:domain:tubeshape.com"
+    },
+    {
       "error": "ValueError",
-      "query": "measure:domain:www.volasim.com"
+      "query": "measure:domain:tubeshape.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:ultimatematter.info"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:ultimatematter.info"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:velvetpremier.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:velvetpremier.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:viewa.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:viewa.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:viewp.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:viewp.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:volasim.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:vpn.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:vpn.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:windomination.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:windomination.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:www.adtimizer.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:www.controlium.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:www.controlium.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:www.discover-tech.io"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:www.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:www.myipinfo.io"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:www.tracker.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:www.tracker.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:www.tracookiepixel.xyz"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:www.tracookiepixel.xyz"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:1790180408009733-8822372887-52.ppv2.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:1790180408009733-8822372887-52.ppv2.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:1790814041700313-3401190136-138.ppv2.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:1790814041700313-3401190136-138.ppv2.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:admin.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:admin.mtrtb.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:ads-impressions.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:ads-impressions.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:ads-monitor.xyz"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:ads-monitor.xyz"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adtimizer.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adv45.volasim.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adv45.volasim.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adv50.volasim.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adv50.volasim.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:akedo.gg"
     },
     {
       "error": "OSError",
@@ -1794,38 +1962,6 @@
     },
     {
       "error": "OSError",
-      "query": "ct:domain:ads-monitor.xyz"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:ads-monitor.xyz"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:adtimizer.co"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:adv45.volasim.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:adv45.volasim.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:adv50.volasim.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:adv50.volasim.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:akedo.gg"
-    },
-    {
-      "error": "OSError",
       "query": "ct:domain:ambiguouscommerce.com"
     },
     {
@@ -1971,138 +2107,6 @@
     {
       "error": "ValueError",
       "query": "measure:domain:bronzemonth.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:tubeshape.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:tubeshape.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:ultimatematter.info"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:ultimatematter.info"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:velvetpremier.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:velvetpremier.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:viewa.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:viewa.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:viewp.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:viewp.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:volasim.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:vpn.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:vpn.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:windomination.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:windomination.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:www.adtimizer.co"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:www.controlium.net"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:www.controlium.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:www.discover-tech.io"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:www.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:www.myipinfo.io"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:www.tracker.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:www.tracker.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:www.tracookiepixel.xyz"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:www.tracookiepixel.xyz"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:1790180408009733-8822372887-52.ppv2.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:1790180408009733-8822372887-52.ppv2.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:1790814041700313-3401190136-138.ppv2.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:1790814041700313-3401190136-138.ppv2.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:admin.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:admin.mtrtb.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:ads-impressions.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:ads-impressions.com"
     }
   ],
   "limits": {
@@ -2111,10 +2115,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-11-29T15:36:38.231059+00:00",
-  "pending_tasks": 493,
+  "observed_at": "2026-11-30T19:18:53.672670+00:00",
+  "pending_tasks": 492,
   "providers": {
-    "at": "2026-11-29T14:40:58.539878+00:00",
+    "at": "2026-11-30T17:33:41.319105+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
@@ -2372,9 +2376,9 @@
       },
       {
         "action": "search",
-        "error": null,
+        "error": "TimeoutError",
         "provider": "urlscan",
-        "status": 200
+        "status": 0
       },
       {
         "action": "search",
@@ -2443,7 +2447,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-11-29T14:34:56.425253+00:00",
+    "generated_at": "2026-11-30T17:27:32.904101+00:00",
     "remaining_daily_allowance": {
       "retrieve": 10000,
       "search": 950
