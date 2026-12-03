@@ -15,7 +15,7 @@ import sys
 import time
 import urllib.parse
 
-from research import ROOT, read_json, write_json, utcnow, timestamp, DOMAIN_RE
+from research import retry_ready, ROOT, read_json, write_json, utcnow, timestamp, DOMAIN_RE
 from probe import public_ip, resolve_public, dial, timeout
 
 PROJECTS = ('adfection', 'pegasus')
@@ -29,6 +29,13 @@ SHA = re.compile(r'[a-f0-9]{64}')
 def search_url(query, size=100):
     return 'https://urlscan.io/api/v1/search/?' + urllib.parse.urlencode(
         {'q': 'task.visibility:public AND date:>now-7d AND (' + query + ')', 'size': min(size, 100)})
+
+
+def cached_urlscan(snapshot, url, at):
+    row = snapshot.get('responses', {}).get(url)
+    if row and 0 <= (timestamp(at) - timestamp(row['fetched_at'])).total_seconds() <= 7 * 86400:
+        return row
+    return None
 
 
 def provider_url(provider, kind, value):
@@ -119,13 +126,55 @@ def api_call(provider, url, seconds):
         return {'status': 0, 'error': 'provider-failure', 'headers': {}}
 
 
+def queue_searches(registry, snapshot, at):
+    queued = []
+    for row in registry['queue']:
+        if 'urlscan' not in row['tasks']:
+            continue
+        item = registry['indicators'][row['target']]
+        if (item['type'] != 'domain' or item['status'] not in ('historical', 'accepted')
+                or not DOMAIN_RE.fullmatch(item['value']) or not retry_ready(item, 'urlscan', at)):
+            continue
+        host = item['value']
+        url = search_url('page.domain:' + host)
+        if not cached_urlscan(snapshot, url, at):
+            queued.append((item.get('last_attempts', {}).get('urlscan', ''), host, url))
+    return {url: {'url': url, 'anchor': host, 'from_queue': True}
+            for _, host, url in sorted(queued)}
+
+
+def reserve_urlscan(daily, project, primary, backlog):
+    reservation = 'urlscan:' + project
+    first = reservation not in daily['reserved']
+    reservations = daily.setdefault('urlscan_searches', {})
+    # Legacy ledgers counted the daily rotation but did not store query URLs.
+    # Treat the whole rotation as spent when this is a same-day deployment.
+    reserved = reservations.setdefault(project, [] if first else [entry['url'] for entry in primary[:40]])
+    room = max(0, min(40 - len(reserved), LIMITS['search'] - daily['search']))
+    rotation = [backlog.get(entry['url'], entry) for entry in primary[:room]] if first else []
+    used = {*reserved, *(entry['url'] for entry in rotation)}
+    queued = [entry for url, entry in backlog.items() if url not in used]
+    searches = queued[:room - len(rotation)] + rotation
+    reserved.extend(entry['url'] for entry in searches)
+    retrieve = min(100, LIMITS['retrieve'] - daily['retrieve']) if first else 0
+    daily['search'] += len(searches)
+    daily['retrieve'] += retrieve
+    if first:
+        daily['reserved'].append(reservation)
+    return searches, {'search': len(searches), 'retrieve': retrieve}
+
+
 def prepare(state, inputs, enabled, at, run_id, snapshots):
     """Reserve before issuing requests; interrupted runs never refund credits."""
     from refresh import select_seeds
     day = timestamp(at).date().isoformat()
     month = day[:7]
     state = copy.deepcopy(state)
-    daily = state.setdefault('days', {}).setdefault(day, {'search': 0, 'retrieve': 0, 'censys': 0, 'reserved': []})
+    days = state.setdefault('days', {})
+    for old_day, counters in days.items():
+        if old_day != day:
+            counters.pop('urlscan_searches', None)
+    daily = days.setdefault(day, {'search': 0, 'retrieve': 0, 'censys': 0, 'reserved': []})
     monthly = state.setdefault('months', {}).setdefault(month, {'censys': 0})
     plan = {'version': 1, 'run_id': run_id, 'at': at, 'projects': {}, 'snapshots': snapshots}
     used_assets = {entry['url'] for snap in snapshots.values() for entry in snap.get('censys', [])
@@ -133,18 +182,21 @@ def prepare(state, inputs, enabled, at, run_id, snapshots):
     for project in PROJECTS:
         registry, policy = inputs[project]
         spec = {'searches': [], 'censys': [], 'censys_refs': [], 'limits': {'search': 0, 'retrieve': 0}, 'disabled': []}
-        if enabled['urlscan'] and 'urlscan:'+project not in daily['reserved']:
-            seeds = [r['value'] for r in registry['indicators'].values() if r['type']=='domain' and r['status'] in ('historical','accepted')]
-            spec['searches'] = [{'url': search_url('page.domain:'+seed), 'anchor': seed}
-                                for seed in select_seeds(seeds, timestamp(at).date())]
-            spec['searches'] += [{'url': search_url('filename:"'+path.rsplit('/',1)[-1]+'"',20), 'asset': path}
-                                 for path in policy.get('asset_paths', [])]
-            spec['searches'] = spec['searches'][:min(40, LIMITS['search']-daily['search'])]
-            spec['limits'] = {'search': len(spec['searches']), 'retrieve': min(100, LIMITS['retrieve']-daily['retrieve'])}
-            for name in ('search', 'retrieve'): daily[name] += spec['limits'][name]
-            daily['reserved'].append('urlscan:'+project)
+        if enabled['urlscan']:
+            seeds = [r['value'] for r in registry['indicators'].values()
+                     if r['type'] == 'domain' and r['status'] in ('historical', 'accepted')]
+            primary = [{'url': search_url('page.domain:' + seed), 'anchor': seed}
+                       for seed in select_seeds(seeds, timestamp(at).date())
+                       if retry_ready(registry['indicators']['domain:' + seed], 'urlscan', at)]
+            primary += [{'url': search_url('filename:"' + path.rsplit('/', 1)[-1] + '"', 20), 'asset': path}
+                        for path in policy.get('asset_paths', [])]
+            primary = list({entry['url']: entry for entry in primary}.values())
+            backlog = queue_searches(registry, snapshots.get(project, {}), at)
+            spec['searches'], spec['limits'] = reserve_urlscan(daily, project, primary, backlog)
+            if not spec['searches']:
+                spec['disabled'].append('urlscan:no-pending-queries-or-budget-reserved')
         else:
-            spec['disabled'].append('urlscan:missing-secret-or-already-reserved')
+            spec['disabled'].append('urlscan:missing-secret')
         if enabled['censys'] and 'censys:'+project not in daily['reserved'] and daily['censys']<2 and monthly['censys']<100:
             assets = []
             for item in registry['indicators'].values():
@@ -250,19 +302,37 @@ def collect(plan, attempt=1, call=api_call, clock=time.monotonic, sleep=time.sle
                 values=[row['remaining'] for window,row in quota.get('limits',{}).get(action,{}).items()
                         if window=='day' and isinstance(row,dict) and isinstance(row.get('remaining'),int)]
                 if values: available[action]=min(values)
+    queued_urlscan = {}
     for project in PROJECTS:
         spec=plan['projects'][project]
+        queued = {'reserved': sum(bool(row.get('from_queue')) for row in spec['searches']), 'cached': 0}
+        queued_urlscan[project] = queued
         snap=snapshots.setdefault(project,{'version':1,'responses':{},'censys':[]})
         snap['generated_at']=plan['at']; snap['disabled']=spec['disabled']
         # Reuse only recent public sanitized data, never a raw provider response.
         snap['responses']={url:row for url,row in snap.get('responses',{}).items()
                            if 0<=(timestamp(plan['at'])-timestamp(row['fetched_at'])).total_seconds()<=7*86400}
+        failures = {url: row for url, row in snap.get('search_failures', {}).items()
+                    if 0 <= (timestamp(plan['at']) - timestamp(row['at'])).total_seconds() <= 7 * 86400}
+        snap['search_failures'] = failures
         retrieved=0
         for search in spec['searches']:
-            url=search['url']; data=request('urlscan','search',url)
-            if data is None: continue
+            url = search['url']
+            before = len(events)
+            data = request('urlscan', 'search', url)
+            if not isinstance(data, dict):
+                if len(events) > before and 'urlscan' not in blocked:
+                    status = events[-1]['status']
+                    if status == 200:
+                        events[-1]['error'] = 'invalid-search-response'
+                    if 'anchor' in search:
+                        failures[url] = {'at': utcnow(), 'status': status if status != 200 else 0}
+                continue
+            failures.pop(url, None)
             clean=public_search(data)
             snap['responses'][url]={'fetched_at':utcnow(),'body':clean}
+            if search.get('from_queue'):
+                queued['cached'] += 1
             if 'asset' not in search: continue
             for row in clean['results']:
                 uid=row.get('_id','')
@@ -287,8 +357,8 @@ def collect(plan, attempt=1, call=api_call, clock=time.monotonic, sleep=time.sle
     for project,spec in plan['projects'].items():
         own={row['url'] for row in snapshots[project].get('censys',[])}
         snapshots[project]['censys'].extend(shared[url] for url in spec.get('censys_refs',[]) if url in shared and url not in own)
-    report={'status':('skipped' if not events else 'partial' if deferred or blocked or any(e['status']!=200 for e in events) else 'completed'),
-            'at':utcnow(),'calls':counters,'events':events,'blocked':blocked,'remaining_daily_allowance':available,'deferred':deferred}
+    report={'status':('skipped' if not events else 'partial' if deferred or blocked or any(e['status'] != 200 or e['error'] for e in events) else 'completed'),
+            'at':utcnow(),'calls':counters,'events':events,'blocked':blocked,'remaining_daily_allowance':available,'deferred':deferred,'queued_urlscan':queued_urlscan}
     for snapshot in snapshots.values():
         snapshot['provider_report']=report
         # The public consumer transport accepts at most 4 MiB; retain newest data within 3 MiB.
@@ -318,6 +388,14 @@ def validate_snapshots(snapshots):
                     paths.append(parsed.path)
                 clean=public_result(row['body'],paths)
             if clean!=row['body']: raise ValueError('Non-public or unsanitized scan output')
+        for url, row in snap.get('search_failures', {}).items():
+            valid_request('urlscan', url)
+            query = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query).get('q', [''])[0]
+            if ('(page.domain:' not in query or set(row) != {'at', 'status'}
+                    or type(row['status']) is not int or row['status'] == 200
+                    or not 0 <= row['status'] <= 599
+                    or timestamp(row['at']) > timestamp(utcnow()) + dt.timedelta(minutes=5)):
+                raise ValueError('Invalid urlscan search failure')
         for row in snap.get('censys',[]):
             if row['url']!=provider_url('censys',row['kind'],row['value']):
                 raise ValueError('Invalid asset lookup')

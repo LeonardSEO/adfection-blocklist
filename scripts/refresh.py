@@ -15,9 +15,10 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 from research import (ROOT, DOMAIN_RE, read_json, write_json, utcnow, ensure_indicator,
-                      observe, relate, validate_registry, indicator, timestamp, asset_supported)
+                      observe, relate, validate_registry, indicator, timestamp, asset_supported,
+                      MAX_TASK_FAILURES, retry_ready, record_task_failure)
 from probe import probe
-from providers import search_url, SNAPSHOT_BASE, validate_snapshots
+from providers import cached_urlscan, search_url, SNAPSHOT_BASE, validate_snapshots
 
 POLICY = read_json(ROOT / 'research/project.json', {})
 FEEDS = POLICY.get('feeds', [])
@@ -26,12 +27,16 @@ PROVIDER_SNAPSHOT = {}
 NETWORK_ERRORS = (urllib.error.URLError, OSError, TimeoutError)
 
 
+class UrlscanCachePending(OSError):
+    pass
+
+
 def fetch(url, deadline, *, accept=None):
     if urllib.parse.urlsplit(url).hostname == 'urlscan.io':
-        cached=PROVIDER_SNAPSHOT.get('responses',{}).get(url)
-        if cached and 0 <= (timestamp(utcnow())-timestamp(cached['fetched_at'])).total_seconds() <= 7*86400:
+        cached = cached_urlscan(PROVIDER_SNAPSHOT, url, utcnow())
+        if cached is not None:
             return json.dumps(cached['body']).encode()
-        raise OSError('URLscan observation not in the shared Free-account cache')
+        raise UrlscanCachePending('URLscan observation is waiting for the shared coordinator')
     remaining = deadline - time.monotonic()
     if remaining <= 0:
         raise TimeoutError('research time budget reached')
@@ -87,11 +92,15 @@ def publications(data: bytes, feed: str) -> list[dict]:
 
 
 def enqueue(registry, key, tasks):
+    retries = registry['indicators'][key].get('task_retries', {})
+    tasks = [kind for kind in tasks if retries.get(kind, {}).get('count') != MAX_TASK_FAILURES]
+    if not tasks:
+        return
     for row in registry['queue']:
         if row['target'] == key:
-            row['tasks'] = list(dict.fromkeys(row['tasks'] + list(tasks)))
+            row['tasks'] = list(dict.fromkeys(row['tasks'] + tasks))
             return
-    registry['queue'].append({'target': key, 'tasks': list(tasks)})
+    registry['queue'].append({'target': key, 'tasks': tasks})
 
 
 def record_scans(registry, rows, url, at, allowed, anchor=None):
@@ -213,6 +222,39 @@ def task(registry, key, kind, deadline, at, allowed):
             raise ValueError('Some root probes failed; evidence and previous indicators retained')
 
 
+def import_previous_failures(registry, report):
+    # Reports with queue statistics already persisted their retry state.
+    if 'queue_state' in report or not report.get('observed_at'):
+        return
+    queued = {(kind, row['target']) for row in registry['queue'] for kind in row['tasks']}
+    for row in report.get('errors', []):
+        kind, _, key = row['query'].partition(':')
+        if (kind, key) not in queued or (kind == 'urlscan' and row['error'] == 'OSError'):
+            continue
+        item = registry['indicators'][key]
+        if kind not in item.get('task_retries', {}):
+            record_task_failure(item, kind, row['error'], report['observed_at'])
+
+
+def queue_state(registry, at, budget_remaining):
+    counts = {'urlscan_waiting': 0, 'cooldown': 0, 'budget_deferred': 0, 'next_run': 0,
+              'stopped': sum(retry['count'] == MAX_TASK_FAILURES for item in registry['indicators'].values()
+                             for retry in item.get('task_retries', {}).values())}
+    for row in registry['queue']:
+        item = registry['indicators'][row['target']]
+        for kind in row['tasks']:
+            if not retry_ready(item, kind, at):
+                counts['cooldown'] += 1
+            elif kind == 'urlscan' and not cached_urlscan(
+                    PROVIDER_SNAPSHOT, search_url('page.domain:' + item['value']), at):
+                counts['urlscan_waiting'] += 1
+            elif (row['target'], kind) in budget_remaining:
+                counts['budget_deferred'] += 1
+            else:
+                counts['next_run'] += 1
+    return counts
+
+
 def run(registry, deadline, at, allowed, rules=()):
     for lookup in PROVIDER_SNAPSHOT.get('censys',[]):
         if not 0 <= (timestamp(at)-timestamp(lookup['fetched_at'])).total_seconds() <= 7*86400:
@@ -260,25 +302,45 @@ def run(registry, deadline, at, allowed, rules=()):
             except (NETWORK_ERRORS + (ValueError,)) as error:
                 report['errors'].append({'query': 'detector-archive:' + rule['id'], 'error': type(error).__name__})
     # Work present at run start is bounded; newly found candidates wait until next run.
-    for row in list(registry['queue']):
-        for kind in list(row['tasks']):
+    scheduled = [(row, tuple(row['tasks'])) for row in registry['queue']]
+    budget_remaining = {(row['target'], kind) for row, kinds in scheduled for kind in kinds}
+    for row, kinds in scheduled:
+        if time.monotonic() >= deadline:
+            break
+        item = registry['indicators'][row['target']]
+        for kind in kinds:
             if time.monotonic() >= deadline:
                 break
+            if not retry_ready(item, kind, at):
+                continue
             label = kind + ':' + row['target']
-            succeeded = False
             try:
                 task(registry, row['target'], kind, min(deadline, time.monotonic()+15), at, allowed)
-                report['completed_queries'].append(label)
-                succeeded = True
             except (NETWORK_ERRORS + (ValueError, ET.ParseError)) as error:
-                report['errors'].append({'query': label, 'error': type(error).__name__})
-            registry['indicators'][row['target']].setdefault('last_attempts', {})[kind] = at
-            if time.monotonic() >= deadline:
-                break  # Preserve interrupted work, including partially completed DNS/probe tasks.
-            if succeeded:
+                if time.monotonic() >= deadline:
+                    break  # An interruption at the global deadline does not spend a retry.
+                reason, failed_at = type(error).__name__, at
+                if isinstance(error, UrlscanCachePending):
+                    url = search_url('page.domain:' + item['value'])
+                    failure = PROVIDER_SNAPSHOT.get('search_failures', {}).get(url)
+                    previous = item.get('task_retries', {}).get(kind)
+                    if not failure or (previous and timestamp(failure['at']) <= timestamp(previous['at'])):
+                        continue
+                    status = failure['status']
+                    reason = f'UrlscanHttp{status}' if status else 'UrlscanTransportError'
+                    failed_at = failure['at']
+                item.setdefault('last_attempts', {})[kind] = failed_at
+                report['errors'].append({'query': label, 'error': reason})
+                if record_task_failure(item, kind, reason, failed_at):
+                    row['tasks'].remove(kind)
+            else:
+                item.setdefault('last_attempts', {})[kind] = at
+                item.get('task_retries', {}).pop(kind, None)
+                report['completed_queries'].append(label)
                 row['tasks'].remove(kind)
         if not row['tasks']:
             registry['queue'].remove(row)
+    report['queue_state'] = queue_state(registry, at, budget_remaining if time.monotonic() >= deadline else set())
     report['pending_tasks'] = sum(len(row['tasks']) for row in registry['queue'])
     if report['errors'] or report['pending_tasks']:
         report['status'] = 'partial'
@@ -306,6 +368,7 @@ def main():
         PROVIDER_SNAPSHOT=snapshot
     except (NETWORK_ERRORS + (ValueError,)) as error:
         snapshot_error=type(error).__name__
+    import_previous_failures(registry, read_json(ROOT / 'candidates/latest.json', {}))
     report = run(registry, deadline, utcnow(), allowed, rules)
     if snapshot_error:
         report['errors'].append({'query':'shared-provider-snapshot','error':snapshot_error})
