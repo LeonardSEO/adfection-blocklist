@@ -14,6 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOMAIN_RE = re.compile(r'^(?=.{1,253}$)((?!-)[a-z0-9-]{1,63}(?<!-)\.)+[a-z]{2,63}$')
 NEGATIVE_CLASSES = {'cdn', 'shared-hosting', 'parking', 'reregistered', 'generic-server'}
 TASKS = {'ct', 'urlscan', 'dns', 'measure'}
+MAX_TASK_FAILURES = 3
 
 
 def canonical(data):
@@ -29,6 +30,19 @@ def timestamp(value):
     if result.tzinfo is None:
         raise ValueError('Evidence timestamps must include a timezone')
     return result
+
+
+def retry_ready(item, kind, at):
+    retry = item.get('task_retries', {}).get(kind)
+    return not retry or (retry['count'] < MAX_TASK_FAILURES
+                         and timestamp(at) >= timestamp(retry['at']) + dt.timedelta(days=retry['count']))
+
+
+def record_task_failure(item, kind, error, at):
+    retries = item.setdefault('task_retries', {})
+    count = retries.get(kind, {}).get('count', 0) + 1
+    retries[kind] = {'count': count, 'at': at, 'error': error}
+    return count == MAX_TASK_FAILURES
 
 
 def utcnow():
@@ -244,6 +258,12 @@ def validate_registry(registry, rules, bootstrap):
                 raise ValueError('Bootstrap provenance changed')
         elif item['sources'] or item['status'] == 'historical':
             raise ValueError('Research cannot introduce historical source indicators')
+        for kind, retry in item.get('task_retries', {}).items():
+            if (kind not in TASKS or set(retry) != {'count', 'at', 'error'}
+                    or type(retry['count']) is not int or not 1 <= retry['count'] <= MAX_TASK_FAILURES
+                    or not re.fullmatch(r'[A-Za-z][A-Za-z0-9_]{0,63}', retry['error'])):
+                raise ValueError('Invalid research retry state')
+            timestamp(retry['at'])
         for oid in item['evidence']:
             if registry['observations'][oid]['indicator'] != key:
                 raise ValueError('Evidence belongs to a different indicator')
@@ -262,13 +282,16 @@ def validate_registry(registry, rules, bootstrap):
     for row in registry['queue']:
         if row['target'] not in registry['indicators'] or not set(row['tasks']).issubset(TASKS):
             raise ValueError('Invalid research queue')
+        retries = registry['indicators'][row['target']].get('task_retries', {})
+        if any(retries.get(kind, {}).get('count') == MAX_TASK_FAILURES for kind in row['tasks']):
+            raise ValueError('Stopped research task is still queued')
         if registry['indicators'][row['target']]['status'] not in ('historical', 'accepted') and set(row['tasks']) - {'dns', 'measure'}:
             raise ValueError('Unconfirmed candidates cannot expand the research graph')
     return True
 
 
 def merge_measurements(current, incoming):
-    """Import evidence only; the unprivileged artifact cannot authorize publication."""
+    """Import evidence and scheduling state without accepting publication decisions."""
     merged = copy.deepcopy(current)
     for key, item in incoming['indicators'].items():
         if key not in merged['indicators']:
@@ -297,6 +320,9 @@ def merge_measurements(current, incoming):
                 raise ValueError('Invalid attempted task')
             timestamp(at)
             merged['indicators'][key].setdefault('last_attempts', {})[kind] = at
+        if 'task_retries' in item:
+            merged['indicators'][key]['task_retries'] = copy.deepcopy(item['task_retries'])
+    # Scheduling metadata has no effect on evidence or admission decisions.
     merged['queue'] = incoming['queue']
     return merged
 

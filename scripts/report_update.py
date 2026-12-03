@@ -20,6 +20,14 @@ def render_report(report):
         f"- Independent research: {report['status']} "
         f"({len(report['completed_queries'])} queries completed, {report['pending_tasks']} pending tasks)",
         f"- Shared provider collection: {provider_status}",
+    ]
+    if queue := report.get('queue_state'):
+        lines.append(
+            f"- Research queue: {queue['urlscan_waiting']} awaiting urlscan, "
+            f"{queue['cooldown']} waiting for retry, {queue['budget_deferred']} deferred by time budget, "
+            f"{queue['next_run']} newly queued for the next run, {queue['stopped']} stopped after repeated failures"
+        )
+    lines += [
         '',
         '| Primary source | Status | Domains in source snapshot |',
         '| --- | --- | ---: |',
@@ -43,6 +51,8 @@ def main():
         status = report['status']
         summary = f'## Shared provider collection\n\nStatus: **{status}**.\n'
         partial = status == 'partial'
+        for project, counts in sorted(report.get('queued_urlscan', {}).items()):
+            summary += f"- {project}: {counts['cached']} of {counts['reserved']} queued searches cached\n"
     if summary_path := os.environ.get('GITHUB_STEP_SUMMARY'):
         with Path(summary_path).open('a', encoding='utf-8') as output:
             output.write(summary)
