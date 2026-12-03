@@ -7,11 +7,11 @@ import urllib.parse
 
 from probe import resolve_public, dial, timeout
 
-PROVIDERS = {'crt.sh', 'urlscan.io', 'cloudflare-dns.com', 'securitylab.amnesty.org', 'citizenlab.ca', 'raw.githubusercontent.com'}
+PROVIDERS = {'crt.sh', 'urlscan.io', 'cloudflare-dns.com', 'securitylab.amnesty.org', 'citizenlab.ca', 'raw.githubusercontent.com', 'blog.confiant.com'}
 MAX_BYTES = 4 * 1024 * 1024
 
 
-def fetch(url, deadline, accept=''):
+def fetch(url, deadline, accept='', *, redirects=True):
     for hop in range(4):
         parsed = urllib.parse.urlsplit(url)
         if parsed.scheme != 'https' or parsed.hostname not in PROVIDERS or parsed.username or parsed.password or parsed.port not in (None, 443):
@@ -29,7 +29,7 @@ def fetch(url, deadline, accept=''):
             connection.request('GET', path, headers=headers)
             response = connection.getresponse()
             if response.status in (301, 302, 303, 307, 308):
-                if hop == 3 or not response.getheader('Location'):
+                if not redirects or hop == 3 or not response.getheader('Location'):
                     raise ValueError('Provider redirect limit')
                 url = urllib.parse.urljoin(url, response.getheader('Location'))
                 continue
@@ -46,4 +46,5 @@ def fetch(url, deadline, accept=''):
 
 
 if __name__ == '__main__':
-    sys.stdout.buffer.write(fetch(sys.argv[1], time.monotonic()+float(sys.argv[2]), sys.argv[3]))
+    sys.stdout.buffer.write(fetch(sys.argv[1], time.monotonic() + float(sys.argv[2]), sys.argv[3],
+                                  redirects='no-redirects' not in sys.argv[4:]))

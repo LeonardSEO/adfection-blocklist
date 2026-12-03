@@ -107,3 +107,5 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Publish shared Free API observations for both projects'
           git push origin HEAD:main
+      - name: Summarize shared provider collection and flag incomplete results
+        run: python3 scripts/report_update.py research/providers/status.json
