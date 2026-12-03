@@ -307,6 +307,17 @@
       ],
       "retrieve": 200,
       "search": 50
+    },
+    "2026-12-03": {
+      "censys": 2,
+      "reserved": [
+        "urlscan:adfection",
+        "censys:adfection",
+        "urlscan:pegasus",
+        "censys:pegasus"
+      ],
+      "retrieve": 200,
+      "search": 50
     }
   },
   "months": {
@@ -314,7 +325,7 @@
       "censys": 54
     },
     "2026-12": {
-      "censys": 2
+      "censys": 4
     }
   },
   "version": 1
