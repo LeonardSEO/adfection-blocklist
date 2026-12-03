@@ -1,0 +1,62 @@
+{
+  "citizen-lab-adfection": {
+    "domains": {
+      "ads-impressions.com": "discover-tech",
+      "ads-monitor.xyz": "discover-tech",
+      "akedo.gg": "discover-tech",
+      "checkmyimp.com": "discover-tech",
+      "controlium.net": "discover-tech",
+      "cookie-sync.xyz": "discover-tech",
+      "cookiesurfer.com": "discover-tech",
+      "discover-tech.io": "discover-tech",
+      "events.myweb3id.io": "discover-tech",
+      "events.platc-tester.com": "discover-tech",
+      "infinoas.mtrtb.com": "discover-tech",
+      "mtrtb.com": "discover-tech",
+      "mydsp.io": "discover-tech",
+      "myipinfo.io": "discover-tech",
+      "myweb3id.io": "discover-tech",
+      "noas.adtimizer.co": "discover-tech",
+      "noas.impchkdsp.com": "discover-tech",
+      "noas.mtrtb.com": "discover-tech",
+      "noas.powerium.net": "discover-tech",
+      "noas.trakking.co": "discover-tech",
+      "nutralove.co": "discover-tech",
+      "platc-tester.com": "discover-tech",
+      "powerium.net": "discover-tech",
+      "ppv2.mtrtb.com": "discover-tech",
+      "pqv2.mtrtb.com": "discover-tech",
+      "qa-noas.powerium.net": "discover-tech",
+      "tracookiepixel.xyz": "discover-tech",
+      "volasim.com": "discover-tech"
+    },
+    "sha256": "beb2a8936a88c6ecbc12f403bca88d2bbffffe52622a42249c491657d09b6712"
+  },
+  "confiant-adint": {
+    "domains": {
+      "ads-monitor.xyz": "discover-tech",
+      "adtimizer.co": "discover-tech",
+      "akedo.gg": "discover-tech",
+      "cookie-sync.xyz": "discover-tech",
+      "d147nolwbekx2b.cloudfront.net": "candiru",
+      "d19oo8r6k9oumb.cloudfront.net": "candiru",
+      "d1fzw0miu1r9rc.cloudfront.net": "candiru",
+      "d1x4e580sn23dn.cloudfront.net": "candiru",
+      "d23625plpxg1yn.cloudfront.net": "candiru",
+      "d2epnp0vokbtl7.cloudfront.net": "candiru",
+      "d2f4zpg1mgzwov.cloudfront.net": "candiru",
+      "d39619tdxn6mhj.cloudfront.net": "candiru",
+      "d8lmy5wyiokrq.cloudfront.net": "discover-tech",
+      "dcv2rnj2ograe.cloudfront.net": "candiru",
+      "discovertech-alb-100966113.us-east-1.elb.amazonaws.com": "discover-tech",
+      "mtrtb.com": "discover-tech",
+      "myipinfo.io": "discover-tech",
+      "pagead.trustlayersdk.com": "discover-tech",
+      "tekma-dmp.ai": "discover-tech",
+      "tracookiepixel.xyz": "discover-tech",
+      "volasim.com": "discover-tech",
+      "www.discover-tech.io": "discover-tech"
+    },
+    "sha256": "3798f605f10a57f32ba2357a14a7e5e827e47b1aa90b3390a018f6dc38da7958"
+  }
+}

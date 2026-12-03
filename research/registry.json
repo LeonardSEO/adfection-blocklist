@@ -135,7 +135,7 @@
       "first_seen": "2026-11-03T13:04:22.532272+00:00",
       "last_attempts": {
         "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
       "last_seen": "2026-12-03T07:29:48.045210+00:00",
       "origin": "legacy-lead",
@@ -296,15 +296,19 @@
         "0c916d0940e47cf01918763fb846657e7ee45cadd20fe516396b4c007bf17dda",
         "0ffd04762bab03d9ca04acffbc4f451e5590671cb8834fd09964ff7acd30e076",
         "25456135a46f8657bb7b48f9acf2b5c96439c8b63ef3596577ca8eef6e4cd5a1",
-        "c0216c83aa6f65314de1b1e4b87c032bcdeba8e4cab6b7cc4adc03d79615af02"
+        "c0216c83aa6f65314de1b1e4b87c032bcdeba8e4cab6b7cc4adc03d79615af02",
+        "7a99b72a52dc3df9512d880784af631c4ed44b9acc7bdaa1dd139004fe8a6d6b",
+        "96007bde1e58037bb0e090e58d9c3c6339a9195ed40a99789b8241c916fb5c71",
+        "a1fd06a550e51b9b5f9e0178494d9d4932ef33127bb7ea5b22f1005bd10425ec",
+        "e035d36c7788bd685701d4c88dff6c37754eab2fd52274cda7161f4b79330f30"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:07.137964+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:48.789747+00:00",
+      "last_seen": "2026-12-03T12:43:00.664001+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -365,15 +369,19 @@
         "18516cb2ead01452c33a9efd52952e9221fe6c6797f15ee784126f400c722848",
         "31da389f80e6531092f4345da976135fe3ec9f4b96bde3881d7b14937ff67de3",
         "abb3993c3bec86fbf5b6cf17cc8e3dfa873009cb9a4b8e4cec9732be75df6cd6",
-        "b8f3adb93aeb5d978fde6931868d45779d95b418f3f75f6b4fd5e0580bea7442"
+        "b8f3adb93aeb5d978fde6931868d45779d95b418f3f75f6b4fd5e0580bea7442",
+        "2f16cbb8b7c561cad67dea24acb61dd99ada38c109b87abf67e0da49684628a4",
+        "68d6950f8a6816153614b9b5e016520d923e70868fae1bf2d896273a800915f7",
+        "7301d1d0d39bfd734bf0f386e5f345187fd17890f2adbcdf7e1f86f6a603259c",
+        "8be0e7800390f6ec73372c2267c06aa9fd866f2560adac5bf1e91fae13bd23fa"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:07.994173+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:49.507628+00:00",
+      "last_seen": "2026-12-03T12:43:01.618341+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -728,15 +736,19 @@
         "016dea8da7fdeabb25ec771fd4737753d06dbcee3e69524afb0999d4e00a44e5",
         "0c300a6796017fc6187b205c0bd9a747fadfd031cb6830f4833ff2b7f18373d0",
         "15ac666f9a0304921c0d170b51c65fc800d32f0cc07673973bd38a40594f3e2a",
-        "d009d5a4b97c5439f1b57f2ca7663c5236a605cd594e0a6fcf894d7edc9119cf"
+        "d009d5a4b97c5439f1b57f2ca7663c5236a605cd594e0a6fcf894d7edc9119cf",
+        "1d406e66b841c836c727aa0c54e63effdc23010f57e2d567eb3e7d5fe107690f",
+        "3db43d14aed990762b2b5858e255647bf393598c6ee30d17000d59fc1969e6e9",
+        "ab634e81a5cd05cd4893d9b42296a1bf8192e92e63db00ddb619bffa363a9463",
+        "e9ef721ce7250f312802f599290054672f5e0fbfea0f0d4810bebabcf6c4197c"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:08.809370+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:50.252059+00:00",
+      "last_seen": "2026-12-03T12:43:02.559126+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -857,15 +869,19 @@
         "4bcf5230847edf92d0d21c2f527a1488da111531c7e0c511cf84554a9bf9b09e",
         "95169841a31518593760a17502a01200781b6b664ef262da4e0dd86379005ae1",
         "e1160fe92af39056f58342d61140e25aa2aea4a0c8b3e7ee4f98ab68a7dda0c4",
-        "e98aea478c776f6bec547a86bccb0bdc4f0d4597a9ed6374dac867d3203d7701"
+        "e98aea478c776f6bec547a86bccb0bdc4f0d4597a9ed6374dac867d3203d7701",
+        "2c83c37da39a820824c404f88c3646016e3d21de3a244f64697510040fcc988c",
+        "77424b0e580bdbbd9d463af9f91cf820467af20e7e2a7198ea84ee8512fe3acc",
+        "8590b1730dac316ad99fc15c39e53f7523f634e08955ba9cdcb7a7b1a4d409cd",
+        "ea12d81154611d44c789b62d6d55235fc219af72074dc5369c5457f800cdb6e4"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:09.717667+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:50.986278+00:00",
+      "last_seen": "2026-12-03T12:43:03.434689+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -938,15 +954,19 @@
         "02f33370a16aa33f288ceb0fc1dfce0f6ed4e492e2bcfaf9060a98fd57681b4d",
         "085e9c7337dd925d226431b76b4dd7bebcbb67b083fb9a3733d413a7a90619e1",
         "40993aa263420fe41c07fb61334fe22dfccf3412a9efbef28cf01e155cd052ba",
-        "634b6a3d03d1d4eeb3b284741b9389a1e3473e54819d9462ab53ff6604dc0f6c"
+        "634b6a3d03d1d4eeb3b284741b9389a1e3473e54819d9462ab53ff6604dc0f6c",
+        "060070cebcc9a6df922ee1a4c833c26ee98afb2cbcb4fec6bfa435c04d0e5acc",
+        "2d08222eda407960cc3fd2a961b11876ff644a249c30f810bef7f388d2c189c0",
+        "4aa60e35084aa9fb70d4f41524216a30b5b6d5e4dadc44c9ea3494daabe988f9",
+        "b812ec61d63d29cd2fbbdc6d33d0c47de4cf73d5f5994396f2a9c1f46fddae0c"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:10.488254+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:51.691320+00:00",
+      "last_seen": "2026-12-03T12:43:04.319927+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -1007,15 +1027,19 @@
         "25d3ba64e0d0c4cc9861b09cd99ba2d620a5c207e530bf2d33cc1368f025b18c",
         "5dd3258b03bbe698297772b16fd72c2d8cfc0e1278cda1c4e6aa2accf0bd5e6a",
         "7d251861530a7644c0b4e92d05a6bcb3a8cbd13d2d7e22325692dd4431e98aa1",
-        "d79102732487f562d82087b26aab04735b597080f0bfdb730fcaba50a005270a"
+        "d79102732487f562d82087b26aab04735b597080f0bfdb730fcaba50a005270a",
+        "07369c70727644577ad526ecb2266913e04411fa7820f4dd205f6c7353b34676",
+        "0769d94268ef31d03101354b1938efa9400d00e34f6af0a884575d253e92bceb",
+        "0d5776cdd1ddabc345fc3c7740ddf0bfbee406e014f542c468cea7f6d55f4bcb",
+        "2096e351459439ffa9136e3bf0f1d95a0e6bfffe5b11457e7cb3097a11b857c4"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:11.304397+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:52.372383+00:00",
+      "last_seen": "2026-12-03T12:43:05.158890+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -1191,15 +1215,19 @@
         "0f12953f9c7f5b6813e998ac69881791b7903fc8d7a53ea3c540ad4e83b4f42e",
         "60053720b1a69bb9b13950d89c467839c3007116a25149abe55714a44c752a17",
         "7903be07014a2cd76a87b8a4cdb10bd6961d78ff83f62c933545d7a1ffc14bda",
-        "86afc2da18d2a4891fd447b3f465a5aa2a56b1c605c513be852b3ff0c71471bd"
+        "86afc2da18d2a4891fd447b3f465a5aa2a56b1c605c513be852b3ff0c71471bd",
+        "4349b90aed20c9f9d5c677a6e632a051aecaaf00865e629f486bc9ce1424fc95",
+        "487f9b89ef74c439121b59f99917c0975018602ed77a0e7420b8abf86d635d55",
+        "6dd506f86436b75230cdc113fb73b4af1dec21fdf16ee6ec12d2e1a0d37772f5",
+        "abf9ca34b0dcd9ba76e717b557c33bc4b032c0631d0d0d6d719967fea23e69cc"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:12.132075+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:53.093364+00:00",
+      "last_seen": "2026-12-03T12:43:06.056056+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -1260,15 +1288,19 @@
         "37ff3ed9372d8eb64af251320a69aa3f7af6172775072c178b6a2790c1a2d1a7",
         "3cb114f76e127e1eba3dca2936f197c66860502fc3b1d7ed3e016dbc5d98c439",
         "5766e5eab84f3462b54745cb940ae61029c517be89abd359ab53aa9ec1d5ccd8",
-        "9cb7092600fb2f9690833bb012930658cf6531727df2983decd632bf11f414f6"
+        "9cb7092600fb2f9690833bb012930658cf6531727df2983decd632bf11f414f6",
+        "445e2cdeb860ccfc4be9094e1b75339b2116a0a89be2ce09602d7f7ada4c1f28",
+        "4cce0a2f60ef82790a7ba0e449a3bf3bd480cde044c7d25d65e6cad3c967ea17",
+        "4fc4f3674cf71d1fa92795f66381330c179bc900f5cc630ac4eb22ed0ad4a22b",
+        "65abfb4c6bed96bc91ccae5a9bbd29deadaba67c9b24626350f51003d0f9cbeb"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:12.947274+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:53.803572+00:00",
+      "last_seen": "2026-12-03T12:43:06.923592+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -1403,15 +1435,19 @@
         "15f0c69dda0f5ade88c3ca4c2137d2cab8be2516cc99539e4a47f7e061d8345f",
         "4b617d3609fde277d9a1df013c1655e6289b2f4b4b432faf908e564256e74d85",
         "586ee374d20c5ce1b07cd1737eb6573a4911d9e89c4c9357b7a66b8df9ef7a37",
-        "86d9dea345ed33f84ab727efb0d93acc14a29beca5d0fb1dd97c6be99f701112"
+        "86d9dea345ed33f84ab727efb0d93acc14a29beca5d0fb1dd97c6be99f701112",
+        "297f248072b809c2ff5a8a93a462b7aaebe45309c7d7e81003083fb79d630140",
+        "3da1703b133f01e0f86005a6c80da30f7499245908bbc8b4c2c589ca3bde365a",
+        "ba3dffa4c935d733e81bee3aab4afe30fcc6bd9fc3cd69675b03af258dfe7644",
+        "da38cc4458cb64b626f86421f5392cc184d83de21acef7400b8272c05a0b8431"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:13.703898+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:54.506794+00:00",
+      "last_seen": "2026-12-03T12:43:07.752674+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -1521,15 +1557,19 @@
         "67110a395fbfaa2c8568054166b5090d519927ecf37ac4bc922cae7e3f8f6fda",
         "94485fe0f79790f82ec32b35c71d09459ff5e4bffc5d883bcbe5839ad4f18ebf",
         "ce0f4af5b20d5a61a97727457bcc601ec04ce31c55e2cea81c22b726a06351cf",
-        "f3191dddbbf08e788cd684b36d9ba8e3223db7124fc371e773a7c93a553b1d89"
+        "f3191dddbbf08e788cd684b36d9ba8e3223db7124fc371e773a7c93a553b1d89",
+        "629d43fae0ef04eee15c1bae975f38fcad805d9f90d944b4d6ce72d3b4353feb",
+        "99061a45c21228397546305f2700252929c432d8592bbd7bd28649a9773a95f7",
+        "a395cd31e6781f244bb5638783f72225e5c9c38e0c7e401e0343cf0b75e30a07",
+        "b7a0e9ac816a54e51076826187c5224d52e424e05992d2e943ea3bd4ece5d363"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:14.453459+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:55.197656+00:00",
+      "last_seen": "2026-12-03T12:43:08.580523+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -1631,15 +1671,19 @@
         "0e49d51ca067271536869db05223828039788cb254969e581107091b7c4ffa42",
         "5e04f2f97da6c2e56c055610b04d6afceac2416f2192e8b4b67757f8523ef743",
         "6b0c0265b8db9c2f27feda61622a870f1dbeb5e214c8d809a90e82dd263192ae",
-        "f5233a1ce0b74c19faab847486f170170c78144dd374fc702e1ec03878dacf6a"
+        "f5233a1ce0b74c19faab847486f170170c78144dd374fc702e1ec03878dacf6a",
+        "c5eb59cea2613bd152b10566f485b5103f4694308a447b52e55c8dd91f249600",
+        "d5ef479a6925c3e735763eedee966fd3f53e28a41750217223f831f414089fd8",
+        "d82f2559c73538487672b9917992f3341d4df8bfbe1925bab9fbbc1acf819ed1",
+        "e867691cb269005a9580fc34086948d6445c4762d0e3df7017d2c3e26d656f09"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:15.280271+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:55.884866+00:00",
+      "last_seen": "2026-12-03T12:43:09.443424+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -1970,15 +2014,19 @@
         "13bb29a2df0d6f70a6b1a6677d7fcf07a777c685233dd33f4a0ab5f296f33253",
         "2c7030549be3df75b2c07f2fdd1d32714a80973b9915c60a4d6b160ffb893371",
         "8eac97e8891949e4d8212ca988b600a9740087a1f2f2fa5b6fb93423e9e607f3",
-        "9892f0ac6d7f8523bb365e1b6466d15f89419ae2e9861fbd412bb2965a4ae469"
+        "9892f0ac6d7f8523bb365e1b6466d15f89419ae2e9861fbd412bb2965a4ae469",
+        "762b1209bbd4cff6b4aa380a5656d8d7314d27f52888293962d9b85cb427d264",
+        "7aebc06119cbf242489dff96f8af4a16f2893c76df0ce67db60cf5405074e12e",
+        "c0e52751ea913a915f5a3bed8dd07d97277f64b2dfbab921d274e00713a5daf2",
+        "e34444741a9c5ab5703f043898df5977876091b65f29cf7a6e63e58935884db2"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:16.090288+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:56.595225+00:00",
+      "last_seen": "2026-12-03T12:43:10.257184+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -2043,15 +2091,19 @@
         "065f263e5329c06cffe5f9b5ff5578c49f7a019a00e43226a8f21d25ea230129",
         "2b0fb122633fd6917a342d2529d31bc3a511c6b8e37ed0f74efca6572e318ac1",
         "75a456a9ecf19ab4bc3910dc4c433ae7364f2aa6e941b5f5651592d5e088e65a",
-        "9ea696b98564f2f9b03ba50055178a683164414325d0b3de53f7e62f4e4e1870"
+        "9ea696b98564f2f9b03ba50055178a683164414325d0b3de53f7e62f4e4e1870",
+        "32f292b1dfa7c4ab9d3e3c89403ef4e097ec9fba9f33c69d346d91082a08417e",
+        "5860950a63c51c8eb4da0743bc0404b8b309e5d41d154651076c8696679da03f",
+        "bbf882ff259a6730ba9fda632c063e548bf0038c287105c1a3169876da2084a4",
+        "c528dbf3a62330bd082f7bb805f1d4d70e221dbcfbcedce37cc86e9e3530e456"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:16.897246+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:57.315631+00:00",
+      "last_seen": "2026-12-03T12:43:11.105467+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -2112,15 +2164,19 @@
         "28984aafeb6210e92a602e7f468e2015cc0eed66d4be03494daa2237c96cf325",
         "a06571dbfaadafd7abf19893edd042d3e5ea0adf6ea6a2cceca7d98f6cc24138",
         "a7ce4699e667a1bda5e5617356b56fa56d7b54536c0f20231f7aace89ce0f982",
-        "da44017d08492647b0b8ec68149e030d4d00aad08a1405fe005963918bd92e44"
+        "da44017d08492647b0b8ec68149e030d4d00aad08a1405fe005963918bd92e44",
+        "29908f00b142153350bc221f2e84b85de2b4a860acdb08dcd7d898f99595226b",
+        "5b53a1909a9d148cd7b06b2de3de6720572c9fce771866734c71d11b41d2f672",
+        "6aef91ea80a9f8d0d9c351d90080b11150fd591db682e8240fa52e2d3ba86d29",
+        "80ab29a83dc192607a4e0f77e2f0ade83600af853524e3c95b1132c45ff3cdc3"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:17.742425+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:58.061720+00:00",
+      "last_seen": "2026-12-03T12:43:11.948102+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -2181,15 +2237,19 @@
         "011f8fc23221fb92fcc228b98bc6568ce25857c7e2af09a07f6c74b69d1bf264",
         "43e0b71035bf12a12395d08686976ff513ccc1c1b5c7836d2bfde5b12d302697",
         "4503bda1e133631983548fc7d881f8935ce80620a9291ee41e7389245cf9d92a",
-        "ecb4a5545b5ffde7e078e7284b7c8ff4d11be7e2f9faaac6f3fcdeca26aee655"
+        "ecb4a5545b5ffde7e078e7284b7c8ff4d11be7e2f9faaac6f3fcdeca26aee655",
+        "1f5b23d94ccd600e47244214b88ed8d3b54da8290529041986004c079dbc1996",
+        "992e9b4bd53edc46137d68f6186784c9b65a78dba8a9476c2d5d443d6ff26bed",
+        "b72cb1ee734e8731069eae676505f362dc36046d7137e7291f3e4961d40ccab6",
+        "edf46167af97af18ea185c1f73811c1d802ee035f6d24d67b7bfd0f428c5f8eb"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:18.590745+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:58.748419+00:00",
+      "last_seen": "2026-12-03T12:43:12.798055+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -2251,15 +2311,17 @@
         "539d78c7451e354b3757809b5580e497781769989c7bf59855f2fa7c4a8895fb",
         "9db3ed3a79a0605a5fda9cab15216f62ea3c1aa9691f4561d0ed35d976ebba58",
         "c048cdf250dafaea10036c19ebec3f072c6b4fc49a6b336b43fee09e0a337be0",
-        "d3d45b667eca77b85459203470c27d340def505e70fdaf63fb23de1ccbd4e89a"
+        "d3d45b667eca77b85459203470c27d340def505e70fdaf63fb23de1ccbd4e89a",
+        "648e7d74c42043f967a6c6695c47787c7af6c1110f0ad35a2bfb60ca3aa88e8e",
+        "91e59643107aaa54928980086d0bb980284c43f66c028c0bafea567e0bd71989"
       ],
       "families": [],
       "first_seen": "2026-11-18T15:43:19.469912+00:00",
       "last_attempts": {
-        "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "dns": "2026-12-03T12:42:59.364312+00:00",
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
-      "last_seen": "2026-12-03T07:29:59.498958+00:00",
+      "last_seen": "2026-12-03T12:43:13.664421+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -8979,7 +9041,7 @@
       "first_seen": "2026-11-03T13:04:23.495332+00:00",
       "last_attempts": {
         "dns": "2026-12-03T07:29:46.573493+00:00",
-        "measure": "2026-12-03T07:29:46.573493+00:00"
+        "measure": "2026-12-03T12:42:59.364312+00:00"
       },
       "last_seen": "2026-12-03T07:29:47.312006+00:00",
       "origin": "legacy-lead",
@@ -24730,6 +24792,18 @@
       "recorded_at": "2026-11-19T15:47:24.885492+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=1787646375424138-3100197338-119.mtrtb.com&type=AAAA"
     },
+    "060070cebcc9a6df922ee1a4c833c26ee98afb2cbcb4fec6bfa435c04d0e5acc": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:04.319927+00:00",
+      "recorded_at": "2026-12-03T12:43:04.319927+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=aloe.compute.herokuapp.com&type=AAAA"
+    },
     "06160cb6c243b129955fc5adff71bc805acb11c2e80b78a706393561a7451f7a": {
       "data": {
         "answers": [
@@ -25446,6 +25520,77 @@
       "recorded_at": "2026-11-16T15:52:16.709149+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=discovertech.us.auth0.com&type=NS"
     },
+    "07369c70727644577ad526ecb2266913e04411fa7820f4dd205f6c7353b34676": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "amaryllis.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "amaryllis.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "amaryllis.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "amaryllis.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "amaryllis.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "amaryllis.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "amaryllis.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "amaryllis.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:05.158890+00:00",
+      "recorded_at": "2026-12-03T12:43:05.158890+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=amaryllis.compute.herokuapp.com&type=NS"
+    },
     "074796d4c1579fef494a58093f13721c004b3cd5df0bf5ace5c3defeabfc1d94": {
       "data": {
         "answers": [],
@@ -25619,6 +25764,18 @@
       "observed_at": "2026-11-07T13:07:17.052261+00:00",
       "recorded_at": "2026-11-07T13:07:17.052261+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=druid.mtrtb.com&type=A"
+    },
+    "0769d94268ef31d03101354b1938efa9400d00e34f6af0a884575d253e92bceb": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:05.158890+00:00",
+      "recorded_at": "2026-12-03T12:43:05.158890+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=amaryllis.compute.herokuapp.com&type=CNAME"
     },
     "076aaa6f0dfa28162b21901c46b469e1f52d83de03b3131bb8686e432cc13b68": {
       "data": {
@@ -29708,6 +29865,18 @@
       "observed_at": "2026-11-30T19:20:31.596686+00:00",
       "recorded_at": "2026-11-30T19:20:31.596686+00:00",
       "source": "direct-root-probe"
+    },
+    "0d5776cdd1ddabc345fc3c7740ddf0bfbee406e014f542c468cea7f6d55f4bcb": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:05.158890+00:00",
+      "recorded_at": "2026-12-03T12:43:05.158890+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=amaryllis.compute.herokuapp.com&type=A"
     },
     "0d65eb8679554adbe4737c64d8aa7e38f494ad816d188d183ab52e32609c8ecb": {
       "data": {
@@ -40448,6 +40617,18 @@
       "recorded_at": "2026-11-22T14:38:44.617450+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=plum.compute.herokuapp.com&type=A"
     },
+    "1d406e66b841c836c727aa0c54e63effdc23010f57e2d567eb3e7d5fe107690f": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:agave.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:02.559126+00:00",
+      "recorded_at": "2026-12-03T12:43:02.559126+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=agave.compute.herokuapp.com&type=AAAA"
+    },
     "1d4102bf24d39089b1959bd951ee1a6178e3a135d210c75e9d6c97b44abfbd2a": {
       "data": {
         "answers": [],
@@ -41885,6 +42066,18 @@
       "recorded_at": "2026-12-02T02:43:46.142758+00:00",
       "source": "direct-root-probe"
     },
+    "1f5b23d94ccd600e47244214b88ed8d3b54da8290529041986004c079dbc1996": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:12.798055+00:00",
+      "recorded_at": "2026-12-03T12:43:12.798055+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=baobab.compute.herokuapp.com&type=CNAME"
+    },
     "1f6550c12dcf51f63dfaf96fc05aacce532bb2e3b019f3352bb6a54af6caae3a": {
       "data": {
         "answers": [],
@@ -42621,6 +42814,18 @@
       "observed_at": "2026-11-19T15:48:25.333497+00:00",
       "recorded_at": "2026-11-19T15:48:25.333497+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=shamrock.compute.herokuapp.com&type=NS"
+    },
+    "2096e351459439ffa9136e3bf0f1d95a0e6bfffe5b11457e7cb3097a11b857c4": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:05.158890+00:00",
+      "recorded_at": "2026-12-03T12:43:05.158890+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=amaryllis.compute.herokuapp.com&type=AAAA"
     },
     "209a0ff59ab5834119f10b5e05a36f1556dac9c9c0fc9c656126e30dbd814c1a": {
       "data": {
@@ -49619,6 +49824,18 @@
       "recorded_at": "2026-11-22T14:38:32.011723+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=hydrangea.compute.herokuapp.com&type=AAAA"
     },
+    "297f248072b809c2ff5a8a93a462b7aaebe45309c7d7e81003083fb79d630140": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:apple.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:07.752674+00:00",
+      "recorded_at": "2026-12-03T12:43:07.752674+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=apple.compute.herokuapp.com&type=A"
+    },
     "29882dde4632bf1b3968dc3870b5b992754801cb9c673279ca5f270465e2f28f": {
       "data": {
         "answers": [],
@@ -49687,6 +49904,18 @@
       "observed_at": null,
       "recorded_at": "2026-11-18T15:43:20.873965+00:00",
       "source": "direct-root-probe"
+    },
+    "29908f00b142153350bc221f2e84b85de2b4a860acdb08dcd7d898f99595226b": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:11.948102+00:00",
+      "recorded_at": "2026-12-03T12:43:11.948102+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=banyan.compute.herokuapp.com&type=A"
     },
     "2996d702a4da14e1803b1f080d467dd43cbd6a6290224feaffc0fdea49b92977": {
       "data": {
@@ -51792,6 +52021,77 @@
       "recorded_at": "2026-11-17T16:04:38.294103+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=www.volasim.com&type=A"
     },
+    "2c83c37da39a820824c404f88c3646016e3d21de3a244f64697510040fcc988c": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "alder.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "alder.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "alder.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "alder.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "alder.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "alder.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "alder.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "alder.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:alder.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:03.434689+00:00",
+      "recorded_at": "2026-12-03T12:43:03.434689+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=alder.compute.herokuapp.com&type=NS"
+    },
     "2c8407cc7350f79c2850d2b7943934a9ce1d2ccf32d671200e259048405793b4": {
       "data": {
         "answers": [],
@@ -52193,6 +52493,77 @@
       "observed_at": null,
       "recorded_at": "2026-11-25T17:16:53.209160+00:00",
       "source": "direct-root-probe"
+    },
+    "2d08222eda407960cc3fd2a961b11876ff644a249c30f810bef7f388d2c189c0": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "aloe.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "aloe.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "aloe.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "aloe.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "aloe.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "aloe.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "aloe.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "aloe.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:04.319927+00:00",
+      "recorded_at": "2026-12-03T12:43:04.319927+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=aloe.compute.herokuapp.com&type=NS"
     },
     "2d1192c30299eeb83fe39c38078ae2de3250b3900d15ac28e9cbb33538ccfc4a": {
       "data": {
@@ -53829,6 +54200,18 @@
       "observed_at": "2026-11-30T19:20:14.019174+00:00",
       "recorded_at": "2026-11-30T19:20:14.019174+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=volasim.com&type=A"
+    },
+    "2f16cbb8b7c561cad67dea24acb61dd99ada38c109b87abf67e0da49684628a4": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:01.618341+00:00",
+      "recorded_at": "2026-12-03T12:43:01.618341+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=acacia.compute.herokuapp.com&type=CNAME"
     },
     "2f18c31868b0741e9c27f0471ca2cf03dc93579f7e04d2f6d835e441ad5b9665": {
       "data": {
@@ -56248,6 +56631,18 @@
       "observed_at": "2026-11-03T13:51:31.066033+00:00",
       "recorded_at": "2026-11-03T13:51:31.066033+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=viewa.mtrtb.com&type=AAAA"
+    },
+    "32f292b1dfa7c4ab9d3e3c89403ef4e097ec9fba9f33c69d346d91082a08417e": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:11.105467+00:00",
+      "recorded_at": "2026-12-03T12:43:11.105467+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=azalea.compute.herokuapp.com&type=A"
     },
     "32fba717bb26186d3694e06859b8789e0c94cd9239c84579541302ae30cf3eb3": {
       "data": {
@@ -63835,6 +64230,30 @@
       "recorded_at": "2026-11-29T15:37:17.937669+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=honeysuckle.compute.herokuapp.com&type=A"
     },
+    "3da1703b133f01e0f86005a6c80da30f7499245908bbc8b4c2c589ca3bde365a": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:apple.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:07.752674+00:00",
+      "recorded_at": "2026-12-03T12:43:07.752674+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=apple.compute.herokuapp.com&type=AAAA"
+    },
+    "3db43d14aed990762b2b5858e255647bf393598c6ee30d17000d59fc1969e6e9": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:agave.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:02.559126+00:00",
+      "recorded_at": "2026-12-03T12:43:02.559126+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=agave.compute.herokuapp.com&type=A"
+    },
     "3dc4d9cda1aa39343c25b4b163eb018240c109d551d91b8507c2a0bbdb613b10": {
       "data": {
         "answers": [
@@ -68246,6 +68665,18 @@
       "recorded_at": "2026-11-21T14:42:07.597970+00:00",
       "source": "direct-root-probe"
     },
+    "4349b90aed20c9f9d5c677a6e632a051aecaaf00865e629f486bc9ce1424fc95": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:06.056056+00:00",
+      "recorded_at": "2026-12-03T12:43:06.056056+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=anemone.compute.herokuapp.com&type=AAAA"
+    },
     "434ea7d387ed24e3f6764fc15b0a92be45dff8b52034d9856996bb80065d2c96": {
       "data": {
         "answers": [],
@@ -69255,6 +69686,18 @@
       "observed_at": "2026-11-03T13:45:06.462040+00:00",
       "recorded_at": "2026-11-03T13:45:06.462040+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=sunsetpotential.com&type=A"
+    },
+    "445e2cdeb860ccfc4be9094e1b75339b2116a0a89be2ce09602d7f7ada4c1f28": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:anise.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:06.923592+00:00",
+      "recorded_at": "2026-12-03T12:43:06.923592+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=anise.compute.herokuapp.com&type=AAAA"
     },
     "4464725908632847c48ba413abb8c06b66de480bd1d9a0f41e5ce44306637953": {
       "data": {
@@ -72422,6 +72865,18 @@
       "recorded_at": "2026-12-03T07:29:47.312006+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=ipinfo.myweb3id.io&type=A"
     },
+    "487f9b89ef74c439121b59f99917c0975018602ed77a0e7420b8abf86d635d55": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:06.056056+00:00",
+      "recorded_at": "2026-12-03T12:43:06.056056+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=anemone.compute.herokuapp.com&type=A"
+    },
     "48874fc54e614f23a8e4e1b4865f8a0b1bf3d90abf0cb672a95c13d8d4d739d2": {
       "data": {
         "answers": [
@@ -73751,6 +74206,18 @@
       "observed_at": "2026-11-30T19:20:29.003911+00:00",
       "recorded_at": "2026-11-30T19:20:29.003911+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=www.controlium.net&type=AAAA"
+    },
+    "4aa60e35084aa9fb70d4f41524216a30b5b6d5e4dadc44c9ea3494daabe988f9": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:04.319927+00:00",
+      "recorded_at": "2026-12-03T12:43:04.319927+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=aloe.compute.herokuapp.com&type=A"
     },
     "4ab16bbff663c81fc3066344c478a54ccf672f00bac45e5d847b93c176bdda11": {
       "data": {
@@ -75087,6 +75554,18 @@
       "observed_at": "2026-11-04T14:37:35.717575+00:00",
       "recorded_at": "2026-11-04T14:37:35.717575+00:00",
       "source": "direct-root-probe"
+    },
+    "4cce0a2f60ef82790a7ba0e449a3bf3bd480cde044c7d25d65e6cad3c967ea17": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:anise.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:06.923592+00:00",
+      "recorded_at": "2026-12-03T12:43:06.923592+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=anise.compute.herokuapp.com&type=CNAME"
     },
     "4cd1d2e6de6e135be510658c90a5ffd5953939f3a5321e7807d7dc998dd6f18c": {
       "data": {
@@ -77622,6 +78101,77 @@
       "observed_at": "2026-11-05T14:42:29.805795+00:00",
       "recorded_at": "2026-11-05T14:42:29.805795+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=bizarreclassify.com&type=AAAA"
+    },
+    "4fc4f3674cf71d1fa92795f66381330c179bc900f5cc630ac4eb22ed0ad4a22b": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "anise.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "anise.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "anise.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "anise.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "anise.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "anise.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "anise.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "anise.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:anise.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:06.923592+00:00",
+      "recorded_at": "2026-12-03T12:43:06.923592+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=anise.compute.herokuapp.com&type=NS"
     },
     "4fc9ac249d870726b0a1685410d4daee28fa460fb6484d550fe21675c4f3f48a": {
       "data": {
@@ -84450,6 +85000,18 @@
       "recorded_at": "2026-11-09T16:27:07.513646+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=macromint.net&type=A"
     },
+    "5860950a63c51c8eb4da0743bc0404b8b309e5d41d154651076c8696679da03f": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:11.105467+00:00",
+      "recorded_at": "2026-12-03T12:43:11.105467+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=azalea.compute.herokuapp.com&type=CNAME"
+    },
     "58664ac4fbc3a5392d6ef87d53b3e667e117dd7ebe9122f34b71241f5267b02b": {
       "data": {
         "answers": [],
@@ -86681,6 +87243,77 @@
       "observed_at": "2026-11-23T18:15:29.118402+00:00",
       "recorded_at": "2026-11-23T18:15:29.118402+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=aloe.compute.herokuapp.com&type=AAAA"
+    },
+    "5b53a1909a9d148cd7b06b2de3de6720572c9fce771866734c71d11b41d2f672": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "banyan.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "banyan.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "banyan.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "banyan.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "banyan.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "banyan.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "banyan.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "banyan.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:11.948102+00:00",
+      "recorded_at": "2026-12-03T12:43:11.948102+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=banyan.compute.herokuapp.com&type=NS"
     },
     "5b568a413f58ed68d8e34382ea79f1e1fe7ff528feab30c85d5888b063c14be1": {
       "data": {
@@ -92081,6 +92714,18 @@
       "recorded_at": "2026-11-30T19:19:22.636766+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=ginger.compute.herokuapp.com&type=AAAA"
     },
+    "629d43fae0ef04eee15c1bae975f38fcad805d9f90d944b4d6ce72d3b4353feb": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:ash.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:08.580523+00:00",
+      "recorded_at": "2026-12-03T12:43:08.580523+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=ash.compute.herokuapp.com&type=A"
+    },
     "629d8767a28a60dd9ac7f9001870a811cc5c0ad237044f98019d9c5d80d769c6": {
       "data": {
         "answers": [
@@ -93835,6 +94480,18 @@
       "recorded_at": "2026-11-22T14:39:28.513637+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=beachvibesnow.com&type=AAAA"
     },
+    "648e7d74c42043f967a6c6695c47787c7af6c1110f0ad35a2bfb60ca3aa88e8e": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:barberry.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:13.664421+00:00",
+      "recorded_at": "2026-12-03T12:43:13.664421+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=barberry.compute.herokuapp.com&type=A"
+    },
     "64a08e22f12aac39881379a275c05601c039781734c8e5609052c658461c7f8b": {
       "data": {
         "body_bytes": 225,
@@ -94589,6 +95246,18 @@
       "observed_at": "2026-12-02T02:43:43.899328+00:00",
       "recorded_at": "2026-12-02T02:43:43.899328+00:00",
       "source": "direct-root-probe"
+    },
+    "65abfb4c6bed96bc91ccae5a9bbd29deadaba67c9b24626350f51003d0f9cbeb": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:anise.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:06.923592+00:00",
+      "recorded_at": "2026-12-03T12:43:06.923592+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=anise.compute.herokuapp.com&type=A"
     },
     "65be5c6bf489f3c420feba03ff0e6b1b9ce930660629632a5e61f3c26f6ecdd5": {
       "data": {
@@ -96533,6 +97202,77 @@
       "recorded_at": "2026-11-04T14:37:30.889834+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=1790814041700313-3401190136-138.ppv2.mtrtb.com&type=AAAA"
     },
+    "68d6950f8a6816153614b9b5e016520d923e70868fae1bf2d896273a800915f7": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "acacia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "acacia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "acacia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "acacia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "acacia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "acacia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "acacia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "acacia.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:01.618341+00:00",
+      "recorded_at": "2026-12-03T12:43:01.618341+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=acacia.compute.herokuapp.com&type=NS"
+    },
     "68deb7cc9a2169dfe2ef08b6081d24cb4502fed83c6c04f8adee2c7c6114a195": {
       "data": {
         "answers": [],
@@ -98078,6 +98818,18 @@
       "observed_at": "2026-11-21T14:42:53.789215+00:00",
       "recorded_at": "2026-11-21T14:42:53.789215+00:00",
       "source": "direct-root-probe"
+    },
+    "6aef91ea80a9f8d0d9c351d90080b11150fd591db682e8240fa52e2d3ba86d29": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:11.948102+00:00",
+      "recorded_at": "2026-12-03T12:43:11.948102+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=banyan.compute.herokuapp.com&type=CNAME"
     },
     "6afb964ea14bda93910adf20917d203e488e044ec736f8fff77c8073147fdb09": {
       "data": {
@@ -100140,6 +100892,18 @@
       "observed_at": "2026-11-30T19:20:35.935094+00:00",
       "recorded_at": "2026-11-30T19:20:35.935094+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=www.tracookiepixel.xyz&type=AAAA"
+    },
+    "6dd506f86436b75230cdc113fb73b4af1dec21fdf16ee6ec12d2e1a0d37772f5": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:06.056056+00:00",
+      "recorded_at": "2026-12-03T12:43:06.056056+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=anemone.compute.herokuapp.com&type=CNAME"
     },
     "6dddbfafcb75f7e9623714a060a45f7fde48000cfcd0f8295cd2fb0e2728ae3f": {
       "data": {
@@ -103373,6 +104137,18 @@
       "recorded_at": "2026-11-03T13:45:13.491717+00:00",
       "source": "direct-root-probe"
     },
+    "7301d1d0d39bfd734bf0f386e5f345187fd17890f2adbcdf7e1f86f6a603259c": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:01.618341+00:00",
+      "recorded_at": "2026-12-03T12:43:01.618341+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=acacia.compute.herokuapp.com&type=A"
+    },
     "730232fe4f892a5c9bb8b8fb1a266604ef6c6f874c4ea1b60e0675c7b34eea70": {
       "data": {
         "body_bytes": 225,
@@ -105801,6 +106577,77 @@
       "recorded_at": "2026-11-30T19:18:58.841628+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=abelia.compute.herokuapp.com&type=CNAME"
     },
+    "762b1209bbd4cff6b4aa380a5656d8d7314d27f52888293962d9b85cb427d264": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "avocado.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "avocado.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "avocado.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "avocado.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "avocado.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "avocado.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "avocado.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "avocado.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:10.257184+00:00",
+      "recorded_at": "2026-12-03T12:43:10.257184+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=avocado.compute.herokuapp.com&type=NS"
+    },
     "762c27d8427c3fd57a759ee0b3185b25ee2484e2f17615a8e310504dcfdd06c2": {
       "data": {
         "answers": [],
@@ -106592,6 +107439,18 @@
       "observed_at": "2026-11-30T19:20:44.074227+00:00",
       "recorded_at": "2026-11-30T19:20:44.074227+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=adv45.volasim.com&type=NS"
+    },
+    "77424b0e580bdbbd9d463af9f91cf820467af20e7e2a7198ea84ee8512fe3acc": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:alder.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:03.434689+00:00",
+      "recorded_at": "2026-12-03T12:43:03.434689+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=alder.compute.herokuapp.com&type=CNAME"
     },
     "774d095a49a0c06c007acebd2510b4743a1cfb88ee8c3da8678564746f840847": {
       "data": {
@@ -109420,6 +110279,18 @@
       "recorded_at": "2026-12-02T02:42:59.233335+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=orchid.compute.herokuapp.com&type=A"
     },
+    "7a99b72a52dc3df9512d880784af631c4ed44b9acc7bdaa1dd139004fe8a6d6b": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:00.664001+00:00",
+      "recorded_at": "2026-12-03T12:43:00.664001+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=abelia.compute.herokuapp.com&type=CNAME"
+    },
     "7aa2ed675f6beec86d978a47eb280556446fcdeee6d6f00cc711df59ed8bc94d": {
       "data": {
         "answers": [],
@@ -109496,6 +110367,18 @@
       "observed_at": null,
       "recorded_at": "2026-11-20T14:27:02.607939+00:00",
       "source": "https://api.platform.censys.io/v3/global/asset/certificate/d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17"
+    },
+    "7aebc06119cbf242489dff96f8af4a16f2893c76df0ce67db60cf5405074e12e": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:10.257184+00:00",
+      "recorded_at": "2026-12-03T12:43:10.257184+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=avocado.compute.herokuapp.com&type=AAAA"
     },
     "7afbbe34e37127373f24686a84f8ccd748a7eac768afc0f557cd2f74f7d35fea": {
       "data": {
@@ -112955,6 +113838,18 @@
       "recorded_at": "2026-12-03T07:30:46.279957+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=d147nolwbekx2b.cloudfront.net&type=AAAA"
     },
+    "80ab29a83dc192607a4e0f77e2f0ade83600af853524e3c95b1132c45ff3cdc3": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:11.948102+00:00",
+      "recorded_at": "2026-12-03T12:43:11.948102+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=banyan.compute.herokuapp.com&type=AAAA"
+    },
     "80b51cb5aa1fc2aed3968631415665b3d1bbc15973070b1bfd44740d2b4433f2": {
       "data": {
         "answers": [],
@@ -116240,6 +117135,18 @@
       "observed_at": "2026-11-18T15:44:26.727655+00:00",
       "recorded_at": "2026-11-18T15:44:26.727655+00:00",
       "source": "direct-root-probe"
+    },
+    "8590b1730dac316ad99fc15c39e53f7523f634e08955ba9cdcb7a7b1a4d409cd": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:alder.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:03.434689+00:00",
+      "recorded_at": "2026-12-03T12:43:03.434689+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=alder.compute.herokuapp.com&type=A"
     },
     "85974118e9a8b5c37369759f6a48559fe6d5bc85412c2034826f21d15a74c09d": {
       "data": {
@@ -120413,6 +121320,18 @@
       "observed_at": "2026-11-10T14:57:05.552743+00:00",
       "recorded_at": "2026-11-10T14:57:05.552743+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=penslice.com&type=NS"
+    },
+    "8be0e7800390f6ec73372c2267c06aa9fd866f2560adac5bf1e91fae13bd23fa": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:01.618341+00:00",
+      "recorded_at": "2026-12-03T12:43:01.618341+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=acacia.compute.herokuapp.com&type=AAAA"
     },
     "8be2be665af86bfa09d5256eee0813ffb98e6b5ad7fb554ecd0b8bf8e2056fc2": {
       "data": {
@@ -125267,6 +126186,18 @@
       "recorded_at": "2026-11-23T18:15:52.825083+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=gingko.compute.herokuapp.com&type=CNAME"
     },
+    "91e59643107aaa54928980086d0bb980284c43f66c028c0bafea567e0bd71989": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:barberry.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:13.664421+00:00",
+      "recorded_at": "2026-12-03T12:43:13.664421+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=barberry.compute.herokuapp.com&type=AAAA"
+    },
     "91edb5d5a774308a01a0c5b44019d0c23619ad04d0d9bed2c2cbb0483f33a0f3": {
       "data": {
         "answers": [],
@@ -128268,6 +129199,18 @@
       "recorded_at": "2026-11-30T19:19:53.247494+00:00",
       "source": "direct-root-probe"
     },
+    "96007bde1e58037bb0e090e58d9c3c6339a9195ed40a99789b8241c916fb5c71": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:00.664001+00:00",
+      "recorded_at": "2026-12-03T12:43:00.664001+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=abelia.compute.herokuapp.com&type=AAAA"
+    },
     "96023dc97c229fff013678afa7638b2479ac83adc48f003ef0b0c9f22adc7f1e": {
       "data": {
         "answers": [],
@@ -130235,6 +131178,18 @@
       "recorded_at": "2026-11-06T14:20:26.514297+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=cooperatedisinfect.net&type=AAAA"
     },
+    "99061a45c21228397546305f2700252929c432d8592bbd7bd28649a9773a95f7": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:ash.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:08.580523+00:00",
+      "recorded_at": "2026-12-03T12:43:08.580523+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=ash.compute.herokuapp.com&type=AAAA"
+    },
     "991b8e023d6b37d7cc0ba0637c693c98febe83274929b95b7313d104e463b485": {
       "data": {
         "answers": [],
@@ -130340,6 +131295,18 @@
       "observed_at": "2026-11-03T13:51:08.910991+00:00",
       "recorded_at": "2026-11-03T13:51:08.910991+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=strangegarden.org&type=A"
+    },
+    "992e9b4bd53edc46137d68f6186784c9b65a78dba8a9476c2d5d443d6ff26bed": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:12.798055+00:00",
+      "recorded_at": "2026-12-03T12:43:12.798055+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=baobab.compute.herokuapp.com&type=A"
     },
     "9935c6aee65705f4180a3578b8e9d2c39d8253676e26dea7608f8bbe9541f08a": {
       "data": {
@@ -136797,6 +137764,18 @@
       "recorded_at": "2026-11-18T15:43:53.042651+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=rhododendron.compute.herokuapp.com&type=AAAA"
     },
+    "a1fd06a550e51b9b5f9e0178494d9d4932ef33127bb7ea5b22f1005bd10425ec": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:00.664001+00:00",
+      "recorded_at": "2026-12-03T12:43:00.664001+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=abelia.compute.herokuapp.com&type=A"
+    },
     "a20412179ccf9326225a9c15e61e270a77391545a4da1bc575e0ce9a9c9710b9": {
       "data": {
         "authenticated": false,
@@ -137690,6 +138669,18 @@
       "observed_at": "2026-11-21T14:42:10.500680+00:00",
       "recorded_at": "2026-11-21T14:42:10.500680+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=alder.compute.herokuapp.com&type=A"
+    },
+    "a395cd31e6781f244bb5638783f72225e5c9c38e0c7e401e0343cf0b75e30a07": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:ash.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:08.580523+00:00",
+      "recorded_at": "2026-12-03T12:43:08.580523+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=ash.compute.herokuapp.com&type=CNAME"
     },
     "a39608242db6232b196127801ce4afbd1cd87013ce2eb3c94cb3cdf80b529014": {
       "data": {
@@ -142991,6 +143982,77 @@
       "recorded_at": "2026-11-30T19:19:01.898309+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=aloe.compute.herokuapp.com&type=A"
     },
+    "ab634e81a5cd05cd4893d9b42296a1bf8192e92e63db00ddb619bffa363a9463": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "agave.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "agave.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "agave.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "agave.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "agave.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "agave.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "agave.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "agave.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:agave.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:02.559126+00:00",
+      "recorded_at": "2026-12-03T12:43:02.559126+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=agave.compute.herokuapp.com&type=NS"
+    },
     "ab6c2fb77a6f43a0a6175dcaf8b6d893d72e7688c156e69b8542e458e9d9b2f3": {
       "data": {
         "answers": [
@@ -143376,6 +144438,77 @@
       "observed_at": "2026-12-02T02:43:46.412177+00:00",
       "recorded_at": "2026-12-02T02:43:46.412177+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=blog.mydsp.io&type=AAAA"
+    },
+    "abf9ca34b0dcd9ba76e717b557c33bc4b032c0631d0d0d6d719967fea23e69cc": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "anemone.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "anemone.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "anemone.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "anemone.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "anemone.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "anemone.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "anemone.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "anemone.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:06.056056+00:00",
+      "recorded_at": "2026-12-03T12:43:06.056056+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=anemone.compute.herokuapp.com&type=NS"
     },
     "ac06e4b79ba6a29d3207cef8d6adee34c4e75b7bff10bac96f4e09c7d48156bf": {
       "data": {
@@ -151419,6 +152552,18 @@
       "recorded_at": "2026-11-05T14:42:13.622120+00:00",
       "source": "direct-root-probe"
     },
+    "b72cb1ee734e8731069eae676505f362dc36046d7137e7291f3e4961d40ccab6": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:12.798055+00:00",
+      "recorded_at": "2026-12-03T12:43:12.798055+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=baobab.compute.herokuapp.com&type=AAAA"
+    },
     "b7348fc4ab0917d6605d015e4d2ec4a8869937e6738153d1c76e0a359cc4c97e": {
       "data": {
         "answers": [],
@@ -151718,6 +152863,77 @@
       "observed_at": "2026-11-06T14:20:11.307162+00:00",
       "recorded_at": "2026-11-06T14:20:11.307162+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=cn.k8s.dashboard.mtrtb.com&type=CNAME"
+    },
+    "b7a0e9ac816a54e51076826187c5224d52e424e05992d2e943ea3bd4ece5d363": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "ash.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "ash.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "ash.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "ash.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "ash.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "ash.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "ash.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "ash.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:ash.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:08.580523+00:00",
+      "recorded_at": "2026-12-03T12:43:08.580523+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=ash.compute.herokuapp.com&type=NS"
     },
     "b7a5c1ef11b470a77c82b742e78d60c5a4847ff2755c995fb5685ef92d640b17": {
       "data": {
@@ -152029,6 +153245,18 @@
       "observed_at": "2026-12-03T07:30:29.240588+00:00",
       "recorded_at": "2026-12-03T07:30:29.240588+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=rose.compute.herokuapp.com&type=AAAA"
+    },
+    "b812ec61d63d29cd2fbbdc6d33d0c47de4cf73d5f5994396f2a9c1f46fddae0c": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:04.319927+00:00",
+      "recorded_at": "2026-12-03T12:43:04.319927+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=aloe.compute.herokuapp.com&type=CNAME"
     },
     "b814829eddd8f96677ce203d398c354c49e89b73078d67922f16f8e60a21f473": {
       "data": {
@@ -153464,6 +154692,18 @@
       "recorded_at": "2026-11-25T17:16:42.068200+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=guardian.auth0.com&type=A"
     },
+    "ba3dffa4c935d733e81bee3aab4afe30fcc6bd9fc3cd69675b03af258dfe7644": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:apple.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:07.752674+00:00",
+      "recorded_at": "2026-12-03T12:43:07.752674+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=apple.compute.herokuapp.com&type=CNAME"
+    },
     "ba3e4e13c51a22de914f150284f3891608bd870bea7f87684926daa1ae402325": {
       "data": {
         "answers": [],
@@ -154677,6 +155917,77 @@
       "observed_at": "2026-11-16T15:52:07.626540+00:00",
       "recorded_at": "2026-11-16T15:52:07.626540+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=deducedefend.com&type=A"
+    },
+    "bbf882ff259a6730ba9fda632c063e548bf0038c287105c1a3169876da2084a4": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "azalea.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "azalea.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "azalea.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "azalea.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "azalea.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "azalea.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "azalea.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "azalea.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:11.105467+00:00",
+      "recorded_at": "2026-12-03T12:43:11.105467+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=azalea.compute.herokuapp.com&type=NS"
     },
     "bbf9e5ba029e03b2a2c67b4209057e7f74b704d8e5a383b8d26394fa6648eaa2": {
       "data": {
@@ -157891,6 +159202,18 @@
       "recorded_at": "2026-11-27T15:40:25.137395+00:00",
       "source": "https://api.platform.censys.io/v3/global/asset/certificate/6475365cb2762bf2f574a7158be2ff558f963a6090ccaf8ea241426a3df14047"
     },
+    "c0e52751ea913a915f5a3bed8dd07d97277f64b2dfbab921d274e00713a5daf2": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:10.257184+00:00",
+      "recorded_at": "2026-12-03T12:43:10.257184+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=avocado.compute.herokuapp.com&type=CNAME"
+    },
     "c0ee60938ae25fc90574a421c42eed0c4d71965a3a7172b9adcbf02a271e899c": {
       "data": {
         "answers": [
@@ -160976,6 +162299,18 @@
       "recorded_at": "2026-11-30T19:20:32.858930+00:00",
       "source": "direct-root-probe"
     },
+    "c528dbf3a62330bd082f7bb805f1d4d70e221dbcfbcedce37cc86e9e3530e456": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:11.105467+00:00",
+      "recorded_at": "2026-12-03T12:43:11.105467+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=azalea.compute.herokuapp.com&type=AAAA"
+    },
     "c5290db08e8a056147d47eb4e5766e413f6842c59b31326dbcbc802816fd5c0a": {
       "data": {
         "body_bytes": 162,
@@ -161489,6 +162824,18 @@
       "observed_at": "2026-11-20T15:30:27.040016+00:00",
       "recorded_at": "2026-11-20T15:30:27.040016+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=bayberry.compute.herokuapp.com&type=A"
+    },
+    "c5eb59cea2613bd152b10566f485b5103f4694308a447b52e55c8dd91f249600": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:aster.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:09.443424+00:00",
+      "recorded_at": "2026-12-03T12:43:09.443424+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=aster.compute.herokuapp.com&type=AAAA"
     },
     "c5ec7e70067f4fce59ef377b1f7abbd8cd35371e4dc3c5f525dee3d1f5cc4c45": {
       "data": {
@@ -172812,6 +174159,18 @@
       "recorded_at": "2026-11-03T13:37:04.982408+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=windomination.com&type=CNAME"
     },
+    "d5ef479a6925c3e735763eedee966fd3f53e28a41750217223f831f414089fd8": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:aster.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:09.443424+00:00",
+      "recorded_at": "2026-12-03T12:43:09.443424+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=aster.compute.herokuapp.com&type=A"
+    },
     "d5f5f64682f8aa2be761074905a996ec7bf0e626ba57ef41b834c132fa677eda": {
       "data": {
         "authenticated": false,
@@ -174085,6 +175444,18 @@
       "observed_at": "2026-11-12T15:19:54.862876+00:00",
       "recorded_at": "2026-11-12T15:19:54.862876+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=velvetpremier.com&type=NS"
+    },
+    "d82f2559c73538487672b9917992f3341d4df8bfbe1925bab9fbbc1acf819ed1": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:aster.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:09.443424+00:00",
+      "recorded_at": "2026-12-03T12:43:09.443424+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=aster.compute.herokuapp.com&type=CNAME"
     },
     "d830ff2eea7f1b0d27b5a1fe3621c258b13ff6d067e64fd81f80cc86990f0003": {
       "data": {
@@ -175745,6 +177116,77 @@
       "observed_at": "2026-11-28T15:36:11.156294+00:00",
       "recorded_at": "2026-11-28T15:36:11.156294+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=willow.compute.herokuapp.com&type=A"
+    },
+    "da38cc4458cb64b626f86421f5392cc184d83de21acef7400b8272c05a0b8431": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "apple.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "apple.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "apple.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "apple.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "apple.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "apple.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "apple.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "apple.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:apple.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:07.752674+00:00",
+      "recorded_at": "2026-12-03T12:43:07.752674+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=apple.compute.herokuapp.com&type=NS"
     },
     "da3f038ca64c858ac6428f913a4c879e25d96c71fb0e533a08606d10c952b97e": {
       "data": {
@@ -180788,6 +182230,77 @@
       "recorded_at": "2026-11-24T17:50:51.158091+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=ginger.compute.herokuapp.com&type=CNAME"
     },
+    "e035d36c7788bd685701d4c88dff6c37754eab2fd52274cda7161f4b79330f30": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "abelia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "abelia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "abelia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "abelia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "abelia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "abelia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "abelia.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "abelia.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:00.664001+00:00",
+      "recorded_at": "2026-12-03T12:43:00.664001+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=abelia.compute.herokuapp.com&type=NS"
+    },
     "e04244aadd5280d2a3ccbe40815ee53b9ab2b9466badc402b1c0b888d5ff6ccc": {
       "data": {
         "error": "CalledProcessError",
@@ -183403,6 +184916,18 @@
       "observed_at": "2026-11-28T15:35:43.596375+00:00",
       "recorded_at": "2026-11-28T15:35:43.596375+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=crocus.compute.herokuapp.com&type=CNAME"
+    },
+    "e34444741a9c5ab5703f043898df5977876091b65f29cf7a6e63e58935884db2": {
+      "data": {
+        "answers": [],
+        "query_type": "A",
+        "status": 0
+      },
+      "indicator": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:10.257184+00:00",
+      "recorded_at": "2026-12-03T12:43:10.257184+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=avocado.compute.herokuapp.com&type=A"
     },
     "e34a6fd7708b6d3883875f0e2c533ba4040c04c2459fede4e96b9effa77676e9": {
       "data": {
@@ -187849,6 +189374,77 @@
       "recorded_at": "2026-12-02T02:42:37.085396+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=iris.compute.herokuapp.com&type=CNAME"
     },
+    "e867691cb269005a9580fc34086948d6445c4762d0e3df7017d2c3e26d656f09": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "aster.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "aster.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "aster.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "aster.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "aster.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "aster.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "aster.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "aster.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:aster.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:09.443424+00:00",
+      "recorded_at": "2026-12-03T12:43:09.443424+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=aster.compute.herokuapp.com&type=NS"
+    },
     "e86f60c9259dc87023ee7aaec70a1b8288c24e40ef2c53b97b167d74f51b51aa": {
       "data": {
         "authenticated": false,
@@ -189056,6 +190652,18 @@
       "recorded_at": "2026-11-30T19:19:56.555999+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=va03.ingress.herokuapp.com&type=CNAME"
     },
+    "e9ef721ce7250f312802f599290054672f5e0fbfea0f0d4810bebabcf6c4197c": {
+      "data": {
+        "answers": [],
+        "query_type": "CNAME",
+        "status": 0
+      },
+      "indicator": "domain:agave.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:02.559126+00:00",
+      "recorded_at": "2026-12-03T12:43:02.559126+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=agave.compute.herokuapp.com&type=CNAME"
+    },
     "e9f3a1d93afa1b8d2e7c6d4f661fedc6a5a480981f5974764ceec9dff0c30e9d": {
       "data": {
         "answers": [],
@@ -189258,6 +190866,18 @@
       "observed_at": "2026-11-22T14:39:08.105765+00:00",
       "recorded_at": "2026-11-22T14:39:08.105765+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=antperspective.com&type=AAAA"
+    },
+    "ea12d81154611d44c789b62d6d55235fc219af72074dc5369c5457f800cdb6e4": {
+      "data": {
+        "answers": [],
+        "query_type": "AAAA",
+        "status": 0
+      },
+      "indicator": "domain:alder.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:03.434689+00:00",
+      "recorded_at": "2026-12-03T12:43:03.434689+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=alder.compute.herokuapp.com&type=AAAA"
     },
     "ea16717dd37c36a537cd07d11d4c5524594d692325049aae2d1104f6a619376b": {
       "data": {
@@ -191528,6 +193148,77 @@
       "observed_at": "2026-11-05T14:42:39.072734+00:00",
       "recorded_at": "2026-11-05T14:42:39.072734+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=bypasscalculate.com&type=A"
+    },
+    "edf46167af97af18ea185c1f73811c1d802ee035f6d24d67b7bfd0f428c5f8eb": {
+      "data": {
+        "answers": [
+          {
+            "TTL": 3600,
+            "data": "dns1.p05.nsone.net.",
+            "name": "baobab.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns2.p05.nsone.net.",
+            "name": "baobab.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns3.p05.nsone.net.",
+            "name": "baobab.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "dns4.p05.nsone.net.",
+            "name": "baobab.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns01.herokudns.net.",
+            "name": "baobab.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns02.herokudns.net.",
+            "name": "baobab.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns03.herokudns.net.",
+            "name": "baobab.compute.herokuapp.com",
+            "type": 2
+          },
+          {
+            "TTL": 3600,
+            "data": "ns04.herokudns.net.",
+            "name": "baobab.compute.herokuapp.com",
+            "type": 2
+          }
+        ],
+        "nameservers": [
+          "dns1.p05.nsone.net",
+          "dns2.p05.nsone.net",
+          "dns3.p05.nsone.net",
+          "dns4.p05.nsone.net",
+          "ns01.herokudns.net",
+          "ns02.herokudns.net",
+          "ns03.herokudns.net",
+          "ns04.herokudns.net"
+        ],
+        "query_type": "NS",
+        "status": 0
+      },
+      "indicator": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns",
+      "observed_at": "2026-12-03T12:43:12.798055+00:00",
+      "recorded_at": "2026-12-03T12:43:12.798055+00:00",
+      "source": "https://cloudflare-dns.com/dns-query?name=baobab.compute.herokuapp.com&type=NS"
     },
     "ee11e1961906b5c688fa9cd6c418908493ed45969f6566d0f57b83894f714c5a": {
       "data": {
@@ -204091,289 +205782,337 @@
     {
       "target": "domain:barberry.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:barley.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:basil.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:bayberry.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:beet.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:begonia.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:birch.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:borage.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:bougainvillea.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:camellia.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:cherry.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:crocus.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:eucalyptus.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:ficus.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:fuchsia.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:geranium.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:ginger.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:gingko.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:heather.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:hibiscus.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:holly.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:honeysuckle.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:hydrangea.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:iris.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:ivy.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:jacaranda.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:lavender.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:lilac.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:lotus.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:magnolia.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:neem.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:oak.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:orchid.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:pear.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:peony.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:pine.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:plum.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:plumeria.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:primrose.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:redbud.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:redwood.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:rhododendron.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:rose.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:shamrock.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:spruce.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:willow.compute.herokuapp.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:auth.emag.bg",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
       "target": "domain:edge.tenants.auth0.com",
       "tasks": [
-        "measure"
+        "measure",
+        "dns"
       ]
     },
     {
@@ -204383,171 +206122,240 @@
       ]
     },
     {
+      "target": "domain:guardian.auth0.com",
+      "tasks": [
+        "dns",
+        "measure"
+      ]
+    },
+    {
+      "target": "domain:webtask.auth0.com",
+      "tasks": [
+        "dns",
+        "measure"
+      ]
+    },
+    {
+      "target": "domain:www.commonclever.com",
+      "tasks": [
+        "dns",
+        "measure"
+      ]
+    },
+    {
       "target": "domain:cottonbread.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:cranberrybear.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:cropcritique.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:crossoverdue.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:d147nolwbekx2b.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:d19oo8r6k9oumb.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:d1fcoizt7mje85.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:d1fzw0miu1r9rc.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:d1x4e580sn23dn.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:d23625plpxg1yn.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:d2epnp0vokbtl7.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:d2f4zpg1mgzwov.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:d39619tdxn6mhj.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:d8lmy5wyiokrq.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:damageconsider.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:dcv2rnj2ograe.cloudfront.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:deardrill.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:dediccatedconsideration.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:deducedefend.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:deliverconcern.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:densefoot.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:desireeclipse.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:detaincharity.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:deterdiffusion.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
@@ -266548,6 +268356,726 @@
       "from": "domain:dtech.adtimizer.com",
       "kind": "connected-ip",
       "to": "ip:13.248.169.48"
+    },
+    {
+      "evidence": "e035d36c7788bd685701d4c88dff6c37754eab2fd52274cda7161f4b79330f30",
+      "from": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "e035d36c7788bd685701d4c88dff6c37754eab2fd52274cda7161f4b79330f30",
+      "from": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "e035d36c7788bd685701d4c88dff6c37754eab2fd52274cda7161f4b79330f30",
+      "from": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "e035d36c7788bd685701d4c88dff6c37754eab2fd52274cda7161f4b79330f30",
+      "from": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "e035d36c7788bd685701d4c88dff6c37754eab2fd52274cda7161f4b79330f30",
+      "from": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "e035d36c7788bd685701d4c88dff6c37754eab2fd52274cda7161f4b79330f30",
+      "from": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "e035d36c7788bd685701d4c88dff6c37754eab2fd52274cda7161f4b79330f30",
+      "from": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "e035d36c7788bd685701d4c88dff6c37754eab2fd52274cda7161f4b79330f30",
+      "from": "domain:abelia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "68d6950f8a6816153614b9b5e016520d923e70868fae1bf2d896273a800915f7",
+      "from": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "68d6950f8a6816153614b9b5e016520d923e70868fae1bf2d896273a800915f7",
+      "from": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "68d6950f8a6816153614b9b5e016520d923e70868fae1bf2d896273a800915f7",
+      "from": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "68d6950f8a6816153614b9b5e016520d923e70868fae1bf2d896273a800915f7",
+      "from": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "68d6950f8a6816153614b9b5e016520d923e70868fae1bf2d896273a800915f7",
+      "from": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "68d6950f8a6816153614b9b5e016520d923e70868fae1bf2d896273a800915f7",
+      "from": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "68d6950f8a6816153614b9b5e016520d923e70868fae1bf2d896273a800915f7",
+      "from": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "68d6950f8a6816153614b9b5e016520d923e70868fae1bf2d896273a800915f7",
+      "from": "domain:acacia.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "ab634e81a5cd05cd4893d9b42296a1bf8192e92e63db00ddb619bffa363a9463",
+      "from": "domain:agave.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "ab634e81a5cd05cd4893d9b42296a1bf8192e92e63db00ddb619bffa363a9463",
+      "from": "domain:agave.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "ab634e81a5cd05cd4893d9b42296a1bf8192e92e63db00ddb619bffa363a9463",
+      "from": "domain:agave.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "ab634e81a5cd05cd4893d9b42296a1bf8192e92e63db00ddb619bffa363a9463",
+      "from": "domain:agave.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "ab634e81a5cd05cd4893d9b42296a1bf8192e92e63db00ddb619bffa363a9463",
+      "from": "domain:agave.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "ab634e81a5cd05cd4893d9b42296a1bf8192e92e63db00ddb619bffa363a9463",
+      "from": "domain:agave.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "ab634e81a5cd05cd4893d9b42296a1bf8192e92e63db00ddb619bffa363a9463",
+      "from": "domain:agave.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "ab634e81a5cd05cd4893d9b42296a1bf8192e92e63db00ddb619bffa363a9463",
+      "from": "domain:agave.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "2c83c37da39a820824c404f88c3646016e3d21de3a244f64697510040fcc988c",
+      "from": "domain:alder.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "2c83c37da39a820824c404f88c3646016e3d21de3a244f64697510040fcc988c",
+      "from": "domain:alder.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "2c83c37da39a820824c404f88c3646016e3d21de3a244f64697510040fcc988c",
+      "from": "domain:alder.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "2c83c37da39a820824c404f88c3646016e3d21de3a244f64697510040fcc988c",
+      "from": "domain:alder.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "2c83c37da39a820824c404f88c3646016e3d21de3a244f64697510040fcc988c",
+      "from": "domain:alder.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "2c83c37da39a820824c404f88c3646016e3d21de3a244f64697510040fcc988c",
+      "from": "domain:alder.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "2c83c37da39a820824c404f88c3646016e3d21de3a244f64697510040fcc988c",
+      "from": "domain:alder.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "2c83c37da39a820824c404f88c3646016e3d21de3a244f64697510040fcc988c",
+      "from": "domain:alder.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "2d08222eda407960cc3fd2a961b11876ff644a249c30f810bef7f388d2c189c0",
+      "from": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "2d08222eda407960cc3fd2a961b11876ff644a249c30f810bef7f388d2c189c0",
+      "from": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "2d08222eda407960cc3fd2a961b11876ff644a249c30f810bef7f388d2c189c0",
+      "from": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "2d08222eda407960cc3fd2a961b11876ff644a249c30f810bef7f388d2c189c0",
+      "from": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "2d08222eda407960cc3fd2a961b11876ff644a249c30f810bef7f388d2c189c0",
+      "from": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "2d08222eda407960cc3fd2a961b11876ff644a249c30f810bef7f388d2c189c0",
+      "from": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "2d08222eda407960cc3fd2a961b11876ff644a249c30f810bef7f388d2c189c0",
+      "from": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "2d08222eda407960cc3fd2a961b11876ff644a249c30f810bef7f388d2c189c0",
+      "from": "domain:aloe.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "07369c70727644577ad526ecb2266913e04411fa7820f4dd205f6c7353b34676",
+      "from": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "07369c70727644577ad526ecb2266913e04411fa7820f4dd205f6c7353b34676",
+      "from": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "07369c70727644577ad526ecb2266913e04411fa7820f4dd205f6c7353b34676",
+      "from": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "07369c70727644577ad526ecb2266913e04411fa7820f4dd205f6c7353b34676",
+      "from": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "07369c70727644577ad526ecb2266913e04411fa7820f4dd205f6c7353b34676",
+      "from": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "07369c70727644577ad526ecb2266913e04411fa7820f4dd205f6c7353b34676",
+      "from": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "07369c70727644577ad526ecb2266913e04411fa7820f4dd205f6c7353b34676",
+      "from": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "07369c70727644577ad526ecb2266913e04411fa7820f4dd205f6c7353b34676",
+      "from": "domain:amaryllis.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "abf9ca34b0dcd9ba76e717b557c33bc4b032c0631d0d0d6d719967fea23e69cc",
+      "from": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "abf9ca34b0dcd9ba76e717b557c33bc4b032c0631d0d0d6d719967fea23e69cc",
+      "from": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "abf9ca34b0dcd9ba76e717b557c33bc4b032c0631d0d0d6d719967fea23e69cc",
+      "from": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "abf9ca34b0dcd9ba76e717b557c33bc4b032c0631d0d0d6d719967fea23e69cc",
+      "from": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "abf9ca34b0dcd9ba76e717b557c33bc4b032c0631d0d0d6d719967fea23e69cc",
+      "from": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "abf9ca34b0dcd9ba76e717b557c33bc4b032c0631d0d0d6d719967fea23e69cc",
+      "from": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "abf9ca34b0dcd9ba76e717b557c33bc4b032c0631d0d0d6d719967fea23e69cc",
+      "from": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "abf9ca34b0dcd9ba76e717b557c33bc4b032c0631d0d0d6d719967fea23e69cc",
+      "from": "domain:anemone.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "4fc4f3674cf71d1fa92795f66381330c179bc900f5cc630ac4eb22ed0ad4a22b",
+      "from": "domain:anise.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "4fc4f3674cf71d1fa92795f66381330c179bc900f5cc630ac4eb22ed0ad4a22b",
+      "from": "domain:anise.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "4fc4f3674cf71d1fa92795f66381330c179bc900f5cc630ac4eb22ed0ad4a22b",
+      "from": "domain:anise.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "4fc4f3674cf71d1fa92795f66381330c179bc900f5cc630ac4eb22ed0ad4a22b",
+      "from": "domain:anise.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "4fc4f3674cf71d1fa92795f66381330c179bc900f5cc630ac4eb22ed0ad4a22b",
+      "from": "domain:anise.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "4fc4f3674cf71d1fa92795f66381330c179bc900f5cc630ac4eb22ed0ad4a22b",
+      "from": "domain:anise.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "4fc4f3674cf71d1fa92795f66381330c179bc900f5cc630ac4eb22ed0ad4a22b",
+      "from": "domain:anise.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "4fc4f3674cf71d1fa92795f66381330c179bc900f5cc630ac4eb22ed0ad4a22b",
+      "from": "domain:anise.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "da38cc4458cb64b626f86421f5392cc184d83de21acef7400b8272c05a0b8431",
+      "from": "domain:apple.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "da38cc4458cb64b626f86421f5392cc184d83de21acef7400b8272c05a0b8431",
+      "from": "domain:apple.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "da38cc4458cb64b626f86421f5392cc184d83de21acef7400b8272c05a0b8431",
+      "from": "domain:apple.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "da38cc4458cb64b626f86421f5392cc184d83de21acef7400b8272c05a0b8431",
+      "from": "domain:apple.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "da38cc4458cb64b626f86421f5392cc184d83de21acef7400b8272c05a0b8431",
+      "from": "domain:apple.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "da38cc4458cb64b626f86421f5392cc184d83de21acef7400b8272c05a0b8431",
+      "from": "domain:apple.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "da38cc4458cb64b626f86421f5392cc184d83de21acef7400b8272c05a0b8431",
+      "from": "domain:apple.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "da38cc4458cb64b626f86421f5392cc184d83de21acef7400b8272c05a0b8431",
+      "from": "domain:apple.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "b7a0e9ac816a54e51076826187c5224d52e424e05992d2e943ea3bd4ece5d363",
+      "from": "domain:ash.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "b7a0e9ac816a54e51076826187c5224d52e424e05992d2e943ea3bd4ece5d363",
+      "from": "domain:ash.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "b7a0e9ac816a54e51076826187c5224d52e424e05992d2e943ea3bd4ece5d363",
+      "from": "domain:ash.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "b7a0e9ac816a54e51076826187c5224d52e424e05992d2e943ea3bd4ece5d363",
+      "from": "domain:ash.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "b7a0e9ac816a54e51076826187c5224d52e424e05992d2e943ea3bd4ece5d363",
+      "from": "domain:ash.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "b7a0e9ac816a54e51076826187c5224d52e424e05992d2e943ea3bd4ece5d363",
+      "from": "domain:ash.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "b7a0e9ac816a54e51076826187c5224d52e424e05992d2e943ea3bd4ece5d363",
+      "from": "domain:ash.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "b7a0e9ac816a54e51076826187c5224d52e424e05992d2e943ea3bd4ece5d363",
+      "from": "domain:ash.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "e867691cb269005a9580fc34086948d6445c4762d0e3df7017d2c3e26d656f09",
+      "from": "domain:aster.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "e867691cb269005a9580fc34086948d6445c4762d0e3df7017d2c3e26d656f09",
+      "from": "domain:aster.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "e867691cb269005a9580fc34086948d6445c4762d0e3df7017d2c3e26d656f09",
+      "from": "domain:aster.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "e867691cb269005a9580fc34086948d6445c4762d0e3df7017d2c3e26d656f09",
+      "from": "domain:aster.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "e867691cb269005a9580fc34086948d6445c4762d0e3df7017d2c3e26d656f09",
+      "from": "domain:aster.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "e867691cb269005a9580fc34086948d6445c4762d0e3df7017d2c3e26d656f09",
+      "from": "domain:aster.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "e867691cb269005a9580fc34086948d6445c4762d0e3df7017d2c3e26d656f09",
+      "from": "domain:aster.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "e867691cb269005a9580fc34086948d6445c4762d0e3df7017d2c3e26d656f09",
+      "from": "domain:aster.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "762b1209bbd4cff6b4aa380a5656d8d7314d27f52888293962d9b85cb427d264",
+      "from": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "762b1209bbd4cff6b4aa380a5656d8d7314d27f52888293962d9b85cb427d264",
+      "from": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "762b1209bbd4cff6b4aa380a5656d8d7314d27f52888293962d9b85cb427d264",
+      "from": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "762b1209bbd4cff6b4aa380a5656d8d7314d27f52888293962d9b85cb427d264",
+      "from": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "762b1209bbd4cff6b4aa380a5656d8d7314d27f52888293962d9b85cb427d264",
+      "from": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "762b1209bbd4cff6b4aa380a5656d8d7314d27f52888293962d9b85cb427d264",
+      "from": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "762b1209bbd4cff6b4aa380a5656d8d7314d27f52888293962d9b85cb427d264",
+      "from": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "762b1209bbd4cff6b4aa380a5656d8d7314d27f52888293962d9b85cb427d264",
+      "from": "domain:avocado.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "bbf882ff259a6730ba9fda632c063e548bf0038c287105c1a3169876da2084a4",
+      "from": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "bbf882ff259a6730ba9fda632c063e548bf0038c287105c1a3169876da2084a4",
+      "from": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "bbf882ff259a6730ba9fda632c063e548bf0038c287105c1a3169876da2084a4",
+      "from": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "bbf882ff259a6730ba9fda632c063e548bf0038c287105c1a3169876da2084a4",
+      "from": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "bbf882ff259a6730ba9fda632c063e548bf0038c287105c1a3169876da2084a4",
+      "from": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "bbf882ff259a6730ba9fda632c063e548bf0038c287105c1a3169876da2084a4",
+      "from": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "bbf882ff259a6730ba9fda632c063e548bf0038c287105c1a3169876da2084a4",
+      "from": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "bbf882ff259a6730ba9fda632c063e548bf0038c287105c1a3169876da2084a4",
+      "from": "domain:azalea.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "5b53a1909a9d148cd7b06b2de3de6720572c9fce771866734c71d11b41d2f672",
+      "from": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "5b53a1909a9d148cd7b06b2de3de6720572c9fce771866734c71d11b41d2f672",
+      "from": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "5b53a1909a9d148cd7b06b2de3de6720572c9fce771866734c71d11b41d2f672",
+      "from": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "5b53a1909a9d148cd7b06b2de3de6720572c9fce771866734c71d11b41d2f672",
+      "from": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "5b53a1909a9d148cd7b06b2de3de6720572c9fce771866734c71d11b41d2f672",
+      "from": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "5b53a1909a9d148cd7b06b2de3de6720572c9fce771866734c71d11b41d2f672",
+      "from": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "5b53a1909a9d148cd7b06b2de3de6720572c9fce771866734c71d11b41d2f672",
+      "from": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "5b53a1909a9d148cd7b06b2de3de6720572c9fce771866734c71d11b41d2f672",
+      "from": "domain:banyan.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
+    },
+    {
+      "evidence": "edf46167af97af18ea185c1f73811c1d802ee035f6d24d67b7bfd0f428c5f8eb",
+      "from": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns1.p05.nsone.net"
+    },
+    {
+      "evidence": "edf46167af97af18ea185c1f73811c1d802ee035f6d24d67b7bfd0f428c5f8eb",
+      "from": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns2.p05.nsone.net"
+    },
+    {
+      "evidence": "edf46167af97af18ea185c1f73811c1d802ee035f6d24d67b7bfd0f428c5f8eb",
+      "from": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns3.p05.nsone.net"
+    },
+    {
+      "evidence": "edf46167af97af18ea185c1f73811c1d802ee035f6d24d67b7bfd0f428c5f8eb",
+      "from": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:dns4.p05.nsone.net"
+    },
+    {
+      "evidence": "edf46167af97af18ea185c1f73811c1d802ee035f6d24d67b7bfd0f428c5f8eb",
+      "from": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns01.herokudns.net"
+    },
+    {
+      "evidence": "edf46167af97af18ea185c1f73811c1d802ee035f6d24d67b7bfd0f428c5f8eb",
+      "from": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns02.herokudns.net"
+    },
+    {
+      "evidence": "edf46167af97af18ea185c1f73811c1d802ee035f6d24d67b7bfd0f428c5f8eb",
+      "from": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns03.herokudns.net"
+    },
+    {
+      "evidence": "edf46167af97af18ea185c1f73811c1d802ee035f6d24d67b7bfd0f428c5f8eb",
+      "from": "domain:baobab.compute.herokuapp.com",
+      "kind": "dns-ns",
+      "to": "domain:ns04.herokudns.net"
     }
   ],
   "version": 1
