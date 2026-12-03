@@ -5,14 +5,14 @@
 ; Sources: Frozen bootstrap and independent evidence register; see docs/SOURCES.md
 ; Issues: https://github.com/LeonardSEO/adfection-blocklist/issues
 ; Expires: 1 day
-; Last modified: 02 Dec 2026 02:46 UTC
-; Version: 2026.1202.024601
+; Last modified: 03 Dec 2026 07:33 UTC
+; Version: 2026.1203.073301
 ; Syntax: Response Policy Zone (BIND, PowerDNS, Knot, Technitium)
 ; Number of entries: 14
 ; Number of domains: 7
 ;
 $TTL 300
-@ IN SOA localhost. root.localhost. 1796179561 43200 3600 259200 300
+@ IN SOA localhost. root.localhost. 1796283181 43200 3600 259200 300
 @ IN NS localhost.
 
 archer.westeurope.cloudapp.azure.com CNAME .
