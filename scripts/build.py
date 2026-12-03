@@ -21,6 +21,7 @@ APPROVED = ROOT / "candidates" / "approved.txt"
 ALLOWLIST = ROOT / "allowlist.txt"
 OUT = ROOT / "lists"
 
+from confirmed_sources import published_domains
 from research import DOMAIN_RE, read_json, validate_registry, publication_values
 
 
@@ -80,6 +81,8 @@ def load_domains() -> dict[str, str]:
             raise ValueError('Own additions require registry evidence and a qualified detector')
         domains = {item['value']: ('discovered' if item['status']=='accepted' else (item['families'] or ['historical'])[0])
                    for item in registry['indicators'].values() if item['type']=='domain' and item['value'] in known}
+        for name, family in published_domains(ROOT).items():
+            domains.setdefault(name, family)
     blocked = sorted(d for d in domains if d not in allow)
     skipped = sorted(d for d in domains if d in allow)
     if skipped:
@@ -182,7 +185,7 @@ def write_all(blocked: list[str], domains: dict[str, str], now: dt.datetime | No
                 f"Description: {desc}",
                 f"Homepage: {REPO}",
                 "License: CC BY-NC-SA 4.0",
-                "Sources: Frozen bootstrap and independent evidence register; see docs/SOURCES.md",
+                "Sources: Published sources and independent evidence register; see docs/SOURCES.md",
                 "Issues: " + REPO + "/issues",
                 "Expires: 1 day",
                 f"Last modified: {now:%d %b %Y %H:%M} UTC",

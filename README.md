@@ -25,11 +25,13 @@ See [Free API setup, limits and diagnosis](docs/FREE-API.md). The normal measure
 
 ## Independent research
 
-Daily Actions produce this project's own evidence dataset. Community and published indicators remain a frozen starting set; daily runs do not download other blocklists. The regular subscriptions contain historical bootstrap indicators and any own findings admitted by qualified detectors. Their presence does not imply every historical host is currently malicious.
+Daily Actions produce this project's own evidence dataset. The regular subscriptions combine historical bootstrap indicators, explicitly published domains from configured primary sources, and own findings admitted by qualified detectors. Their presence does not imply every historical host is currently malicious.
 
 Candidate observations and supporting evidence remain in [research/registry.json](research/registry.json). Candidates receive bounded DNS/TLS/HTTP measurements and enter a blocklist only after the configured admission requirements are met. The removed optional candidate-list subscriptions are no longer published.
 
 A read-only collector and separate publisher validate evidence, tests, generated lists and resolver syntax, then push updates directly to `main`. The shared Free API integration and daily schedules continue as described above and in [architecture](docs/ARCHITECTURE.md).
+
+The daily Actions summary shows per-source status, additions, and pending research tasks. Partial runs are marked as failed after the available validated results are published. See [source coverage](docs/SOURCES.md#daily-primary-source-updates).
 
 <!-- LISTS:START -->
 
@@ -191,7 +193,7 @@ python3 scripts/build.py --check
 
 The same independent engine as Pegasus collects CT/SAN, DNS, existing scans and bounded root-only HTTP/TLS evidence. AdFection additionally searches the request hosts serving its configured tracking assets, allowing standalone new roots without blocking publishers. It does not submit new third-party scans. `research/project.json` owns the search settings; qualified verified detectors live in `research/detectors.json`. No API credentials are required.
 
-The frozen bootstrap preserves all existing category subscriptions and the reviewed additions previously stored in `approved.txt`. Historical discovery reports and open issue leads were migrated with their references and unknown observation dates, then queued for current measurements. Future additions are generated from the register, not by resynchronizing community lists. The legacy `discover.py` command remains available but is no longer the daily pipeline.
+The frozen bootstrap preserves all existing category subscriptions and the reviewed additions previously stored in `approved.txt`. Historical discovery reports and open issue leads were migrated with their references and unknown observation dates, then queued for current measurements. Future additions come from the configured primary sources and the evidence register. The legacy `discover.py` command remains available but is no longer the daily pipeline.
 
 See the [architecture](docs/ARCHITECTURE.md) for evidence rules, isolation, direct-main publication and failure handling. CI uses Python 3.10/3.14 and resolver syntax checks. Dependabot and human contribution PRs retain their validated auto-merge path; daily research creates no PRs or review issues.
 

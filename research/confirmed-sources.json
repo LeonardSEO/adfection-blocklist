@@ -1,0 +1,27 @@
+{
+  "citizen-lab-adfection": {
+    "url": "https://citizenlab.ca/research/how-discover-tech-turned-targeted-ads-into-a-pipeline-for-spyware/",
+    "format": "html",
+    "heading": "Appendix C. Domains Linked to Discover-Tech and Controlium",
+    "block": "pre",
+    "sections": {
+      "General": "discover-tech",
+      "NOAS Servers": "discover-tech",
+      "Ad Tracking Domains": "discover-tech"
+    },
+    "minimum": 20
+  },
+  "confiant-adint": {
+    "url": "https://blog.confiant.com/p/adint-weaponized-ad-tech-for-zero-click-spyware-and-mass-identity-vacuuming",
+    "format": "html",
+    "heading": "Indicators",
+    "block": "p",
+    "sections": {
+      "Operator & Delivery Domains": "discover-tech",
+      "CloudFront (Candiru delivery layer)": "candiru",
+      "SDK C2": "discover-tech",
+      "AWS Load Balancer": "discover-tech"
+    },
+    "minimum": 15
+  }
+}
