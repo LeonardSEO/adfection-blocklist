@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T00:31:40.593873+00:00",
+  "at": "2026-12-03T05:43:48.488262+00:00",
   "blocked": {},
   "calls": {
     "censys": 2,
@@ -190,9 +190,9 @@
     },
     {
       "action": "search",
-      "error": "TimeoutError",
+      "error": null,
       "provider": "urlscan",
-      "status": 0
+      "status": 200
     },
     {
       "action": "search",
