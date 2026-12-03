@@ -1,10 +1,9 @@
 {
-  "at": "2026-12-03T05:43:48.488262+00:00",
+  "at": "2026-12-03T13:17:40.514291+00:00",
   "blocked": {},
   "calls": {
-    "censys": 2,
     "quota": 1,
-    "search": 50
+    "search": 30
   },
   "deferred": {},
   "events": [
@@ -94,87 +93,9 @@
     },
     {
       "action": "search",
-      "error": null,
+      "error": "TimeoutError",
       "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "censys",
-      "error": null,
-      "provider": "censys",
-      "status": 200
+      "status": 0
     },
     {
       "action": "search",
@@ -271,65 +192,21 @@
       "error": null,
       "provider": "urlscan",
       "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "censys",
-      "error": null,
-      "provider": "censys",
-      "status": 404
     }
   ],
+  "queued_urlscan": {
+    "adfection": {
+      "cached": 13,
+      "reserved": 14
+    },
+    "pegasus": {
+      "cached": 16,
+      "reserved": 16
+    }
+  },
   "remaining_daily_allowance": {
     "retrieve": 10000,
-    "search": 950
+    "search": 920
   },
   "status": "partial"
 }

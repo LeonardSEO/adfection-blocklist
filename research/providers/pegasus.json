@@ -1,14 +1,15 @@
 {
   "censys": [],
-  "disabled": [],
-  "generated_at": "2026-12-03T05:37:57.993922+00:00",
+  "disabled": [
+    "censys:missing-secret-or-budget-reserved"
+  ],
+  "generated_at": "2026-12-03T13:13:49.454407+00:00",
   "provider_report": {
-    "at": "2026-12-03T05:43:48.488262+00:00",
+    "at": "2026-12-03T13:17:40.514291+00:00",
     "blocked": {},
     "calls": {
-      "censys": 2,
       "quota": 1,
-      "search": 50
+      "search": 30
     },
     "deferred": {},
     "events": [
@@ -98,87 +99,9 @@
       },
       {
         "action": "search",
-        "error": null,
+        "error": "TimeoutError",
         "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "censys",
-        "error": null,
-        "provider": "censys",
-        "status": 200
+        "status": 0
       },
       {
         "action": "search",
@@ -275,65 +198,21 @@
         "error": null,
         "provider": "urlscan",
         "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "censys",
-        "error": null,
-        "provider": "censys",
-        "status": 404
       }
     ],
+    "queued_urlscan": {
+      "adfection": {
+        "cached": 13,
+        "reserved": 14
+      },
+      "pegasus": {
+        "cached": 16,
+        "reserved": 16
+      }
+    },
     "remaining_daily_allowance": {
       "retrieve": 10000,
-      "search": 950
+      "search": 920
     },
     "status": "partial"
   },
@@ -937,6 +816,12 @@
       },
       "fetched_at": "2026-11-30T17:32:13.531753+00:00"
     },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aagreeablyboxcar.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:15:49.316880+00:00"
+    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aagreedflatfoot.com%29&size=100": {
       "body": {
         "results": []
@@ -1008,6 +893,12 @@
         "results": []
       },
       "fetched_at": "2026-12-02T00:28:58.018878+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aallladiesloveme.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:15:56.677093+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalloggiocenthia.com%29&size=100": {
       "body": {
@@ -1279,6 +1170,90 @@
       },
       "fetched_at": "2026-12-03T05:43:47.992726+00:00"
     },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aunbridleeating.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:16:03.581880+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aunrefinedconfigure.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:16:12.131222+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aurl-redirect.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:16:19.047629+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Auser-registration.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:16:27.156601+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Auserauthen.pw%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:16:34.285951+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Auservicescheck.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:16:41.361528+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Avarietyregistrar.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:16:48.367123+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Avealcomfy.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:16:57.978028+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.videosdownload.co%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:17:05.327390+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Axn--avyfedera-yubm.org%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:17:12.114822+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayouaresostupid.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:17:19.857871+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayoucantpass.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:17:26.682038+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayouintelligence.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:17:33.479004+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayoul.tube%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-03T13:17:40.514243+00:00"
+    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azaracommercio.com%29&size=100": {
       "body": {
         "results": []
@@ -1358,5 +1333,6 @@
       "fetched_at": "2026-11-26T15:53:48.860531+00:00"
     }
   },
+  "search_failures": {},
   "version": 1
 }
