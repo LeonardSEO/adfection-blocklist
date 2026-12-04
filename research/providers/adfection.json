@@ -1,34 +1,6 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-11-26T15:52:19.988492+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "edge.tenants.auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "guardian.auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "webtask.auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "auth0.com",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2",
-      "value": "5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2"
-    },
-    {
       "fetched_at": "2026-11-27T15:40:25.137395+00:00",
       "kind": "certificate",
       "names": [
@@ -355,18 +327,29 @@
       ],
       "url": "https://api.platform.censys.io/v3/global/asset/certificate/f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf",
       "value": "f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf"
+    },
+    {
+      "fetched_at": "2026-12-04T06:25:29.086785+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "auth.emag.bg",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/55cc2eb7fd1a7f3157f98ee47460ae7b55c17af3c78eef83ceb93469377a9a3f",
+      "value": "55cc2eb7fd1a7f3157f98ee47460ae7b55c17af3c78eef83ceb93469377a9a3f"
     }
   ],
-  "disabled": [
-    "censys:missing-secret-or-budget-reserved"
-  ],
-  "generated_at": "2026-12-03T13:13:49.454407+00:00",
+  "disabled": [],
+  "generated_at": "2026-12-04T06:22:19.109837+00:00",
   "provider_report": {
-    "at": "2026-12-03T13:17:40.514291+00:00",
+    "at": "2026-12-04T06:30:04.133777+00:00",
     "blocked": {},
     "calls": {
+      "censys": 2,
       "quota": 1,
-      "search": 30
+      "search": 66
     },
     "deferred": {},
     "events": [
@@ -456,9 +439,177 @@
       },
       {
         "action": "search",
-        "error": "TimeoutError",
+        "error": null,
         "provider": "urlscan",
-        "status": 0
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "censys",
+        "error": null,
+        "provider": "censys",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
       },
       {
         "action": "search",
@@ -555,12 +706,72 @@
         "error": null,
         "provider": "urlscan",
         "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "censys",
+        "error": null,
+        "provider": "censys",
+        "status": 404
       }
     ],
     "queued_urlscan": {
       "adfection": {
-        "cached": 13,
-        "reserved": 14
+        "cached": 6,
+        "reserved": 6
       },
       "pegasus": {
         "cached": 16,
@@ -569,7 +780,7 @@
     },
     "remaining_daily_allowance": {
       "retrieve": 10000,
-      "search": 920
+      "search": 934
     },
     "status": "partial"
   },
@@ -578,13 +789,13 @@
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T05:40:54.977810+00:00"
+      "fetched_at": "2026-12-04T06:25:21.188776+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28filename%3A%22c_tracking_pixel_gdpr_enhanced.js%22%29&size=20": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T05:41:02.754696+00:00"
+      "fetched_at": "2026-12-04T06:25:28.141350+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A1790180408009733-8822372887-52.ppv2.mtrtb.com%29&size=100": {
       "body": {
@@ -932,217 +1143,145 @@
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:14:03.801452+00:00"
+      "fetched_at": "2026-12-04T06:22:42.893990+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adiscover-tech.io%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:14:10.620112+00:00"
+      "fetched_at": "2026-12-04T06:22:49.689108+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adiscovertech-alb-100966113.us-east-1.elb.amazonaws.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:14:17.451474+00:00"
+      "fetched_at": "2026-12-04T06:22:56.478338+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adiscovertech.us.auth0.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:14:24.271042+00:00"
+      "fetched_at": "2026-12-04T06:23:03.383730+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adistractionfar.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:14:31.168208+00:00"
+      "fetched_at": "2026-12-04T06:23:10.332934+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adrivesplash.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:14:39.719956+00:00"
+      "fetched_at": "2026-12-04T06:23:17.286641+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adruid.mtrtb.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:14:46.904880+00:00"
+      "fetched_at": "2026-12-04T06:23:24.124759+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adrummerjourney.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:14:54.211959+00:00"
+      "fetched_at": "2026-12-04T06:23:30.941873+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adtech.adtimizer.co%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:15:02.165687+00:00"
+      "fetched_at": "2026-12-04T06:23:37.743773+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adtech.adtimizer.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:15:09.268408+00:00"
+      "fetched_at": "2026-12-04T06:23:44.507542+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adtech.mtrtb.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:15:16.146904+00:00"
+      "fetched_at": "2026-12-04T06:23:52.115259+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adumplingbell.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:15:23.544896+00:00"
+      "fetched_at": "2026-12-04T06:23:58.913560+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aelectric-prime.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-03T13:15:30.749451+00:00"
+      "fetched_at": "2026-12-04T06:24:05.671358+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aeminententwine.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:24:12.439357+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aenjoymultiplecats.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:24:19.242680+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aevents-ui.discover-tech.io%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:24:26.060805+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aevents-ui.myweb3id.io%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:24:32.851961+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aevents.myweb3id.io%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:24:39.658228+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aevents.platc-tester.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:49:21.739370+00:00"
+      "fetched_at": "2026-12-04T06:24:46.414745+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aexhibitexpanse.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:49:28.547811+00:00"
+      "fetched_at": "2026-12-04T06:24:53.285374+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Afallaciousessential.net%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:49:36.717245+00:00"
+      "fetched_at": "2026-12-04T06:25:00.041976+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Afearevolve.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:49:43.543201+00:00"
+      "fetched_at": "2026-12-04T06:25:06.802450+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Afileswaper.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:49:50.383887+00:00"
+      "fetched_at": "2026-12-04T06:25:14.374535+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aflexibleelevator.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Afinalsalami.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:50:08.691792+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Afoamdirection.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:50:15.490362+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aforecastgarden.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:50:22.467068+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Afront-ngrok.tracookiepixel.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:50:29.306063+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Agam-eu.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:50:36.162665+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aglobaldatapoints.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:50:43.004418+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Agoatsandals.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:50:49.947314+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Agolfconcert.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:50:56.743692+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Agroundbreakinginitative.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:51:03.575352+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aguitarcalculate.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:51:10.425735+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ahostilefauna.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:51:17.251507+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aicecreamtester.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:51:24.098597+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aimp.powerium.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:51:31.348228+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ainfinoas.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:51:38.183237+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ainfoanalytics.live%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:51:44.976633+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ainsightenterprisells.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:51:51.801939+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aisolatelecture.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:51:58.746743+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ajellybat.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:52:05.547717+00:00"
+      "fetched_at": "2026-12-04T06:22:35.854476+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ajobmarcher.com%29&size=100": {
       "body": {

@@ -1,15 +1,14 @@
 {
   "censys": [],
-  "disabled": [
-    "censys:missing-secret-or-budget-reserved"
-  ],
-  "generated_at": "2026-12-03T13:13:49.454407+00:00",
+  "disabled": [],
+  "generated_at": "2026-12-04T06:22:19.109837+00:00",
   "provider_report": {
-    "at": "2026-12-03T13:17:40.514291+00:00",
+    "at": "2026-12-04T06:30:04.133777+00:00",
     "blocked": {},
     "calls": {
+      "censys": 2,
       "quota": 1,
-      "search": 30
+      "search": 66
     },
     "deferred": {},
     "events": [
@@ -99,9 +98,177 @@
       },
       {
         "action": "search",
-        "error": "TimeoutError",
+        "error": null,
         "provider": "urlscan",
-        "status": 0
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "censys",
+        "error": null,
+        "provider": "censys",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
       },
       {
         "action": "search",
@@ -198,12 +365,72 @@
         "error": null,
         "provider": "urlscan",
         "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "censys",
+        "error": null,
+        "provider": "censys",
+        "status": 404
       }
     ],
     "queued_urlscan": {
       "adfection": {
-        "cached": 13,
-        "reserved": 14
+        "cached": 6,
+        "reserved": 6
       },
       "pegasus": {
         "cached": 16,
@@ -212,77 +439,11 @@
     },
     "remaining_daily_allowance": {
       "retrieve": 10000,
-      "search": 920
+      "search": 934
     },
     "status": "partial"
   },
   "responses": {
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A123tramites.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:53:55.647473+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A14-tracking.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:54:02.450609+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A1minto-start.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:54:09.665238+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A24-7clinic.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:54:16.480838+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A2y4nothing.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:54:24.107049+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A301-redirecting.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:54:30.902394+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A365redirect.co%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:54:37.777337+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A3driving.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:54:44.601024+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A456h612i458g.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:54:51.433697+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A5m5.io%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:54:58.255432+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A7style.org%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-11-26T15:55:05.089228+00:00"
-    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A800health.net%29&size=100": {
       "body": {
         "results": []
@@ -1170,6 +1331,150 @@
       },
       "fetched_at": "2026-12-03T05:43:47.992726+00:00"
     },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aannuitytwigged.org%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:27:24.277469+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aantacidtag.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:27:31.085414+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aantelopehandsaw.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:27:37.842877+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aantennaereanalyze.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:27:44.619353+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aanthologytweet.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:27:51.392716+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aantiheronutshell.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:27:58.206946+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aantiruststylized.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:28:05.030297+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aanytimeyippee.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:28:12.106139+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aaortauncapped.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:28:18.873350+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapcdlords.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:28:25.838650+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapi-apple-buy.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:28:32.631411+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapi-telecommunication.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:28:39.396038+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapi.ciscofreak.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:28:46.166492+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapi1r3f4.redirectweburl.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:28:52.931728+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapiapple.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:28:59.694846+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapigraphs.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:29:07.965397+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapiwacdn.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:29:14.794007+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapiweb248.theappanalytics.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:29:21.933797+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapkv2.qwertykeypad.host%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:29:28.872548+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapkv5.ppadaolnwod.xyz%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:29:35.811643+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapkv6.endurecif.top%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:29:42.625135+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aappetiteretreat.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:29:49.420096+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapplegoatskin.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:29:56.184202+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aappleleaveit.co%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:30:03.660485+00:00"
+    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aunbridleeating.com%29&size=100": {
       "body": {
         "results": []
@@ -1254,83 +1559,122 @@
       },
       "fetched_at": "2026-12-03T13:17:40.514243+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azaracommercio.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayouliehow.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:52:26.253748+00:00"
+      "fetched_at": "2026-12-04T06:25:34.948912+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azealouslint.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayourbestclothes.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:52:33.050909+00:00"
+      "fetched_at": "2026-12-04T06:25:41.759291+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azednewszm.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayourbestefforts.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:52:40.168846+00:00"
+      "fetched_at": "2026-12-04T06:25:48.844344+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azeppelinextrude.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayourbestvaca.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:52:46.976677+00:00"
+      "fetched_at": "2026-12-04T06:25:55.629995+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azippydoornail.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayourgreatestsmartphone.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:52:54.038318+00:00"
+      "fetched_at": "2026-12-04T06:26:02.560114+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azm-banks.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayourhotelreservation.info%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:53:00.995061+00:00"
+      "fetched_at": "2026-12-04T06:26:09.509048+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azm-weather.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayourlastchance.net%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:53:07.827298+00:00"
+      "fetched_at": "2026-12-04T06:26:16.271701+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azoologycustomer.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayourlongsearch.net%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:53:14.658341+00:00"
+      "fetched_at": "2026-12-04T06:26:23.095266+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azougla.gr.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayousunhard.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:53:21.503581+00:00"
+      "fetched_at": "2026-12-04T06:26:29.912471+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azougla.news%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayout.ube.gr.com%29&size=100": {
       "body": {
-        "results": []
+        "results": [
+          {
+            "_id": "01a23ae8-a953-7529-ac99-adad7a5de3ac",
+            "page": {
+              "domain": "yout.ube.gr.com"
+            },
+            "task": {
+              "time": "2026-12-03T07:57:45.280Z",
+              "visibility": "public"
+            }
+          },
+          {
+            "_id": "01a23ae8-576e-72b4-9d6d-01f4c94cf7cb",
+            "page": {
+              "domain": "yout.ube.gr.com"
+            },
+            "task": {
+              "time": "2026-12-03T07:57:21.936Z",
+              "visibility": "public"
+            }
+          }
+        ]
       },
-      "fetched_at": "2026-11-26T15:53:28.358358+00:00"
+      "fetched_at": "2026-12-04T06:26:36.684677+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azshirts.in%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayoutu-be.net%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:53:35.243499+00:00"
+      "fetched_at": "2026-12-04T06:26:43.445884+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azsports-info.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayoutub.app%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:53:42.030407+00:00"
+      "fetched_at": "2026-12-04T06:26:50.236770+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Azumba.tampotrust.agency%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayoutube.gr.live%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-11-26T15:53:48.860531+00:00"
+      "fetched_at": "2026-12-04T06:26:57.049720+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayoutube.voto%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:27:03.890849+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayoutubesyncapi.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:27:10.672305+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayoutubewatch.co%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-04T06:27:17.452219+00:00"
     }
   },
   "search_failures": {},
