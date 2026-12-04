@@ -30,7 +30,7 @@
       "tracookiepixel.xyz": "discover-tech",
       "volasim.com": "discover-tech"
     },
-    "sha256": "9cf85babdcd43a13a7210a77ee4fb122cd1c50b4933aeb0cf2b7cc0d28b99a02"
+    "sha256": "e002280c37352604c4028a8c8a13c447cca1100bd9be4a99328cb705428c37f5"
   },
   "confiant-adint": {
     "domains": {
@@ -57,6 +57,6 @@
       "volasim.com": "discover-tech",
       "www.discover-tech.io": "discover-tech"
     },
-    "sha256": "c1548e86f9c898060b75931cd962b240577781b050820217be047476d2e53b83"
+    "sha256": "3b57eee443a542375f4ae5f4fd6d7343b96c74a6e135a0d7dc372163f7750b41"
   }
 }
