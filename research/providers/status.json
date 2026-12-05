@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-04T06:30:04.133777+00:00",
+  "at": "2026-12-05T14:50:21.865366+00:00",
   "blocked": {},
   "calls": {
     "censys": 2,
     "quota": 1,
-    "search": 66
+    "search": 56
   },
   "deferred": {},
   "events": [
@@ -171,75 +171,15 @@
       "status": 200
     },
     {
+      "action": "search",
+      "error": null,
+      "provider": "urlscan",
+      "status": 200
+    },
+    {
       "action": "censys",
       "error": null,
       "provider": "censys",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
       "status": 200
     },
     {
@@ -425,17 +365,17 @@
   ],
   "queued_urlscan": {
     "adfection": {
-      "cached": 6,
-      "reserved": 6
+      "cached": 1,
+      "reserved": 1
     },
     "pegasus": {
-      "cached": 16,
-      "reserved": 16
+      "cached": 5,
+      "reserved": 5
     }
   },
   "remaining_daily_allowance": {
     "retrieve": 10000,
-    "search": 934
+    "search": 944
   },
   "status": "partial"
 }
