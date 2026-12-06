@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-05T14:50:21.865366+00:00",
+  "at": "2026-12-06T14:48:37.337581+00:00",
   "blocked": {},
   "calls": {
     "censys": 2,
     "quota": 1,
-    "search": 56
+    "search": 50
   },
   "deferred": {},
   "events": [
@@ -171,12 +171,6 @@
       "status": 200
     },
     {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
       "action": "censys",
       "error": null,
       "provider": "censys",
@@ -327,55 +321,25 @@
       "status": 200
     },
     {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
       "action": "censys",
       "error": null,
       "provider": "censys",
-      "status": 404
+      "status": 200
     }
   ],
   "queued_urlscan": {
     "adfection": {
-      "cached": 1,
-      "reserved": 1
+      "cached": 0,
+      "reserved": 0
     },
     "pegasus": {
-      "cached": 5,
-      "reserved": 5
+      "cached": 0,
+      "reserved": 0
     }
   },
   "remaining_daily_allowance": {
     "retrieve": 10000,
-    "search": 944
+    "search": 950
   },
-  "status": "partial"
+  "status": "completed"
 }
