@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T14:48:37.337581+00:00",
+  "at": "2026-12-07T17:40:59.233136+00:00",
   "blocked": {},
   "calls": {
     "censys": 2,
@@ -28,9 +28,9 @@
     },
     {
       "action": "search",
-      "error": null,
+      "error": "TimeoutError",
       "provider": "urlscan",
-      "status": 200
+      "status": 0
     },
     {
       "action": "search",
@@ -238,9 +238,9 @@
     },
     {
       "action": "search",
-      "error": null,
+      "error": "TimeoutError",
       "provider": "urlscan",
-      "status": 200
+      "status": 0
     },
     {
       "action": "search",
@@ -324,7 +324,7 @@
       "action": "censys",
       "error": null,
       "provider": "censys",
-      "status": 200
+      "status": 404
     }
   ],
   "queued_urlscan": {
@@ -341,5 +341,5 @@
     "retrieve": 10000,
     "search": 950
   },
-  "status": "completed"
+  "status": "partial"
 }
