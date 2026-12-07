@@ -1,5 +1,5 @@
 {
-  "candidate_count": 549,
+  "candidate_count": 556,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
@@ -34,8 +34,6 @@
     "dns:domain:beet.compute.herokuapp.com",
     "dns:domain:begonia.compute.herokuapp.com",
     "dns:domain:birch.compute.herokuapp.com",
-    "dns:domain:blog.mydsp.io",
-    "measure:domain:blog.mydsp.io",
     "dns:domain:borage.compute.herokuapp.com",
     "dns:domain:bougainvillea.compute.herokuapp.com",
     "dns:domain:camellia.compute.herokuapp.com",
@@ -75,19 +73,14 @@
     "dns:domain:rose.compute.herokuapp.com",
     "dns:domain:shamrock.compute.herokuapp.com",
     "dns:domain:spruce.compute.herokuapp.com",
-    "dns:domain:va02.ingress.herokuapp.com",
-    "measure:domain:va02.ingress.herokuapp.com",
-    "dns:domain:va03.ingress.herokuapp.com",
-    "measure:domain:va03.ingress.herokuapp.com",
     "dns:domain:willow.compute.herokuapp.com",
-    "dns:domain:www.commonclever.com",
-    "measure:domain:www.commonclever.com",
-    "dns:domain:www.volasim.com",
+    "dns:domain:patternperiod.com",
+    "urlscan:domain:remindmewhere.app",
+    "dns:domain:remindmewhere.app",
     "urlscan:domain:pagead.trustlayersdk.com",
     "dns:domain:pagead.trustlayersdk.com",
     "urlscan:domain:parkourbus.com",
     "dns:domain:parkourbus.com",
-    "dns:domain:patternperiod.com",
     "urlscan:domain:penslice.com",
     "dns:domain:penslice.com",
     "urlscan:domain:pepperdominate.com",
@@ -117,8 +110,6 @@
     "urlscan:domain:relevantech.com",
     "dns:domain:relevantech.com",
     "measure:domain:relevantech.com",
-    "urlscan:domain:remindmewhere.app",
-    "dns:domain:remindmewhere.app",
     "urlscan:domain:rollstrech.com",
     "dns:domain:rollstrech.com",
     "urlscan:domain:romancedrum.com",
@@ -148,31 +139,14 @@
       }
     }
   },
-  "errors": [
-    {
-      "error": "ValueError",
-      "query": "measure:domain:medigitalapps.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:www.volasim.com"
-    },
-    {
-      "error": "UrlscanTransportError",
-      "query": "urlscan:domain:patternperiod.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:remindmewhere.app"
-    }
-  ],
+  "errors": [],
   "limits": {
     "api_pages": 1,
     "max_body_bytes": 65536,
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-07T18:29:00.662308+00:00",
+  "observed_at": "2026-12-07T19:40:54.632681+00:00",
   "pending_tasks": 4,
   "providers": {
     "at": "2026-12-07T17:40:59.233136+00:00",
