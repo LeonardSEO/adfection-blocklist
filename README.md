@@ -31,7 +31,7 @@ Candidate observations and supporting evidence remain in [research/registry.json
 
 A read-only collector and separate publisher validate evidence, tests, generated lists and resolver syntax, then push updates directly to `main`. The shared Free API integration and daily schedules continue as described above and in [architecture](docs/ARCHITECTURE.md).
 
-The daily Actions summary shows per-source status, additions, and pending research tasks. Partial runs are marked as failed after the available validated results are published. See [source coverage](docs/SOURCES.md#daily-primary-source-updates).
+The daily Actions summary shows per-source status, additions, and pending research tasks. Partial collection is reported as a warning after available validated results are published. See [source coverage](docs/SOURCES.md#daily-primary-source-updates).
 
 <!-- LISTS:START -->
 

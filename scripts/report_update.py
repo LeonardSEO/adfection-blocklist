@@ -1,4 +1,4 @@
-"""Write the GitHub Actions summary and flag an incomplete run after publication."""
+"""Write the GitHub Actions summary and warn about incomplete collection."""
 import argparse
 import os
 from pathlib import Path
@@ -58,8 +58,7 @@ def main():
             output.write(summary)
     print(summary)
     if partial:
-        print('::error title=Partial update::See the run summary. Available validated results were published.')
-        raise SystemExit(1)
+        print('::warning title=Partial update::Available validated results were published. See the run summary.')
 
 
 if __name__ == '__main__':
