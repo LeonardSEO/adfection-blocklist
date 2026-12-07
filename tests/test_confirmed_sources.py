@@ -1,8 +1,9 @@
 """Regression cases for published indicators, partial collection and list output."""
+import os
 import pathlib
-import tempfile
 import subprocess
 import sys
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -97,6 +98,31 @@ class ConfirmedSourcesTests(unittest.TestCase):
         self.assertIn('4 pending tasks', summary)
         report.update(status='completed', pending_tasks=0)
         self.assertFalse(report_update.render_report(report)[1])
+
+    def test_partial_reports_warn_after_publication(self):
+        script = pathlib.Path(report_update.__file__)
+        research_report = {
+            'status': 'partial', 'completed_queries': [], 'pending_tasks': 1,
+            'confirmed_sources': {'sources': {}, 'added': 0, 'removed': 0},
+        }
+        provider_report = {'status': 'partial'}
+        with tempfile.TemporaryDirectory() as directory:
+            report_path = pathlib.Path(directory) / 'report.json'
+            summary_path = pathlib.Path(directory) / 'summary.md'
+            env = dict(os.environ, GITHUB_STEP_SUMMARY=str(summary_path))
+            for report, summary_text in (
+                (research_report, '## Partial update'),
+                (provider_report, 'Status: **partial**'),
+            ):
+                with self.subTest(summary=summary_text):
+                    summary_path.unlink(missing_ok=True)
+                    research.write_json(report_path, report)
+                    result = subprocess.run(
+                        [sys.executable, str(script), str(report_path)],
+                        capture_output=True, text=True, env=env, check=True,
+                    )
+                    self.assertIn('::warning title=Partial update::', result.stdout)
+                    self.assertIn(summary_text, summary_path.read_text(encoding='utf-8'))
 
 
 if __name__ == '__main__':
