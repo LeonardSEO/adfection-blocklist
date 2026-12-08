@@ -1,10 +1,19 @@
 {
-  "candidate_count": 556,
+  "candidate_count": 568,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
     "specific-assets",
     "dns:domain:medigitalapps.com",
+    "dns:domain:www.volasim.com",
+    "dns:domain:blog.mydsp.io",
+    "measure:domain:blog.mydsp.io",
+    "dns:domain:va02.ingress.herokuapp.com",
+    "measure:domain:va02.ingress.herokuapp.com",
+    "dns:domain:va03.ingress.herokuapp.com",
+    "measure:domain:va03.ingress.herokuapp.com",
+    "dns:domain:www.commonclever.com",
+    "measure:domain:www.commonclever.com",
     "dns:domain:auth.emag.bg",
     "dns:domain:edge.tenants.auth0.com",
     "dns:domain:guardian.auth0.com",
@@ -74,54 +83,56 @@
     "dns:domain:shamrock.compute.herokuapp.com",
     "dns:domain:spruce.compute.herokuapp.com",
     "dns:domain:willow.compute.herokuapp.com",
-    "dns:domain:patternperiod.com",
-    "urlscan:domain:remindmewhere.app",
-    "dns:domain:remindmewhere.app",
-    "urlscan:domain:pagead.trustlayersdk.com",
-    "dns:domain:pagead.trustlayersdk.com",
-    "urlscan:domain:parkourbus.com",
-    "dns:domain:parkourbus.com",
-    "urlscan:domain:penslice.com",
-    "dns:domain:penslice.com",
-    "urlscan:domain:pepperdominate.com",
-    "dns:domain:pepperdominate.com",
-    "urlscan:domain:pickarest.com",
-    "dns:domain:pickarest.com",
-    "urlscan:domain:plasticbells.com",
-    "dns:domain:plasticbells.com",
-    "urlscan:domain:platc-tester.com",
-    "dns:domain:platc-tester.com",
-    "urlscan:domain:powerium.net",
-    "dns:domain:powerium.net",
-    "urlscan:domain:ppv2.mtrtb.com",
-    "dns:domain:ppv2.mtrtb.com",
-    "urlscan:domain:pqv2.mtrtb.com",
-    "dns:domain:pqv2.mtrtb.com",
-    "urlscan:domain:prawnbasket.com",
-    "dns:domain:prawnbasket.com",
-    "urlscan:domain:predictproper.com",
-    "dns:domain:predictproper.com",
-    "urlscan:domain:pressaviation.com",
-    "dns:domain:pressaviation.com",
-    "urlscan:domain:profligatecensure.com",
-    "dns:domain:profligatecensure.com",
-    "urlscan:domain:qa-noas.powerium.net",
-    "dns:domain:qa-noas.powerium.net",
-    "urlscan:domain:relevantech.com",
-    "dns:domain:relevantech.com",
-    "measure:domain:relevantech.com",
-    "urlscan:domain:rollstrech.com",
-    "dns:domain:rollstrech.com",
-    "urlscan:domain:romancedrum.com",
-    "dns:domain:romancedrum.com",
-    "urlscan:domain:sacrificeprincipal.net",
-    "dns:domain:sacrificeprincipal.net",
-    "urlscan:domain:salmonpride.net",
-    "dns:domain:salmonpride.net",
-    "urlscan:domain:scoreparade.com",
-    "dns:domain:scoreparade.com",
-    "urlscan:domain:selectedpazzle.com",
-    "dns:domain:selectedpazzle.com"
+    "urlscan:domain:server-ngrok.tracookiepixel.xyz",
+    "dns:domain:server-ngrok.tracookiepixel.xyz",
+    "urlscan:domain:shareitwork.com",
+    "dns:domain:shareitwork.com",
+    "urlscan:domain:sharethere.net",
+    "dns:domain:sharethere.net",
+    "urlscan:domain:signifyslight.com",
+    "dns:domain:signifyslight.com",
+    "urlscan:domain:sincereaccertain.com",
+    "dns:domain:sincereaccertain.com",
+    "urlscan:domain:spongefruit.com",
+    "dns:domain:spongefruit.com",
+    "urlscan:domain:stablesurface.com",
+    "dns:domain:stablesurface.com",
+    "urlscan:domain:strangegarden.org",
+    "dns:domain:strangegarden.org",
+    "urlscan:domain:stylebrakedown.com",
+    "dns:domain:stylebrakedown.com",
+    "urlscan:domain:suggestutterly.com",
+    "dns:domain:suggestutterly.com",
+    "urlscan:domain:sun.cn.mtrtb.com",
+    "dns:domain:sun.cn.mtrtb.com",
+    "urlscan:domain:sunsetpotential.com",
+    "dns:domain:sunsetpotential.com",
+    "urlscan:domain:tacticscheap.net",
+    "dns:domain:tacticscheap.net",
+    "urlscan:domain:tekma-dmp.ai",
+    "dns:domain:tekma-dmp.ai",
+    "measure:domain:tekma-dmp.ai",
+    "urlscan:domain:tekma.adtimizer.co",
+    "dns:domain:tekma.adtimizer.co",
+    "urlscan:domain:tidalscreen.com",
+    "dns:domain:tidalscreen.com",
+    "urlscan:domain:tracker-eu.mtrtb.com",
+    "dns:domain:tracker-eu.mtrtb.com",
+    "urlscan:domain:tracker.mtrtb.com",
+    "dns:domain:tracker.mtrtb.com",
+    "urlscan:domain:tracookiepixel.xyz",
+    "dns:domain:tracookiepixel.xyz",
+    "urlscan:domain:tubeshape.com",
+    "dns:domain:tubeshape.com",
+    "urlscan:domain:ultimatematter.info",
+    "dns:domain:ultimatematter.info",
+    "urlscan:domain:velvetpremier.com",
+    "dns:domain:velvetpremier.com",
+    "urlscan:domain:viewa.mtrtb.com",
+    "dns:domain:viewa.mtrtb.com",
+    "urlscan:domain:viewp.mtrtb.com",
+    "dns:domain:viewp.mtrtb.com",
+    "measure:domain:remindmewhere.app"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -139,17 +150,26 @@
       }
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "error": "ValueError",
+      "query": "measure:domain:medigitalapps.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:www.volasim.com"
+    }
+  ],
   "limits": {
     "api_pages": 1,
     "max_body_bytes": 65536,
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-07T19:40:54.632681+00:00",
-  "pending_tasks": 4,
+  "observed_at": "2026-12-08T18:33:27.950467+00:00",
+  "pending_tasks": 3,
   "providers": {
-    "at": "2026-12-07T17:40:59.233136+00:00",
+    "at": "2026-12-08T17:18:46.815395+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
@@ -179,9 +199,9 @@
       },
       {
         "action": "search",
-        "error": "TimeoutError",
+        "error": null,
         "provider": "urlscan",
-        "status": 0
+        "status": 200
       },
       {
         "action": "search",
@@ -389,9 +409,9 @@
       },
       {
         "action": "search",
-        "error": "TimeoutError",
+        "error": null,
         "provider": "urlscan",
-        "status": 0
+        "status": 200
       },
       {
         "action": "search",
@@ -478,7 +498,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-07T17:34:53.917357+00:00",
+    "generated_at": "2026-12-08T17:12:59.776057+00:00",
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
@@ -498,10 +518,10 @@
   "publications": [],
   "queue_state": {
     "budget_deferred": 0,
-    "cooldown": 4,
+    "cooldown": 2,
     "next_run": 0,
     "stopped": 465,
-    "urlscan_waiting": 0
+    "urlscan_waiting": 1
   },
   "status": "partial"
 }
