@@ -1,18 +1,6 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-12-02T00:28:44.890855+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "adtimizer.co",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2",
-      "value": "4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2"
-    },
-    {
       "fetched_at": "2026-12-03T05:41:03.253456+00:00",
       "kind": "certificate",
       "names": [
@@ -107,17 +95,33 @@
       ],
       "url": "https://api.platform.censys.io/v3/global/asset/certificate/d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17",
       "value": "d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17"
+    },
+    {
+      "fetched_at": "2026-12-09T19:30:53.568504+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "discover-tech.io",
+          "observed_at": null
+        },
+        {
+          "name": "www.discover-tech.io",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/2fc84fc808e53964a20b88ccac60965dfaec18ac9298571f990979b750fe7069",
+      "value": "2fc84fc808e53964a20b88ccac60965dfaec18ac9298571f990979b750fe7069"
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-08T17:12:59.776057+00:00",
+  "generated_at": "2026-12-09T19:27:38.046404+00:00",
   "provider_report": {
-    "at": "2026-12-08T17:18:46.815395+00:00",
+    "at": "2026-12-09T19:33:38.869843+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
       "quota": 1,
-      "search": 50
+      "search": 52
     },
     "deferred": {},
     "events": [
@@ -284,9 +288,21 @@
         "status": 200
       },
       {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
         "action": "censys",
         "error": null,
         "provider": "censys",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
         "status": 200
       },
       {
@@ -442,17 +458,17 @@
     ],
     "queued_urlscan": {
       "adfection": {
-        "cached": 0,
-        "reserved": 0
+        "cached": 1,
+        "reserved": 1
       },
       "pegasus": {
-        "cached": 0,
-        "reserved": 0
+        "cached": 1,
+        "reserved": 1
       }
     },
     "remaining_daily_allowance": {
       "retrieve": 10000,
-      "search": 950
+      "search": 948
     },
     "status": "partial"
   },
@@ -461,157 +477,109 @@
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-08T17:15:58.867008+00:00"
+      "fetched_at": "2026-12-09T19:30:45.952698+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28filename%3A%22c_tracking_pixel_gdpr_enhanced.js%22%29&size=20": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-08T17:16:05.447505+00:00"
+      "fetched_at": "2026-12-09T19:30:53.139329+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abypasscommerce.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A1790180408009733-8822372887-52.ppv2.mtrtb.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:25:52.397070+00:00"
+      "fetched_at": "2026-12-09T19:29:11.132771+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acalmbase.org%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A1790814041700313-3401190136-138.ppv2.mtrtb.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:25:59.209100+00:00"
+      "fetched_at": "2026-12-09T19:29:17.696899+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acartoondrop.net%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aadmin.mtrtb.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:26:06.019521+00:00"
+      "fetched_at": "2026-12-09T19:29:24.260189+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acheckmyimp.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aads-impressions.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:26:13.263301+00:00"
+      "fetched_at": "2026-12-09T19:29:30.862386+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Achickenstrawberry.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aads-monitor.xyz%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:26:20.097461+00:00"
+      "fetched_at": "2026-12-09T19:29:37.428861+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acitecivilization.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aadtimizer.co%29&size=100": {
+      "body": {
+        "results": [
+          {
+            "_id": "01a24939-cac7-748a-ae54-d23dee455d59",
+            "page": {
+              "domain": "www.adtimizer.co",
+              "ip": "18.189.90.62"
+            },
+            "task": {
+              "time": "2026-12-06T02:41:05.690Z",
+              "visibility": "public"
+            }
+          }
+        ]
+      },
+      "fetched_at": "2026-12-09T19:29:43.948568+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aadv45.volasim.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:26:26.913759+00:00"
+      "fetched_at": "2026-12-09T19:29:51.808585+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aclosetmeat.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aadv50.volasim.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:26:33.791820+00:00"
+      "fetched_at": "2026-12-09T19:29:59.251368+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.admin.mtrtb.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aakedo.gg%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:26:40.601649+00:00"
+      "fetched_at": "2026-12-09T19:30:05.807391+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.creatives.mtrtb.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aambiguouscommerce.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:26:47.422799+00:00"
+      "fetched_at": "2026-12-09T19:30:12.342604+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.druid.mtrtb.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aamir-back.tracookiepixel.xyz%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:26:54.221713+00:00"
+      "fetched_at": "2026-12-09T19:30:18.930200+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.k8s.dashboard.mtrtb.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aamir-front.tracookiepixel.xyz%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:27:01.547101+00:00"
+      "fetched_at": "2026-12-09T19:30:25.477838+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.mtrtb.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aantperspective.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:27:08.339293+00:00"
+      "fetched_at": "2026-12-09T19:30:32.066254+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.tracker.mtrtb.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aaperturebelt.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-02T00:27:15.143781+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.turnilo.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:27:21.958654+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acommonclever.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:27:28.831298+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aconcretebottle.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:27:35.680656+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aconquerconfess.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:27:42.484423+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acontainsnow.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:27:49.311835+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acontradictionblindness.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:27:56.213873+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acontrolium.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:28:03.028255+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aconvincechaotic.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:28:10.055634+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acookie-sync.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:28:16.905211+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acookiesurfer.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:28:23.836375+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acooperatedisinfect.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:28:30.649802+00:00"
+      "fetched_at": "2026-12-09T19:30:39.072621+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acottonbread.com%29&size=100": {
       "body": {
@@ -1201,6 +1169,12 @@
       },
       "fetched_at": "2026-12-07T17:35:13.621620+00:00"
     },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Apatternperiod.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:27:58.637442+00:00"
+    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Apenslice.com%29&size=100": {
       "body": {
         "results": []
@@ -1470,13 +1444,80 @@
         "results": []
       },
       "fetched_at": "2026-12-08T17:15:52.232803+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Avolasim.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:28:05.348478+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Avpn.mtrtb.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:28:12.021433+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awindomination.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:28:18.553637+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.adtimizer.co%29&size=100": {
+      "body": {
+        "results": [
+          {
+            "_id": "01a24939-cac7-748a-ae54-d23dee455d59",
+            "page": {
+              "domain": "www.adtimizer.co",
+              "ip": "18.189.90.62"
+            },
+            "task": {
+              "time": "2026-12-06T02:41:05.690Z",
+              "visibility": "public"
+            }
+          }
+        ]
+      },
+      "fetched_at": "2026-12-09T19:28:25.080677+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.controlium.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:28:31.736786+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.discover-tech.io%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:28:38.260252+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.mtrtb.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:28:44.781481+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.myipinfo.io%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:28:51.308091+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.tracker.mtrtb.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:28:57.872524+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.tracookiepixel.xyz%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:29:04.547277+00:00"
     }
   },
-  "search_failures": {
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Apatternperiod.com%29&size=100": {
-      "at": "2026-12-07T17:35:25.070808+00:00",
-      "status": 0
-    }
-  },
+  "search_failures": {},
   "version": 1
 }

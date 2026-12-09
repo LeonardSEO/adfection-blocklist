@@ -18,14 +18,14 @@
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-08T17:12:59.776057+00:00",
+  "generated_at": "2026-12-09T19:27:38.046404+00:00",
   "provider_report": {
-    "at": "2026-12-08T17:18:46.815395+00:00",
+    "at": "2026-12-09T19:33:38.869843+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
       "quota": 1,
-      "search": 50
+      "search": 52
     },
     "deferred": {},
     "events": [
@@ -192,9 +192,21 @@
         "status": 200
       },
       {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
         "action": "censys",
         "error": null,
         "provider": "censys",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
         "status": 200
       },
       {
@@ -350,17 +362,17 @@
     ],
     "queued_urlscan": {
       "adfection": {
-        "cached": 0,
-        "reserved": 0
+        "cached": 1,
+        "reserved": 1
       },
       "pegasus": {
-        "cached": 0,
-        "reserved": 0
+        "cached": 1,
+        "reserved": 1
       }
     },
     "remaining_daily_allowance": {
       "retrieve": 10000,
-      "search": 950
+      "search": 948
     },
     "status": "partial"
   },
@@ -371,149 +383,11 @@
       },
       "fetched_at": "2026-12-03T13:15:49.316880+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aallfadiha.co%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:28:51.146098+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalljazeera.co%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:28:58.018878+00:00"
-    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aallladiesloveme.com%29&size=100": {
       "body": {
         "results": []
       },
       "fetched_at": "2026-12-03T13:15:56.677093+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalloggiocenthia.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:29:17.199334+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aallthecolorsyoulike.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:29:24.135748+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aallthegamesyouneed.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:29:30.949515+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aallthemakeupyouneed.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:29:37.792441+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aallthesongsyoulike.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:29:44.831333+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalluneed4home.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:29:51.634903+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalmasryelyuom.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:29:58.430268+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalmentaricollections.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:30:05.481577+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalphabetrepeal.org%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:30:12.736329+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalpharythme.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:30:20.265713+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalpineai.uk%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:30:27.074716+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalraeeenews.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:30:34.792487+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalraeesnews.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:30:42.284216+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalrainew.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:30:49.413103+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalthoughslot.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:30:58.600752+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aaltsantiri.news%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:31:05.691314+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aaluminummollusk.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:31:12.539265+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalumnipolar.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:31:19.360238+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aalyshacoffee.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:31:26.445692+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aamazing.lab%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:31:33.275695+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aamazingpotluck.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-02T00:31:40.131613+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aamicoaiuto.com%29&size=100": {
       "body": {
@@ -1151,6 +1025,12 @@
       },
       "fetched_at": "2026-12-07T17:39:18.550300+00:00"
     },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aaurorasongs.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:30:59.806473+00:00"
+    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aauth-google.site%29&size=100": {
       "body": {
         "results": []
@@ -1372,6 +1252,150 @@
         "results": []
       },
       "fetched_at": "2026-12-08T17:18:46.151338+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abadgecoexist.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:31:06.361852+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abadgeensure.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:31:12.932586+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abadnessbackdrop.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:31:19.517516+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abadnesswobble.org%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:31:26.078001+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abadoo-account-security.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:31:32.644537+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abagfulbunkmate.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:31:39.212882+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abaggiedrivable.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:31:45.757190+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abahrainsms.co%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:31:52.329615+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abakeryanatomist.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:31:58.854648+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abakeshopslashing.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:32:05.408218+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abalancewreckpoint.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:32:11.949031+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abanca-movil.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:32:18.611136+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abanishheap.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:32:25.498686+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abank-alahly.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:32:32.076095+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abankportal.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:32:38.605928+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abanneruniverse.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:32:45.189488+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abansheeroundness.link%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:32:51.780956+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abansheestatue.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:32:58.331727+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abantervisor.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:33:04.861832+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abaramije.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:33:11.387422+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abarbecueslacked.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:33:18.179993+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abarberstorable.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:33:24.735446+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abargainservice.online%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:33:31.922738+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abarricadedreadlock.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-09T19:33:38.562904+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aunbridleeating.com%29&size=100": {
       "body": {
@@ -1605,11 +1629,6 @@
       "fetched_at": "2026-12-05T14:47:36.264830+00:00"
     }
   },
-  "search_failures": {
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aaurorasongs.net%29&size=100": {
-      "at": "2026-12-07T17:39:29.984047+00:00",
-      "status": 0
-    }
-  },
+  "search_failures": {},
   "version": 1
 }
