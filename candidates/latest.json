@@ -1,18 +1,16 @@
 {
-  "candidate_count": 593,
+  "candidate_count": 600,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
     "specific-assets",
-    "dns:domain:medigitalapps.com",
-    "measure:domain:www.volasim.com",
-    "dns:domain:www.volasim.com",
-    "dns:domain:auth.emag.bg",
     "dns:domain:edge.tenants.auth0.com",
     "dns:domain:guardian.auth0.com",
     "measure:domain:guardian.auth0.com",
     "dns:domain:webtask.auth0.com",
     "measure:domain:webtask.auth0.com",
+    "dns:domain:auth.emag.bg",
+    "dns:domain:medigitalapps.com",
     "dns:domain:1787646375424138-3100197338-119.mtrtb.com",
     "dns:domain:abelia.compute.herokuapp.com",
     "dns:domain:acacia.compute.herokuapp.com",
@@ -84,56 +82,58 @@
     "dns:domain:willow.compute.herokuapp.com",
     "dns:domain:www.commonclever.com",
     "measure:domain:www.commonclever.com",
-    "urlscan:domain:archer.westeurope.cloudapp.azure.com",
-    "dns:domain:archer.westeurope.cloudapp.azure.com",
-    "urlscan:domain:asknapkin.com",
-    "dns:domain:asknapkin.com",
-    "urlscan:domain:barnsecret.com",
-    "dns:domain:barnsecret.com",
-    "urlscan:domain:baseagriculture.com",
-    "dns:domain:baseagriculture.com",
-    "urlscan:domain:basicstraw.com",
-    "dns:domain:basicstraw.com",
-    "urlscan:domain:basinapposite.com",
-    "dns:domain:basinapposite.com",
-    "urlscan:domain:bd-mainserver.herokuapp.com",
-    "dns:domain:bd-mainserver.herokuapp.com",
-    "measure:domain:bd-mainserver.herokuapp.com",
-    "urlscan:domain:beachvibesnow.com",
-    "dns:domain:beachvibesnow.com",
-    "measure:domain:beachvibesnow.com",
-    "urlscan:domain:beneathbreadth.com",
-    "dns:domain:beneathbreadth.com",
-    "urlscan:domain:bizarreclassify.com",
-    "dns:domain:bizarreclassify.com",
-    "urlscan:domain:blockroster.net",
-    "dns:domain:blockroster.net",
-    "urlscan:domain:bondmuscle.com",
-    "dns:domain:bondmuscle.com",
-    "dns:domain:breadgroomer.com",
-    "urlscan:domain:bronzemonth.com",
-    "dns:domain:bronzemonth.com",
-    "urlscan:domain:browniebell.com",
-    "dns:domain:browniebell.com",
-    "urlscan:domain:bt.myweb3id.io",
-    "dns:domain:bt.myweb3id.io",
-    "urlscan:domain:bt.platc-tester.com",
-    "dns:domain:bt.platc-tester.com",
-    "urlscan:domain:bypassbirch.com",
-    "dns:domain:bypassbirch.com",
-    "urlscan:domain:bypasscalculate.com",
-    "dns:domain:bypasscalculate.com",
-    "urlscan:domain:bypasscommerce.com",
-    "dns:domain:bypasscommerce.com",
-    "urlscan:domain:calmbase.org",
-    "dns:domain:calmbase.org",
-    "urlscan:domain:cartoondrop.net",
-    "dns:domain:cartoondrop.net",
-    "urlscan:domain:checkmyimp.com",
-    "dns:domain:checkmyimp.com",
-    "urlscan:domain:chickenstrawberry.com",
-    "dns:domain:chickenstrawberry.com",
-    "measure:domain:volasim.com"
+    "dns:domain:www.volasim.com",
+    "urlscan:domain:citecivilization.com",
+    "dns:domain:citecivilization.com",
+    "urlscan:domain:closetmeat.com",
+    "dns:domain:closetmeat.com",
+    "urlscan:domain:cn.admin.mtrtb.com",
+    "dns:domain:cn.admin.mtrtb.com",
+    "urlscan:domain:cn.creatives.mtrtb.com",
+    "dns:domain:cn.creatives.mtrtb.com",
+    "urlscan:domain:cn.druid.mtrtb.com",
+    "dns:domain:cn.druid.mtrtb.com",
+    "urlscan:domain:cn.k8s.dashboard.mtrtb.com",
+    "dns:domain:cn.k8s.dashboard.mtrtb.com",
+    "urlscan:domain:cn.mtrtb.com",
+    "dns:domain:cn.mtrtb.com",
+    "urlscan:domain:cn.tracker.mtrtb.com",
+    "dns:domain:cn.tracker.mtrtb.com",
+    "urlscan:domain:cn.turnilo.mtrtb.com",
+    "dns:domain:cn.turnilo.mtrtb.com",
+    "urlscan:domain:commonclever.com",
+    "dns:domain:commonclever.com",
+    "measure:domain:commonclever.com",
+    "urlscan:domain:concretebottle.com",
+    "dns:domain:concretebottle.com",
+    "urlscan:domain:conquerconfess.com",
+    "dns:domain:conquerconfess.com",
+    "urlscan:domain:containsnow.com",
+    "dns:domain:containsnow.com",
+    "urlscan:domain:contradictionblindness.com",
+    "dns:domain:contradictionblindness.com",
+    "urlscan:domain:controlium.net",
+    "dns:domain:controlium.net",
+    "urlscan:domain:convincechaotic.com",
+    "dns:domain:convincechaotic.com",
+    "urlscan:domain:cookie-sync.xyz",
+    "dns:domain:cookie-sync.xyz",
+    "urlscan:domain:cookiesurfer.com",
+    "dns:domain:cookiesurfer.com",
+    "measure:domain:cookiesurfer.com",
+    "urlscan:domain:cooperatedisinfect.net",
+    "dns:domain:cooperatedisinfect.net",
+    "urlscan:domain:cottonbread.com",
+    "dns:domain:cottonbread.com",
+    "urlscan:domain:cranberrybear.com",
+    "dns:domain:cranberrybear.com",
+    "urlscan:domain:cropcritique.com",
+    "dns:domain:cropcritique.com",
+    "urlscan:domain:crossoverdue.com",
+    "dns:domain:crossoverdue.com",
+    "urlscan:domain:d147nolwbekx2b.cloudfront.net",
+    "dns:domain:d147nolwbekx2b.cloudfront.net",
+    "urlscan:domain:breadgroomer.com"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -154,11 +154,7 @@
   "errors": [
     {
       "error": "ValueError",
-      "query": "measure:domain:medigitalapps.com"
-    },
-    {
-      "error": "UrlscanTransportError",
-      "query": "urlscan:domain:breadgroomer.com"
+      "query": "measure:domain:www.volasim.com"
     }
   ],
   "limits": {
@@ -167,15 +163,15 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-10T22:51:53.110989+00:00",
+  "observed_at": "2026-12-11T23:35:59.821847+00:00",
   "pending_tasks": 1,
   "providers": {
-    "at": "2026-12-10T21:29:41.774668+00:00",
+    "at": "2026-12-11T22:33:07.705261+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
       "quota": 1,
-      "search": 50
+      "search": 51
     },
     "deferred": {},
     "disabled": [],
@@ -260,9 +256,15 @@
       },
       {
         "action": "search",
-        "error": "TimeoutError",
+        "error": null,
         "provider": "urlscan",
-        "status": 0
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
       },
       {
         "action": "search",
@@ -499,11 +501,11 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-10T21:23:44.626407+00:00",
+    "generated_at": "2026-12-11T22:27:03.567947+00:00",
     "queued_urlscan": {
       "adfection": {
-        "cached": 0,
-        "reserved": 0
+        "cached": 1,
+        "reserved": 1
       },
       "pegasus": {
         "cached": 0,
@@ -512,7 +514,7 @@
     },
     "remaining_daily_allowance": {
       "retrieve": 10000,
-      "search": 950
+      "search": 949
     },
     "status": "partial"
   },
