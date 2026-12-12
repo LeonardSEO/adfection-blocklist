@@ -18,25 +18,19 @@
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-11T22:27:03.567947+00:00",
+  "generated_at": "2026-12-12T21:04:14.983947+00:00",
   "provider_report": {
-    "at": "2026-12-11T22:33:07.705261+00:00",
+    "at": "2026-12-12T21:09:58.966878+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
       "quota": 1,
-      "search": 51
+      "search": 50
     },
     "deferred": {},
     "events": [
       {
         "action": "quota",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
         "error": null,
         "provider": "urlscan",
         "status": 200
@@ -356,8 +350,8 @@
     ],
     "queued_urlscan": {
       "adfection": {
-        "cached": 1,
-        "reserved": 1
+        "cached": 0,
+        "reserved": 0
       },
       "pegasus": {
         "cached": 0,
@@ -366,155 +360,11 @@
     },
     "remaining_daily_allowance": {
       "retrieve": 10000,
-      "search": 949
+      "search": 950
     },
     "status": "partial"
   },
   "responses": {
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapplepps.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:47:43.034758+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapplibraryupdate.network%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:47:49.820658+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapplication-secure.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:47:56.605045+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapplicationcreation.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:48:03.519922+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapplications-secure.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:48:10.320231+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapplications-security.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:48:17.161810+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aappointments-online.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:48:24.022046+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapprovalrocking.org%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:48:30.767359+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aapps-ios.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:48:37.668343+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aappsgratis.com.mx%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:48:44.424363+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aappsjuegos.com.mx%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:48:51.181637+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aar-tweets.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:48:57.931354+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarab-share.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:49:04.708698+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarabia-islamion.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:49:11.501866+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarabnews365.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:49:18.283629+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarabworld.biz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:49:25.063020+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarabworldnews.info%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:49:31.826788+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aaramexegypt.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:49:39.858130+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarguablycrease.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:49:46.615620+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarguablyharpist.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:49:53.390394+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aargueheadstand.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:50:00.185212+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarmadillovanish.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:50:07.446683+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarmfuldocile.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:50:14.235841+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarmholereggae.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-05T14:50:21.284466+00:00"
-    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarninja.eu%29&size=100": {
       "body": {
         "results": []
@@ -1379,35 +1229,149 @@
       },
       "fetched_at": "2026-12-11T22:33:07.230973+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayummyfoodallover.com%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abiscuit-taste.net%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-05T14:47:08.969607+00:00"
+      "fetched_at": "2026-12-12T21:07:27.013214+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ayuom7.net%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abit-li.com%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-05T14:47:15.776576+00:00"
+      "fetched_at": "2026-12-12T21:07:33.589478+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Az2a.digital%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abit-li.ws%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-05T14:47:22.665003+00:00"
+      "fetched_at": "2026-12-12T21:07:40.137156+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Az2adigital.cloud%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abit-ly.link%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-05T14:47:29.454894+00:00"
+      "fetched_at": "2026-12-12T21:07:46.698431+00:00"
     },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Az2digital.cloud%29&size=100": {
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abit-ly.org%29&size=100": {
       "body": {
         "results": []
       },
-      "fetched_at": "2026-12-05T14:47:36.264830+00:00"
+      "fetched_at": "2026-12-12T21:07:53.314862+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitanalysis.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:07:59.907508+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitfadepens.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:08:06.448805+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitforeat.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:08:13.000116+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitlinkin.xyz%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:08:19.536599+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitlly.live%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:08:26.090071+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitlyrs.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:08:32.638913+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitsinflow.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:08:39.197176+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitt.fi%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:08:45.823244+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abity.ws%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:08:52.663484+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abityl.me%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:08:59.199853+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abiznetforum.eu%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:09:05.785489+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abl33pon6373.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:09:12.476580+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablack-bricks.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:09:19.112766+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablackberry.org.mx%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:09:25.685527+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablacktrail.xyz%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:09:32.252779+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablackwhitebags.com%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:09:38.863230+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablastermaster.eu%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:09:45.464790+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablcheck.utensils.pro%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:09:52.031647+00:00"
+    },
+    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablendavenue.net%29&size=100": {
+      "body": {
+        "results": []
+      },
+      "fetched_at": "2026-12-12T21:09:58.603556+00:00"
     }
   },
   "search_failures": {},

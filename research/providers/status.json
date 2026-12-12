@@ -1,21 +1,15 @@
 {
-  "at": "2026-12-11T22:33:07.705261+00:00",
+  "at": "2026-12-12T21:09:58.966878+00:00",
   "blocked": {},
   "calls": {
     "censys": 2,
     "quota": 1,
-    "search": 51
+    "search": 50
   },
   "deferred": {},
   "events": [
     {
       "action": "quota",
-      "error": null,
-      "provider": "urlscan",
-      "status": 200
-    },
-    {
-      "action": "search",
       "error": null,
       "provider": "urlscan",
       "status": 200
@@ -335,8 +329,8 @@
   ],
   "queued_urlscan": {
     "adfection": {
-      "cached": 1,
-      "reserved": 1
+      "cached": 0,
+      "reserved": 0
     },
     "pegasus": {
       "cached": 0,
@@ -345,7 +339,7 @@
   },
   "remaining_daily_allowance": {
     "retrieve": 10000,
-    "search": 949
+    "search": 950
   },
   "status": "partial"
 }
