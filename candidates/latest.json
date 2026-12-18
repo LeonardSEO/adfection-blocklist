@@ -1,18 +1,9 @@
 {
-  "candidate_count": 671,
+  "candidate_count": 673,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
     "specific-assets",
-    "dns:domain:blog.mydsp.io",
-    "measure:domain:blog.mydsp.io",
-    "dns:domain:va02.ingress.herokuapp.com",
-    "measure:domain:va02.ingress.herokuapp.com",
-    "dns:domain:va03.ingress.herokuapp.com",
-    "measure:domain:va03.ingress.herokuapp.com",
-    "dns:domain:www.commonclever.com",
-    "measure:domain:www.commonclever.com",
-    "dns:domain:www.volasim.com",
     "dns:domain:auth.emag.bg",
     "dns:domain:edge.tenants.auth0.com",
     "dns:domain:guardian.auth0.com",
@@ -81,66 +72,60 @@
     "dns:domain:spruce.compute.herokuapp.com",
     "dns:domain:willow.compute.herokuapp.com",
     "dns:domain:medigitalapps.com",
+    "dns:domain:www.commonclever.com",
+    "measure:domain:www.commonclever.com",
     "dns:domain:ipinfo.myweb3id.io",
-    "urlscan:domain:noas.trakking.co",
-    "urlscan:domain:notableexam.org",
-    "urlscan:domain:notionnowadays.com",
-    "urlscan:domain:nutralove.co",
-    "urlscan:domain:outdooutcome.com",
-    "urlscan:domain:pagead.trustlayersdk.com",
-    "urlscan:domain:parkourbus.com",
-    "urlscan:domain:penslice.com",
-    "urlscan:domain:pepperdominate.com",
-    "urlscan:domain:spongefruit.com",
-    "dns:domain:spongefruit.com",
-    "urlscan:domain:stablesurface.com",
-    "dns:domain:stablesurface.com",
-    "urlscan:domain:strangegarden.org",
-    "dns:domain:strangegarden.org",
-    "urlscan:domain:stylebrakedown.com",
-    "dns:domain:stylebrakedown.com",
-    "urlscan:domain:suggestutterly.com",
-    "dns:domain:suggestutterly.com",
-    "dns:domain:sun.cn.mtrtb.com",
-    "urlscan:domain:sunsetpotential.com",
-    "dns:domain:sunsetpotential.com",
-    "urlscan:domain:tacticscheap.net",
-    "dns:domain:tacticscheap.net",
-    "urlscan:domain:tekma-dmp.ai",
-    "dns:domain:tekma-dmp.ai",
-    "measure:domain:tekma-dmp.ai",
-    "urlscan:domain:tekma.adtimizer.co",
-    "dns:domain:tekma.adtimizer.co",
-    "urlscan:domain:tidalscreen.com",
-    "dns:domain:tidalscreen.com",
-    "urlscan:domain:tracker-eu.mtrtb.com",
-    "dns:domain:tracker-eu.mtrtb.com",
-    "urlscan:domain:tracker.mtrtb.com",
-    "dns:domain:tracker.mtrtb.com",
-    "urlscan:domain:tracookiepixel.xyz",
-    "dns:domain:tracookiepixel.xyz",
-    "urlscan:domain:tubeshape.com",
-    "dns:domain:tubeshape.com",
-    "urlscan:domain:ultimatematter.info",
-    "dns:domain:ultimatematter.info",
-    "urlscan:domain:velvetpremier.com",
-    "dns:domain:velvetpremier.com",
-    "urlscan:domain:viewa.mtrtb.com",
-    "dns:domain:viewa.mtrtb.com",
-    "urlscan:domain:viewp.mtrtb.com",
-    "dns:domain:viewp.mtrtb.com",
-    "urlscan:domain:volasim.com",
-    "dns:domain:volasim.com",
-    "urlscan:domain:vpn.mtrtb.com",
-    "dns:domain:vpn.mtrtb.com",
-    "urlscan:domain:windomination.com",
-    "dns:domain:windomination.com",
-    "urlscan:domain:www.adtimizer.co",
-    "dns:domain:www.adtimizer.co",
-    "measure:domain:www.adtimizer.co",
-    "urlscan:domain:www.controlium.net",
-    "dns:domain:www.controlium.net",
-    "measure:domain:remindmewhere.app"
+    "urlscan:domain:www.discover-tech.io",
+    "dns:domain:www.discover-tech.io",
+    "measure:domain:www.discover-tech.io",
+    "urlscan:domain:www.mtrtb.com",
+    "dns:domain:www.mtrtb.com",
+    "measure:domain:www.mtrtb.com",
+    "urlscan:domain:www.myipinfo.io",
+    "dns:domain:www.myipinfo.io",
+    "measure:domain:www.myipinfo.io",
+    "urlscan:domain:www.tracker.mtrtb.com",
+    "dns:domain:www.tracker.mtrtb.com",
+    "urlscan:domain:www.tracookiepixel.xyz",
+    "dns:domain:www.tracookiepixel.xyz",
+    "urlscan:domain:1790180408009733-8822372887-52.ppv2.mtrtb.com",
+    "dns:domain:1790180408009733-8822372887-52.ppv2.mtrtb.com",
+    "urlscan:domain:1790814041700313-3401190136-138.ppv2.mtrtb.com",
+    "dns:domain:1790814041700313-3401190136-138.ppv2.mtrtb.com",
+    "urlscan:domain:admin.mtrtb.com",
+    "dns:domain:admin.mtrtb.com",
+    "urlscan:domain:ads-impressions.com",
+    "dns:domain:ads-impressions.com",
+    "urlscan:domain:ads-monitor.xyz",
+    "dns:domain:ads-monitor.xyz",
+    "urlscan:domain:adtimizer.co",
+    "dns:domain:adtimizer.co",
+    "measure:domain:adtimizer.co",
+    "urlscan:domain:adv45.volasim.com",
+    "dns:domain:adv45.volasim.com",
+    "urlscan:domain:adv50.volasim.com",
+    "dns:domain:adv50.volasim.com",
+    "urlscan:domain:akedo.gg",
+    "dns:domain:akedo.gg",
+    "measure:domain:akedo.gg",
+    "urlscan:domain:ambiguouscommerce.com",
+    "dns:domain:ambiguouscommerce.com",
+    "urlscan:domain:amir-back.tracookiepixel.xyz",
+    "dns:domain:amir-back.tracookiepixel.xyz",
+    "urlscan:domain:amir-front.tracookiepixel.xyz",
+    "dns:domain:amir-front.tracookiepixel.xyz",
+    "urlscan:domain:antperspective.com",
+    "dns:domain:antperspective.com",
+    "urlscan:domain:aperturebelt.com",
+    "dns:domain:aperturebelt.com",
+    "dns:domain:archer.westeurope.cloudapp.azure.com",
+    "dns:domain:asknapkin.com",
+    "urlscan:domain:barnsecret.com",
+    "dns:domain:barnsecret.com",
+    "urlscan:domain:baseagriculture.com",
+    "dns:domain:baseagriculture.com",
+    "urlscan:domain:basicstraw.com",
+    "dns:domain:basicstraw.com"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -160,20 +145,12 @@
   },
   "errors": [
     {
-      "error": "ValueError",
-      "query": "measure:domain:www.volasim.com"
-    },
-    {
-      "error": "OSError",
-      "query": "dns:domain:1787646375424138-3100197338-119.mtrtb.com"
+      "error": "UrlscanTransportError",
+      "query": "urlscan:domain:archer.westeurope.cloudapp.azure.com"
     },
     {
       "error": "UrlscanTransportError",
-      "query": "urlscan:domain:sun.cn.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:volasim.com"
+      "query": "urlscan:domain:asknapkin.com"
     }
   ],
   "limits": {
@@ -182,15 +159,16 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-17T13:11:11.654733+00:00",
-  "pending_tasks": 4,
+  "observed_at": "2026-12-18T12:51:17.933834+00:00",
+  "pending_tasks": 6,
   "providers": {
-    "at": "2026-12-17T12:05:30.189581+00:00",
+    "at": "2026-12-18T11:44:28.725367+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
       "quota": 1,
-      "search": 67
+      "retrieve": 4,
+      "search": 50
     },
     "deferred": {},
     "disabled": [],
@@ -287,96 +265,6 @@
       },
       {
         "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
         "error": null,
         "provider": "urlscan",
         "status": 200
@@ -410,6 +298,66 @@
         "error": "TimeoutError",
         "provider": "urlscan",
         "status": 0
+      },
+      {
+        "action": "search",
+        "error": "TimeoutError",
+        "provider": "urlscan",
+        "status": 0
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "retrieve",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "retrieve",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "retrieve",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "retrieve",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
       },
       {
         "action": "censys",
@@ -437,18 +385,6 @@
       },
       {
         "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
         "error": null,
         "provider": "urlscan",
         "status": 200
@@ -491,9 +427,9 @@
       },
       {
         "action": "search",
-        "error": "TimeoutError",
+        "error": null,
         "provider": "urlscan",
-        "status": 0
+        "status": 200
       },
       {
         "action": "search",
@@ -551,51 +487,15 @@
       },
       {
         "action": "search",
-        "error": "TimeoutError",
+        "error": null,
         "provider": "urlscan",
-        "status": 0
+        "status": 200
       },
       {
         "action": "search",
-        "error": "TimeoutError",
+        "error": null,
         "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
+        "status": 200
       },
       {
         "action": "search",
@@ -616,30 +516,30 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-17T11:55:54.897172+00:00",
+    "generated_at": "2026-12-18T11:37:58.560330+00:00",
     "queued_urlscan": {
       "adfection": {
-        "cached": 9,
-        "reserved": 9
+        "cached": 0,
+        "reserved": 0
       },
       "pegasus": {
-        "cached": 6,
-        "reserved": 8
+        "cached": 0,
+        "reserved": 0
       }
     },
     "remaining_daily_allowance": {
-      "retrieve": 10000,
-      "search": 933
+      "retrieve": 9996,
+      "search": 950
     },
     "status": "partial"
   },
   "publications": [],
   "queue_state": {
     "budget_deferred": 0,
-    "cooldown": 4,
+    "cooldown": 5,
     "next_run": 0,
     "stopped": 466,
-    "urlscan_waiting": 0
+    "urlscan_waiting": 1
   },
   "status": "partial"
 }
