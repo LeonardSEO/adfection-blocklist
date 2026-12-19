@@ -1,22 +1,6 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-12-11T22:30:19.055048+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "akedo.gg",
-          "observed_at": null
-        },
-        {
-          "name": "akedo.gg",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf",
-      "value": "f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf"
-    },
-    {
       "fetched_at": "2026-12-12T21:07:20.962798+00:00",
       "kind": "certificate",
       "names": [
@@ -355,355 +339,45 @@
       ],
       "url": "https://api.platform.censys.io/v3/global/asset/certificate/dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4",
       "value": "dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4"
+    },
+    {
+      "fetched_at": "2026-12-19T11:01:27.709139+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "adtimizer.co",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2",
+      "value": "4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2"
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-18T11:37:58.560330+00:00",
+  "generated_at": "2026-12-19T11:01:09.077777+00:00",
   "provider_report": {
-    "at": "2026-12-18T11:44:28.725367+00:00",
-    "blocked": {},
+    "at": "2026-12-19T11:01:29.071805+00:00",
+    "blocked": {
+      "urlscan": "http-401"
+    },
     "calls": {
       "censys": 2,
-      "quota": 1,
-      "retrieve": 4,
-      "search": 50
+      "quota": 1
     },
-    "deferred": {},
+    "deferred": {
+      "search": 63
+    },
     "events": [
       {
         "action": "quota",
         "error": null,
         "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "retrieve",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "retrieve",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "retrieve",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "retrieve",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
+        "status": 401
       },
       {
         "action": "censys",
         "error": null,
         "provider": "censys",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": "TimeoutError",
-        "provider": "urlscan",
-        "status": 0
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
         "status": 200
       },
       {
@@ -716,17 +390,14 @@
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
-        "reserved": 0
+        "reserved": 1
       },
       "pegasus": {
         "cached": 0,
-        "reserved": 0
+        "reserved": 12
       }
     },
-    "remaining_daily_allowance": {
-      "retrieve": 9996,
-      "search": 950
-    },
+    "remaining_daily_allowance": {},
     "status": "partial"
   },
   "responses": {
@@ -937,156 +608,6 @@
         "results": []
       },
       "fetched_at": "2026-12-18T11:41:10.571768+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abreadgroomer.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:27:17.575030+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acitecivilization.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:27:24.410684+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aclosetmeat.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:27:31.238547+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.admin.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:27:38.059199+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.creatives.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:27:44.873568+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.druid.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:27:51.787749+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.k8s.dashboard.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:27:58.590634+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:28:05.687759+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.tracker.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:28:12.511712+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acn.turnilo.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:28:19.511205+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acommonclever.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:28:26.351194+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aconcretebottle.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:28:33.182586+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aconquerconfess.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:28:40.048354+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acontainsnow.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:28:46.858378+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acontradictionblindness.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:28:53.688757+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acontrolium.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:29:00.548979+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aconvincechaotic.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:29:07.388991+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acookie-sync.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:29:15.713198+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acookiesurfer.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:29:22.955421+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acooperatedisinfect.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:29:29.862170+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acottonbread.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:29:36.715637+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acranberrybear.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:29:43.593645+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acropcritique.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:29:50.953675+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acrossoverdue.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:29:57.842417+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad147nolwbekx2b.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-11T22:30:04.684623+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad19oo8r6k9oumb.cloudfront.net%29&size=100": {
       "body": {
