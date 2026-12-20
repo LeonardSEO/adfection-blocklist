@@ -210,4 +210,4 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). Report false positives or missing indic
 
 ## License and attribution
 
-The project's original list compilation and additions are offered under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Scripts, tests and workflow code use the MIT license. Original research remains attributed to its authors and subject to its own terms; this repository does not relicense their reports. See [LICENSE](LICENSE) and [source notes](docs/SOURCES.md).
+The project's original list compilation and additions are offered under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Scripts, tests and workflow code use the MITNC-1.0 license. Original research remains attributed to its authors and subject to its own terms; this repository does not relicense their reports. See [LICENSE](LICENSE) and [source notes](docs/SOURCES.md).
