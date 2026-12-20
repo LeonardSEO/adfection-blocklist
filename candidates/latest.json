@@ -1,18 +1,10 @@
 {
-  "candidate_count": 685,
+  "candidate_count": 692,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
     "specific-assets",
     "dns:domain:www.volasim.com",
-    "dns:domain:1787646375424138-3100197338-119.mtrtb.com",
-    "dns:domain:blog.mydsp.io",
-    "measure:domain:blog.mydsp.io",
-    "dns:domain:va02.ingress.herokuapp.com",
-    "measure:domain:va02.ingress.herokuapp.com",
-    "dns:domain:va03.ingress.herokuapp.com",
-    "measure:domain:va03.ingress.herokuapp.com",
-    "dns:domain:auth.emag.bg",
     "dns:domain:edge.tenants.auth0.com",
     "dns:domain:guardian.auth0.com",
     "measure:domain:guardian.auth0.com",
@@ -82,32 +74,41 @@
     "dns:domain:medigitalapps.com",
     "dns:domain:www.commonclever.com",
     "measure:domain:www.commonclever.com",
+    "dns:domain:1787646375424138-3100197338-119.mtrtb.com",
+    "dns:domain:auth.emag.bg",
+    "dns:domain:blog.mydsp.io",
+    "measure:domain:blog.mydsp.io",
     "dns:domain:ipinfo.myweb3id.io",
-    "dns:domain:basinapposite.com",
-    "dns:domain:bd-mainserver.herokuapp.com",
-    "measure:domain:bd-mainserver.herokuapp.com",
-    "dns:domain:beachvibesnow.com",
-    "dns:domain:beneathbreadth.com",
-    "dns:domain:bizarreclassify.com",
-    "dns:domain:blockroster.net",
-    "dns:domain:bondmuscle.com",
-    "dns:domain:breadgroomer.com",
-    "dns:domain:bronzemonth.com",
-    "dns:domain:browniebell.com",
-    "dns:domain:bt.myweb3id.io",
-    "dns:domain:bt.platc-tester.com",
-    "dns:domain:bypassbirch.com",
-    "dns:domain:bypasscalculate.com",
-    "dns:domain:bypasscommerce.com",
-    "dns:domain:calmbase.org",
-    "dns:domain:cartoondrop.net",
-    "dns:domain:checkmyimp.com",
-    "dns:domain:chickenstrawberry.com",
-    "dns:domain:citecivilization.com",
-    "dns:domain:closetmeat.com",
-    "dns:domain:cn.admin.mtrtb.com",
-    "dns:domain:cn.creatives.mtrtb.com",
-    "dns:domain:cn.druid.mtrtb.com"
+    "dns:domain:va02.ingress.herokuapp.com",
+    "measure:domain:va02.ingress.herokuapp.com",
+    "dns:domain:va03.ingress.herokuapp.com",
+    "measure:domain:va03.ingress.herokuapp.com",
+    "dns:domain:cn.k8s.dashboard.mtrtb.com",
+    "dns:domain:cn.mtrtb.com",
+    "dns:domain:cn.tracker.mtrtb.com",
+    "dns:domain:cn.turnilo.mtrtb.com",
+    "dns:domain:commonclever.com",
+    "measure:domain:commonclever.com",
+    "dns:domain:concretebottle.com",
+    "dns:domain:conquerconfess.com",
+    "dns:domain:containsnow.com",
+    "dns:domain:contradictionblindness.com",
+    "dns:domain:controlium.net",
+    "dns:domain:convincechaotic.com",
+    "dns:domain:cookie-sync.xyz",
+    "dns:domain:cookiesurfer.com",
+    "measure:domain:cookiesurfer.com",
+    "dns:domain:cooperatedisinfect.net",
+    "dns:domain:cottonbread.com",
+    "dns:domain:cranberrybear.com",
+    "dns:domain:cropcritique.com",
+    "dns:domain:crossoverdue.com",
+    "dns:domain:d147nolwbekx2b.cloudfront.net",
+    "dns:domain:d19oo8r6k9oumb.cloudfront.net",
+    "dns:domain:d1fcoizt7mje85.cloudfront.net",
+    "dns:domain:d1fzw0miu1r9rc.cloudfront.net",
+    "dns:domain:d1x4e580sn23dn.cloudfront.net",
+    "dns:domain:d23625plpxg1yn.cloudfront.net"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -128,15 +129,7 @@
   "errors": [
     {
       "error": "ValueError",
-      "query": "measure:domain:www.volasim.com"
-    },
-    {
-      "error": "ValueError",
       "query": "measure:domain:beachvibesnow.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:volasim.com"
     }
   ],
   "limits": {
@@ -145,10 +138,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-19T12:15:22.570718+00:00",
-  "pending_tasks": 30,
+  "observed_at": "2026-12-20T12:23:47.952257+00:00",
+  "pending_tasks": 54,
   "providers": {
-    "at": "2026-12-19T11:01:29.071805+00:00",
+    "at": "2026-12-20T11:11:55.957423+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -157,7 +150,7 @@
       "quota": 1
     },
     "deferred": {
-      "search": 63
+      "search": 80
     },
     "disabled": [],
     "events": [
@@ -180,15 +173,15 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-19T11:01:09.077777+00:00",
+    "generated_at": "2026-12-20T11:11:41.989377+00:00",
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
-        "reserved": 1
+        "reserved": 14
       },
       "pegasus": {
         "cached": 0,
-        "reserved": 12
+        "reserved": 16
       }
     },
     "remaining_daily_allowance": {},
@@ -200,7 +193,7 @@
     "cooldown": 3,
     "next_run": 0,
     "stopped": 466,
-    "urlscan_waiting": 27
+    "urlscan_waiting": 51
   },
   "status": "partial"
 }
