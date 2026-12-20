@@ -1,9 +1,9 @@
 {
   "censys": [],
   "disabled": [],
-  "generated_at": "2026-12-19T11:01:09.077777+00:00",
+  "generated_at": "2026-12-20T11:11:41.989377+00:00",
   "provider_report": {
-    "at": "2026-12-19T11:01:29.071805+00:00",
+    "at": "2026-12-20T11:11:55.957423+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -12,7 +12,7 @@
       "quota": 1
     },
     "deferred": {
-      "search": 63
+      "search": 80
     },
     "events": [
       {
@@ -37,161 +37,17 @@
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
-        "reserved": 1
+        "reserved": 14
       },
       "pegasus": {
         "cached": 0,
-        "reserved": 12
+        "reserved": 16
       }
     },
     "remaining_daily_allowance": {},
     "status": "partial"
   },
   "responses": {
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abiscuit-taste.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:07:27.013214+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abit-li.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:07:33.589478+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abit-li.ws%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:07:40.137156+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abit-ly.link%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:07:46.698431+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abit-ly.org%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:07:53.314862+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitanalysis.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:07:59.907508+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitfadepens.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:08:06.448805+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitforeat.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:08:13.000116+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitlinkin.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:08:19.536599+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitlly.live%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:08:26.090071+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitlyrs.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:08:32.638913+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitsinflow.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:08:39.197176+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abitt.fi%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:08:45.823244+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abity.ws%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:08:52.663484+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abityl.me%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:08:59.199853+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abiznetforum.eu%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:09:05.785489+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abl33pon6373.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:09:12.476580+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablack-bricks.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:09:19.112766+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablackberry.org.mx%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:09:25.685527+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablacktrail.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:09:32.252779+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablackwhitebags.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:09:38.863230+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablastermaster.eu%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:09:45.464790+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablcheck.utensils.pro%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:09:52.031647+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablendavenue.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:09:58.603556+00:00"
-    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ablindlydivision.com%29&size=100": {
       "body": {
         "results": []

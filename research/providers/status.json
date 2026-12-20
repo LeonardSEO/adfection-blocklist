@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T11:01:29.071805+00:00",
+  "at": "2026-12-20T11:11:55.957423+00:00",
   "blocked": {
     "urlscan": "http-401"
   },
@@ -8,7 +8,7 @@
     "quota": 1
   },
   "deferred": {
-    "search": 63
+    "search": 80
   },
   "events": [
     {
@@ -33,11 +33,11 @@
   "queued_urlscan": {
     "adfection": {
       "cached": 0,
-      "reserved": 1
+      "reserved": 14
     },
     "pegasus": {
       "cached": 0,
-      "reserved": 12
+      "reserved": 16
     }
   },
   "remaining_daily_allowance": {},

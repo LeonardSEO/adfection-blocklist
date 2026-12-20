@@ -1,18 +1,6 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-12-12T21:07:20.962798+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "auth.emag.bg",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/55cc2eb7fd1a7f3157f98ee47460ae7b55c17af3c78eef83ceb93469377a9a3f",
-      "value": "55cc2eb7fd1a7f3157f98ee47460ae7b55c17af3c78eef83ceb93469377a9a3f"
-    },
-    {
       "fetched_at": "2026-12-13T20:27:47.432515+00:00",
       "kind": "certificate",
       "names": [
@@ -351,12 +339,28 @@
       ],
       "url": "https://api.platform.censys.io/v3/global/asset/certificate/4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2",
       "value": "4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2"
+    },
+    {
+      "fetched_at": "2026-12-20T11:11:54.605447+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "akedo.gg",
+          "observed_at": null
+        },
+        {
+          "name": "akedo.gg",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf",
+      "value": "f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf"
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-19T11:01:09.077777+00:00",
+  "generated_at": "2026-12-20T11:11:41.989377+00:00",
   "provider_report": {
-    "at": "2026-12-19T11:01:29.071805+00:00",
+    "at": "2026-12-20T11:11:55.957423+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -365,7 +369,7 @@
       "quota": 1
     },
     "deferred": {
-      "search": 63
+      "search": 80
     },
     "events": [
       {
@@ -390,11 +394,11 @@
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
-        "reserved": 1
+        "reserved": 14
       },
       "pegasus": {
         "cached": 0,
-        "reserved": 12
+        "reserved": 16
       }
     },
     "remaining_daily_allowance": {},
@@ -608,150 +612,6 @@
         "results": []
       },
       "fetched_at": "2026-12-18T11:41:10.571768+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad19oo8r6k9oumb.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:04:33.593614+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad1fcoizt7mje85.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:04:40.186871+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad1fzw0miu1r9rc.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:04:46.768177+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad1x4e580sn23dn.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:04:53.574480+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad23625plpxg1yn.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:05:00.113494+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad2epnp0vokbtl7.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:05:06.669381+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad2f4zpg1mgzwov.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:05:13.236530+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad39619tdxn6mhj.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:05:19.866762+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ad8lmy5wyiokrq.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:05:26.467518+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adamageconsider.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:05:34.424634+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adcv2rnj2ograe.cloudfront.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:05:40.973068+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adeardrill.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:05:47.514523+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adediccatedconsideration.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:05:54.623832+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adeducedefend.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:06:01.195047+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adeliverconcern.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:06:07.755827+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adensefoot.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:06:14.361457+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adesireeclipse.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:06:20.921799+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adetaincharity.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:06:27.501700+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adeterdiffusion.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:06:34.105200+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adevotionbelief.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:06:40.655650+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adiscover-tech.io%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:06:47.266509+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adiscovertech-alb-100966113.us-east-1.elb.amazonaws.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:06:53.876651+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adiscovertech.us.auth0.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:07:00.416764+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adistractionfar.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-12T21:07:07.036718+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Adrivesplash.com%29&size=100": {
       "body": {
