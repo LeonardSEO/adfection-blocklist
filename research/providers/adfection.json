@@ -1,7 +1,107 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-12-14T23:33:50.720430+00:00",
+      "fetched_at": "2026-12-16T01:40:13.995828+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "medigitalapps.com",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/a96a71ea6bbd0aee7cd60ce3809a2d23ca138be8fe30c375a90313a474aa52f6",
+      "value": "a96a71ea6bbd0aee7cd60ce3809a2d23ca138be8fe30c375a90313a474aa52f6"
+    },
+    {
+      "fetched_at": "2026-12-17T12:00:27.428136+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "mydsp.io",
+          "observed_at": null
+        },
+        {
+          "name": "mydsp.io",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17",
+      "value": "d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17"
+    },
+    {
+      "fetched_at": "2026-12-18T11:41:34.724726+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "commonclever.com",
+          "observed_at": null
+        },
+        {
+          "name": "www.commonclever.com",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4",
+      "value": "dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4"
+    },
+    {
+      "fetched_at": "2026-12-19T11:01:27.709139+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "adtimizer.co",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2",
+      "value": "4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2"
+    },
+    {
+      "fetched_at": "2026-12-20T11:11:54.605447+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "akedo.gg",
+          "observed_at": null
+        },
+        {
+          "name": "akedo.gg",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf",
+      "value": "f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf"
+    },
+    {
+      "fetched_at": "2026-12-21T13:34:19.220220+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "auth0.com",
+          "observed_at": null
+        },
+        {
+          "name": "edge.tenants.auth0.com",
+          "observed_at": null
+        },
+        {
+          "name": "guardian.auth0.com",
+          "observed_at": null
+        },
+        {
+          "name": "webtask.auth0.com",
+          "observed_at": null
+        },
+        {
+          "name": "auth0.com",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2",
+      "value": "5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2"
+    },
+    {
+      "fetched_at": "2026-12-22T12:59:12.308704+00:00",
       "kind": "certificate",
       "names": [
         {
@@ -253,114 +353,14 @@
           "observed_at": null
         }
       ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/0f97fceb089256f955eee0607916d009a0fc3cab51f404dd151c85274bc42fb2",
-      "value": "0f97fceb089256f955eee0607916d009a0fc3cab51f404dd151c85274bc42fb2"
-    },
-    {
-      "fetched_at": "2026-12-16T01:40:13.995828+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "medigitalapps.com",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/a96a71ea6bbd0aee7cd60ce3809a2d23ca138be8fe30c375a90313a474aa52f6",
-      "value": "a96a71ea6bbd0aee7cd60ce3809a2d23ca138be8fe30c375a90313a474aa52f6"
-    },
-    {
-      "fetched_at": "2026-12-17T12:00:27.428136+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "mydsp.io",
-          "observed_at": null
-        },
-        {
-          "name": "mydsp.io",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17",
-      "value": "d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17"
-    },
-    {
-      "fetched_at": "2026-12-18T11:41:34.724726+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "commonclever.com",
-          "observed_at": null
-        },
-        {
-          "name": "www.commonclever.com",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4",
-      "value": "dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4"
-    },
-    {
-      "fetched_at": "2026-12-19T11:01:27.709139+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "adtimizer.co",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2",
-      "value": "4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2"
-    },
-    {
-      "fetched_at": "2026-12-20T11:11:54.605447+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "akedo.gg",
-          "observed_at": null
-        },
-        {
-          "name": "akedo.gg",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf",
-      "value": "f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf"
-    },
-    {
-      "fetched_at": "2026-12-21T13:34:19.220220+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "edge.tenants.auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "guardian.auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "webtask.auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "auth0.com",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2",
-      "value": "5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2"
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/3c5ebc20ffd99be3b1f36fa9510b3dd7dbb587b3ee8dcf80dc51bf19c2c35d6a",
+      "value": "3c5ebc20ffd99be3b1f36fa9510b3dd7dbb587b3ee8dcf80dc51bf19c2c35d6a"
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-21T13:34:05.079436+00:00",
+  "generated_at": "2026-12-22T12:58:57.945211+00:00",
   "provider_report": {
-    "at": "2026-12-21T13:34:20.641075+00:00",
+    "at": "2026-12-22T12:59:13.667582+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -612,138 +612,6 @@
         "results": []
       },
       "fetched_at": "2026-12-18T11:41:10.571768+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Agam-eu.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:30:42.049845+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aglobaldatapoints.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:30:49.567429+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Agoatsandals.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:30:56.330221+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Agolfconcert.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:31:03.191181+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Agroundbreakinginitative.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:31:13.068564+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aguitarcalculate.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:31:19.612367+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ahostilefauna.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:31:26.209627+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aicecreamtester.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:31:32.877462+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aimp.powerium.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:31:39.435136+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ainfinoas.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:31:47.430719+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ainfoanalytics.live%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:31:54.040162+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ainsightenterprisells.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:32:03.713608+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aisolatelecture.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:32:11.832149+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ajourneyjest.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:32:42.246013+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ajs.cookie-sync.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:32:48.799699+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ajs.tracookiepixel.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:32:55.389971+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Akartingrumble.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:33:02.062450+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Akeyadapter.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:33:08.624357+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Alabyrinthextravagance.org%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:33:15.178201+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aleafconfuse.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:33:21.766394+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Alessonhandle.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:33:28.364884+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Alogger.controlium.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-14T23:33:36.780208+00:00"
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Alogger.powerium.net%29&size=100": {
       "body": {
@@ -1237,14 +1105,6 @@
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aasknapkin.com%29&size=100": {
       "at": "2026-12-18T11:40:46.986729+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ajellybat.net%29&size=100": {
-      "at": "2026-12-14T23:32:23.179372+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Ajobmarcher.com%29&size=100": {
-      "at": "2026-12-14T23:32:34.501493+00:00",
       "status": 0
     },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Asun.cn.mtrtb.com%29&size=100": {
