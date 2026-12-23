@@ -1,10 +1,17 @@
 {
-  "candidate_count": 700,
+  "candidate_count": 711,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
     "specific-assets",
-    "dns:domain:medigitalapps.com",
+    "dns:domain:edge-ly6iz04.feature-flag.platform.lucanet.cloud",
+    "dns:domain:blog.mydsp.io",
+    "measure:domain:blog.mydsp.io",
+    "dns:domain:va02.ingress.herokuapp.com",
+    "measure:domain:va02.ingress.herokuapp.com",
+    "dns:domain:va03.ingress.herokuapp.com",
+    "measure:domain:va03.ingress.herokuapp.com",
+    "dns:domain:www.volasim.com",
     "dns:domain:www.commonclever.com",
     "measure:domain:www.commonclever.com",
     "dns:domain:edge.tenants.auth0.com",
@@ -74,25 +81,32 @@
     "dns:domain:spruce.compute.herokuapp.com",
     "dns:domain:willow.compute.herokuapp.com",
     "dns:domain:auth.emag.bg",
-    "dns:domain:globaldatapoints.com",
-    "dns:domain:goatsandals.com",
-    "dns:domain:golfconcert.com",
-    "dns:domain:groundbreakinginitative.com",
-    "dns:domain:dumplingbell.com",
-    "measure:domain:dumplingbell.com",
-    "dns:domain:electric-prime.com",
-    "dns:domain:elifluousscintillam.com",
-    "dns:domain:eminententwine.com",
-    "dns:domain:enjoymultiplecats.com",
-    "dns:domain:exhibitexpanse.com",
-    "dns:domain:fallaciousessential.net",
-    "dns:domain:fearevolve.com",
-    "dns:domain:fileswaper.com",
-    "dns:domain:finalsalami.com",
-    "dns:domain:flexibleelevator.com",
-    "dns:domain:foamdirection.com",
-    "dns:domain:forecastgarden.com",
-    "dns:domain:front-ngrok.tracookiepixel.xyz"
+    "dns:domain:medigitalapps.com",
+    "dns:domain:guitarcalculate.com",
+    "dns:domain:hostilefauna.com",
+    "dns:domain:icecreamtester.com",
+    "measure:domain:icecreamtester.com",
+    "dns:domain:imp.powerium.net",
+    "dns:domain:infoanalytics.live",
+    "dns:domain:insightenterprisells.com",
+    "dns:domain:isolatelecture.com",
+    "dns:domain:jellybat.net",
+    "measure:domain:jellybat.net",
+    "dns:domain:jobmarcher.com",
+    "dns:domain:journeyjest.net",
+    "dns:domain:js.cookie-sync.xyz",
+    "dns:domain:js.tracookiepixel.xyz",
+    "dns:domain:kartingrumble.com",
+    "dns:domain:keyadapter.com",
+    "dns:domain:labyrinthextravagance.org",
+    "dns:domain:leafconfuse.net",
+    "dns:domain:lessonhandle.com",
+    "dns:domain:logger.controlium.net",
+    "dns:domain:logger.powerium.net",
+    "dns:domain:macrodrop.net",
+    "dns:domain:macromint.net",
+    "dns:domain:maturitygenesis.com",
+    "dns:domain:measurecabin.com"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -113,39 +127,11 @@
   "errors": [
     {
       "error": "ValueError",
-      "query": "dns:domain:1787646375424138-3100197338-119.mtrtb.com"
+      "query": "measure:domain:edge-ly6iz04.feature-flag.platform.lucanet.cloud"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:ipinfo.myweb3id.io"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:gam-eu.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:beachvibesnow.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:dtech.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:events-ui.discover-tech.io"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:events-ui.myweb3id.io"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:events.myweb3id.io"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:events.platc-tester.com"
+      "query": "dns:domain:infinoas.mtrtb.com"
     }
   ],
   "limits": {
@@ -154,10 +140,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-22T14:07:18.745770+00:00",
-  "pending_tasks": 107,
+  "observed_at": "2026-12-23T13:53:12.353199+00:00",
+  "pending_tasks": 133,
   "providers": {
-    "at": "2026-12-22T12:59:13.667582+00:00",
+    "at": "2026-12-23T12:42:35.426348+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -189,7 +175,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-22T12:58:57.945211+00:00",
+    "generated_at": "2026-12-23T12:42:20.392726+00:00",
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
@@ -203,13 +189,20 @@
     "remaining_daily_allowance": {},
     "status": "partial"
   },
-  "publications": [],
+  "publications": [
+    {
+      "feed": "https://citizenlab.ca/feed/",
+      "published": "Tue, 22 Dec 2026 19:29:21 +0000",
+      "title": "EU Plenary Debate on AdFection",
+      "url": "https://citizenlab.ca/eu-plenary-debate-on-adfection/"
+    }
+  ],
   "queue_state": {
     "budget_deferred": 0,
-    "cooldown": 8,
+    "cooldown": 10,
     "next_run": 0,
     "stopped": 469,
-    "urlscan_waiting": 99
+    "urlscan_waiting": 123
   },
   "status": "partial"
 }
