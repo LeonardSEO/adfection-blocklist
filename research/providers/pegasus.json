@@ -1,9 +1,9 @@
 {
   "censys": [],
   "disabled": [],
-  "generated_at": "2026-12-23T12:42:20.392726+00:00",
+  "generated_at": "2026-12-24T12:48:23.930412+00:00",
   "provider_report": {
-    "at": "2026-12-23T12:42:35.426348+00:00",
+    "at": "2026-12-24T12:48:38.363186+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -48,126 +48,6 @@
     "status": "partial"
   },
   "responses": {
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abrewingblitz.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:00:37.135009+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abridgedpipe.link%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:00:45.378122+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abrightnights.in%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:00:54.289807+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abroadbandrekindle.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:01:25.500859+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abroadsideriveting.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:01:32.527540+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abroomthigh.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:01:39.581427+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abul174-live.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:01:50.613219+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abulbazaur.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:02:01.077072+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abulgelivestock.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:02:08.700953+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abulginessgrandson.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:02:15.630189+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abulk.fun%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:02:34.042910+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abulksender.info%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:02:41.426520+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abulktheft.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:02:48.588269+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abullfightstack.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:02:56.499595+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abullgame.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:03:05.672596+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abullringsnide.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:03:15.289137+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abullseyebuffing.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:03:24.551713+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abumabara.bid%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:03:31.387944+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abusilysustained.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:05:22.541159+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abusinesnews.net%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-17T12:05:29.813292+00:00"
-    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abusiness-today.info%29&size=100": {
       "body": {
         "results": []
@@ -364,54 +244,6 @@
     }
   },
   "search_failures": {
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abrighttooth.net%29&size=100": {
-      "at": "2026-12-17T12:01:05.713263+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abringretool.com%29&size=100": {
-      "at": "2026-12-17T12:01:17.101566+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abulk-theft.net%29&size=100": {
-      "at": "2026-12-17T12:02:26.995236+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abun54l2b67.get1tn0w.free247downloads.com%29&size=100": {
-      "at": "2026-12-17T12:03:42.748799+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abunchi.club%29&size=100": {
-      "at": "2026-12-17T12:03:54.099424+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abundledstraw.net%29&size=100": {
-      "at": "2026-12-17T12:04:05.491411+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abundlegrader.net%29&size=100": {
-      "at": "2026-12-17T12:04:16.835947+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abundlestofear.com%29&size=100": {
-      "at": "2026-12-17T12:04:28.238531+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abunnycompare.com%29&size=100": {
-      "at": "2026-12-17T12:04:39.670153+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aburgerprince.us%29&size=100": {
-      "at": "2026-12-17T12:04:51.030748+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abursttrack.net%29&size=100": {
-      "at": "2026-12-17T12:05:02.387576+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abushfrighten.com%29&size=100": {
-      "at": "2026-12-17T12:05:13.753308+00:00",
-      "status": 0
-    },
     "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Acalendariorosa.com%29&size=100": {
       "at": "2026-12-18T11:44:00.517713+00:00",
       "status": 0
