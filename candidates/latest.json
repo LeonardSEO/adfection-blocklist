@@ -1,12 +1,9 @@
 {
-  "candidate_count": 721,
+  "candidate_count": 740,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
-    "specific-assets",
     "dns:domain:edge-ly6iz04.feature-flag.platform.lucanet.cloud",
-    "dns:domain:www.commonclever.com",
-    "measure:domain:www.commonclever.com",
     "dns:domain:edge.tenants.auth0.com",
     "dns:domain:guardian.auth0.com",
     "measure:domain:guardian.auth0.com",
@@ -73,36 +70,34 @@
     "dns:domain:shamrock.compute.herokuapp.com",
     "dns:domain:spruce.compute.herokuapp.com",
     "dns:domain:willow.compute.herokuapp.com",
+    "dns:domain:www.commonclever.com",
     "dns:domain:auth.emag.bg",
-    "dns:domain:blog.mydsp.io",
-    "measure:domain:blog.mydsp.io",
     "dns:domain:medigitalapps.com",
-    "dns:domain:va02.ingress.herokuapp.com",
-    "measure:domain:va02.ingress.herokuapp.com",
-    "dns:domain:va03.ingress.herokuapp.com",
-    "measure:domain:va03.ingress.herokuapp.com",
     "dns:domain:www.volasim.com",
-    "dns:domain:mushroompalm.com",
-    "dns:domain:mydsp.io",
-    "measure:domain:mydsp.io",
-    "dns:domain:myipinfo.io",
-    "measure:domain:myipinfo.io",
-    "dns:domain:noas.adtimizer.co",
-    "dns:domain:noas.impchkdsp.com",
-    "dns:domain:noas.powerium.net",
-    "dns:domain:noas.trakking.co",
-    "dns:domain:notableexam.org",
-    "dns:domain:notionnowadays.com",
-    "dns:domain:nutralove.co",
-    "dns:domain:outdooutcome.com",
-    "dns:domain:pagead.trustlayersdk.com",
-    "dns:domain:parkourbus.com",
-    "dns:domain:patternperiod.com",
-    "dns:domain:penslice.com",
-    "dns:domain:pepperdominate.com",
-    "dns:domain:pickarest.com",
-    "dns:domain:plasticbells.com",
-    "dns:domain:powerium.net"
+    "dns:domain:prawnbasket.com",
+    "dns:domain:predictproper.com",
+    "dns:domain:pressaviation.com",
+    "dns:domain:profligatecensure.com",
+    "dns:domain:qa-noas.powerium.net",
+    "dns:domain:relevantech.com",
+    "measure:domain:relevantech.com",
+    "dns:domain:remindmewhere.app",
+    "dns:domain:rollstrech.com",
+    "dns:domain:romancedrum.com",
+    "dns:domain:sacrificeprincipal.net",
+    "dns:domain:salmonpride.net",
+    "dns:domain:scoreparade.com",
+    "dns:domain:selectedpazzle.com",
+    "dns:domain:server-ngrok.tracookiepixel.xyz",
+    "dns:domain:shareitwork.com",
+    "dns:domain:sharethere.net",
+    "dns:domain:signifyslight.com",
+    "dns:domain:sincereaccertain.com",
+    "dns:domain:spongefruit.com",
+    "dns:domain:stablesurface.com",
+    "dns:domain:strangegarden.org",
+    "dns:domain:stylebrakedown.com",
+    "dns:domain:suggestutterly.com"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -122,68 +117,20 @@
   },
   "errors": [
     {
-      "error": "ValueError",
-      "query": "dns:domain:1787646375424138-3100197338-119.mtrtb.com"
+      "error": "UrlscanCachePending",
+      "query": "specific-assets"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:ipinfo.myweb3id.io"
+      "query": "measure:domain:www.commonclever.com"
     },
     {
       "error": "ValueError",
-      "query": "measure:domain:edge-ly6iz04.feature-flag.platform.lucanet.cloud"
+      "query": "dns:domain:pqv2.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:gam-eu.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:infinoas.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:dtech.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:events-ui.discover-tech.io"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:events-ui.myweb3id.io"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:events.myweb3id.io"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:events.platc-tester.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:myweb3id.io"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:noas.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:platc-tester.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:ppv2.mtrtb.com"
+      "query": "measure:domain:remindmewhere.app"
     }
   ],
   "limits": {
@@ -192,10 +139,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-24T13:57:08.769435+00:00",
-  "pending_tasks": 163,
+  "observed_at": "2026-12-25T13:53:01.284193+00:00",
+  "pending_tasks": 190,
   "providers": {
-    "at": "2026-12-24T12:48:38.363186+00:00",
+    "at": "2026-12-25T12:39:24.956383+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -227,7 +174,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-24T12:48:23.930412+00:00",
+    "generated_at": "2026-12-25T12:39:08.753179+00:00",
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
@@ -251,10 +198,10 @@
   ],
   "queue_state": {
     "budget_deferred": 0,
-    "cooldown": 16,
+    "cooldown": 19,
     "next_run": 0,
     "stopped": 469,
-    "urlscan_waiting": 147
+    "urlscan_waiting": 171
   },
   "status": "partial"
 }
