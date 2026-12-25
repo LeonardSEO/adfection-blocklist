@@ -1,22 +1,6 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-12-18T11:41:34.724726+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "commonclever.com",
-          "observed_at": null
-        },
-        {
-          "name": "www.commonclever.com",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4",
-      "value": "dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4"
-    },
-    {
       "fetched_at": "2026-12-19T11:01:27.709139+00:00",
       "kind": "certificate",
       "names": [
@@ -355,12 +339,28 @@
       ],
       "url": "https://api.platform.censys.io/v3/global/asset/certificate/d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17",
       "value": "d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17"
+    },
+    {
+      "fetched_at": "2026-12-25T12:39:23.607661+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "commonclever.com",
+          "observed_at": null
+        },
+        {
+          "name": "www.commonclever.com",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4",
+      "value": "dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4"
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-24T12:48:23.930412+00:00",
+  "generated_at": "2026-12-25T12:39:08.753179+00:00",
   "provider_report": {
-    "at": "2026-12-24T12:48:38.363186+00:00",
+    "at": "2026-12-25T12:39:24.956383+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -404,289 +404,7 @@
     "remaining_daily_allowance": {},
     "status": "partial"
   },
-  "responses": {
-    "https://urlscan.io/api/v1/result/01a286bf-f34b-70f9-a3ce-45d387fa12ff/": {
-      "body": {
-        "data": {
-          "requests": []
-        },
-        "task": {
-          "time": "2026-12-18T01:24:23.902Z",
-          "visibility": "public"
-        }
-      },
-      "fetched_at": "2026-12-18T11:41:19.790202+00:00"
-    },
-    "https://urlscan.io/api/v1/result/01a286c0-72e1-7770-bc3f-f9b90ae8e80d/": {
-      "body": {
-        "data": {
-          "requests": []
-        },
-        "task": {
-          "time": "2026-12-18T01:24:55.675Z",
-          "visibility": "public"
-        }
-      },
-      "fetched_at": "2026-12-18T11:41:34.056130+00:00"
-    },
-    "https://urlscan.io/api/v1/result/01a286c0-7b41-7169-9e89-0e0dd59ae3c5/": {
-      "body": {
-        "data": {
-          "requests": []
-        },
-        "task": {
-          "time": "2026-12-18T01:25:14.448Z",
-          "visibility": "public"
-        }
-      },
-      "fetched_at": "2026-12-18T11:41:27.590982+00:00"
-    },
-    "https://urlscan.io/api/v1/result/01a286c0-8384-747d-8c32-7ed3ae011ea2/": {
-      "body": {
-        "data": {
-          "requests": []
-        },
-        "task": {
-          "time": "2026-12-18T01:25:02.456Z",
-          "visibility": "public"
-        }
-      },
-      "fetched_at": "2026-12-18T11:41:30.862620+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28filename%3A%22c_tracking_pixel_gdpr.js%22%29&size=20": {
-      "body": {
-        "results": [
-          {
-            "_id": "01a286bf-f34b-70f9-a3ce-45d387fa12ff",
-            "page": {
-              "domain": "myipinfo.io",
-              "ip": "34.193.39.90"
-            },
-            "task": {
-              "time": "2026-12-18T01:24:23.902Z",
-              "visibility": "public"
-            }
-          }
-        ]
-      },
-      "fetched_at": "2026-12-18T11:41:17.510804+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28filename%3A%22c_tracking_pixel_gdpr_enhanced.js%22%29&size=20": {
-      "body": {
-        "results": [
-          {
-            "_id": "01a286c0-7b41-7169-9e89-0e0dd59ae3c5",
-            "page": {
-              "domain": "www.discover-tech.io",
-              "ip": "172.66.3.8"
-            },
-            "task": {
-              "time": "2026-12-18T01:25:14.448Z",
-              "visibility": "public"
-            }
-          },
-          {
-            "_id": "01a286c0-8384-747d-8c32-7ed3ae011ea2",
-            "page": {
-              "domain": "www.discover-tech.io",
-              "ip": "172.66.3.8"
-            },
-            "task": {
-              "time": "2026-12-18T01:25:02.456Z",
-              "visibility": "public"
-            }
-          },
-          {
-            "_id": "01a286c0-72e1-7770-bc3f-f9b90ae8e80d",
-            "page": {
-              "domain": "www.discover-tech.io",
-              "ip": "162.159.143.12"
-            },
-            "task": {
-              "time": "2026-12-18T01:24:55.675Z",
-              "visibility": "public"
-            }
-          }
-        ]
-      },
-      "fetched_at": "2026-12-18T11:41:25.175085+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A1790180408009733-8822372887-52.ppv2.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:38:52.184639+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3A1790814041700313-3401190136-138.ppv2.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:38:59.129169+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aadmin.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:39:05.978306+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aads-impressions.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:39:12.808043+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aads-monitor.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:39:19.737406+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aadtimizer.co%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:39:26.532480+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aadv45.volasim.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:39:33.592617+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aadv50.volasim.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:39:40.525166+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aakedo.gg%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:39:47.525018+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aambiguouscommerce.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:39:54.674011+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aamir-back.tracookiepixel.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:40:02.264611+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aamir-front.tracookiepixel.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:40:10.134232+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aantperspective.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:40:17.030595+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aaperturebelt.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:40:23.930139+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abarnsecret.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:40:55.890148+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abaseagriculture.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:41:03.272915+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Abasicstraw.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:41:10.571768+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.discover-tech.io%29&size=100": {
-      "body": {
-        "results": [
-          {
-            "_id": "01a286c0-7b41-7169-9e89-0e0dd59ae3c5",
-            "page": {
-              "domain": "www.discover-tech.io",
-              "ip": "172.66.3.8"
-            },
-            "task": {
-              "time": "2026-12-18T01:25:14.448Z",
-              "visibility": "public"
-            }
-          },
-          {
-            "_id": "01a286c0-8384-747d-8c32-7ed3ae011ea2",
-            "page": {
-              "domain": "www.discover-tech.io",
-              "ip": "172.66.3.8"
-            },
-            "task": {
-              "time": "2026-12-18T01:25:02.456Z",
-              "visibility": "public"
-            }
-          },
-          {
-            "_id": "01a286c0-72e1-7770-bc3f-f9b90ae8e80d",
-            "page": {
-              "domain": "www.discover-tech.io",
-              "ip": "162.159.143.12"
-            },
-            "task": {
-              "time": "2026-12-18T01:24:55.675Z",
-              "visibility": "public"
-            }
-          }
-        ]
-      },
-      "fetched_at": "2026-12-18T11:38:13.821781+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:38:20.632279+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.myipinfo.io%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:38:27.824759+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.tracker.mtrtb.com%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:38:37.008909+00:00"
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Awww.tracookiepixel.xyz%29&size=100": {
-      "body": {
-        "results": []
-      },
-      "fetched_at": "2026-12-18T11:38:43.810941+00:00"
-    }
-  },
-  "search_failures": {
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aarcher.westeurope.cloudapp.azure.com%29&size=100": {
-      "at": "2026-12-18T11:40:35.537771+00:00",
-      "status": 0
-    },
-    "https://urlscan.io/api/v1/search/?q=task.visibility%3Apublic+AND+date%3A%3Enow-7d+AND+%28page.domain%3Aasknapkin.com%29&size=100": {
-      "at": "2026-12-18T11:40:46.986729+00:00",
-      "status": 0
-    }
-  },
+  "responses": {},
+  "search_failures": {},
   "version": 1
 }
