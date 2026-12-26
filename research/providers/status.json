@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T12:39:24.956383+00:00",
+  "at": "2026-12-26T11:57:41.364741+00:00",
   "blocked": {
     "urlscan": "http-401"
   },
@@ -33,7 +33,7 @@
   "queued_urlscan": {
     "adfection": {
       "cached": 0,
-      "reserved": 14
+      "reserved": 15
     },
     "pegasus": {
       "cached": 0,

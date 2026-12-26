@@ -1,18 +1,6 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-12-19T11:01:27.709139+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "adtimizer.co",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2",
-      "value": "4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2"
-    },
-    {
       "fetched_at": "2026-12-20T11:11:54.605447+00:00",
       "kind": "certificate",
       "names": [
@@ -355,12 +343,28 @@
       ],
       "url": "https://api.platform.censys.io/v3/global/asset/certificate/dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4",
       "value": "dfa8156e984203d29ab88f54f26d8e78a21ced2267d8d995777e5476255085d4"
+    },
+    {
+      "fetched_at": "2026-12-26T11:57:39.862928+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "cookiesurfer.com",
+          "observed_at": null
+        },
+        {
+          "name": "www.cookiesurfer.com",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/709fc5b67487905541cca7dd7e37cf055d15331dda03cb135a5fab5acb73b92f",
+      "value": "709fc5b67487905541cca7dd7e37cf055d15331dda03cb135a5fab5acb73b92f"
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-25T12:39:08.753179+00:00",
+  "generated_at": "2026-12-26T11:57:25.049326+00:00",
   "provider_report": {
-    "at": "2026-12-25T12:39:24.956383+00:00",
+    "at": "2026-12-26T11:57:41.364741+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -394,7 +398,7 @@
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
-        "reserved": 14
+        "reserved": 15
       },
       "pegasus": {
         "cached": 0,
