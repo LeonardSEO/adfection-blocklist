@@ -1,22 +1,6 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-12-20T11:11:54.605447+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "akedo.gg",
-          "observed_at": null
-        },
-        {
-          "name": "akedo.gg",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf",
-      "value": "f9053950817d1904fd4535f1539deb2e817505a1af0681075b872e7d8cdeeedf"
-    },
-    {
       "fetched_at": "2026-12-21T13:34:19.220220+00:00",
       "kind": "certificate",
       "names": [
@@ -359,12 +343,28 @@
       ],
       "url": "https://api.platform.censys.io/v3/global/asset/certificate/709fc5b67487905541cca7dd7e37cf055d15331dda03cb135a5fab5acb73b92f",
       "value": "709fc5b67487905541cca7dd7e37cf055d15331dda03cb135a5fab5acb73b92f"
+    },
+    {
+      "fetched_at": "2026-12-27T12:08:34.957995+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "discover-tech.io",
+          "observed_at": null
+        },
+        {
+          "name": "www.discover-tech.io",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/2fc84fc808e53964a20b88ccac60965dfaec18ac9298571f990979b750fe7069",
+      "value": "2fc84fc808e53964a20b88ccac60965dfaec18ac9298571f990979b750fe7069"
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-26T11:57:25.049326+00:00",
+  "generated_at": "2026-12-27T12:08:22.026543+00:00",
   "provider_report": {
-    "at": "2026-12-26T11:57:41.364741+00:00",
+    "at": "2026-12-27T12:08:36.226308+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -398,7 +398,7 @@
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
-        "reserved": 15
+        "reserved": 21
       },
       "pegasus": {
         "cached": 0,
