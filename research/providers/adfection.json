@@ -1,34 +1,6 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-12-21T13:34:19.220220+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "edge.tenants.auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "guardian.auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "webtask.auth0.com",
-          "observed_at": null
-        },
-        {
-          "name": "auth0.com",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2",
-      "value": "5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2"
-    },
-    {
       "fetched_at": "2026-12-22T12:59:12.308704+00:00",
       "kind": "certificate",
       "names": [
@@ -359,12 +331,24 @@
       ],
       "url": "https://api.platform.censys.io/v3/global/asset/certificate/2fc84fc808e53964a20b88ccac60965dfaec18ac9298571f990979b750fe7069",
       "value": "2fc84fc808e53964a20b88ccac60965dfaec18ac9298571f990979b750fe7069"
+    },
+    {
+      "fetched_at": "2026-12-28T14:52:38.428450+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "adtimizer.co",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2",
+      "value": "4fae694b4e0fd7537e36f5841676c31b3a775f32ca19fe78d940bcb7c8b58bb2"
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-27T12:08:22.026543+00:00",
+  "generated_at": "2026-12-28T14:52:22.659097+00:00",
   "provider_report": {
-    "at": "2026-12-27T12:08:36.226308+00:00",
+    "at": "2026-12-28T14:52:39.757484+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -398,7 +382,7 @@
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
-        "reserved": 21
+        "reserved": 38
       },
       "pegasus": {
         "cached": 0,
