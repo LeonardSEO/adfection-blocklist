@@ -1,8 +1,13 @@
 {
-  "candidate_count": 783,
+  "candidate_count": 792,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
+    "dns:domain:edge-ly6iz04.feature-flag.platform.lucanet.cloud",
+    "dns:domain:www.commonclever.com",
+    "measure:domain:www.commonclever.com",
+    "dns:domain:www.cookiesurfer.com",
+    "measure:domain:www.cookiesurfer.com",
     "dns:domain:abelia.compute.herokuapp.com",
     "dns:domain:acacia.compute.herokuapp.com",
     "dns:domain:agave.compute.herokuapp.com",
@@ -14,6 +19,7 @@
     "dns:domain:apple.compute.herokuapp.com",
     "dns:domain:ash.compute.herokuapp.com",
     "dns:domain:aster.compute.herokuapp.com",
+    "dns:domain:auth.emag.bg",
     "dns:domain:avocado.compute.herokuapp.com",
     "dns:domain:azalea.compute.herokuapp.com",
     "dns:domain:banyan.compute.herokuapp.com",
@@ -30,6 +36,7 @@
     "dns:domain:camellia.compute.herokuapp.com",
     "dns:domain:cherry.compute.herokuapp.com",
     "dns:domain:crocus.compute.herokuapp.com",
+    "dns:domain:edge.tenants.auth0.com",
     "dns:domain:eucalyptus.compute.herokuapp.com",
     "dns:domain:ficus.compute.herokuapp.com",
     "dns:domain:fuchsia.compute.herokuapp.com",
@@ -48,6 +55,7 @@
     "dns:domain:lilac.compute.herokuapp.com",
     "dns:domain:lotus.compute.herokuapp.com",
     "dns:domain:magnolia.compute.herokuapp.com",
+    "dns:domain:medigitalapps.com",
     "dns:domain:neem.compute.herokuapp.com",
     "dns:domain:oak.compute.herokuapp.com",
     "dns:domain:orchid.compute.herokuapp.com",
@@ -64,40 +72,32 @@
     "dns:domain:shamrock.compute.herokuapp.com",
     "dns:domain:spruce.compute.herokuapp.com",
     "dns:domain:willow.compute.herokuapp.com",
-    "dns:domain:edge-ly6iz04.feature-flag.platform.lucanet.cloud",
-    "dns:domain:www.commonclever.com",
-    "measure:domain:www.commonclever.com",
-    "dns:domain:www.cookiesurfer.com",
-    "measure:domain:www.cookiesurfer.com",
-    "dns:domain:auth.emag.bg",
-    "dns:domain:blog.mydsp.io",
-    "measure:domain:blog.mydsp.io",
-    "dns:domain:edge.tenants.auth0.com",
-    "dns:domain:guardian.auth0.com",
-    "measure:domain:guardian.auth0.com",
-    "dns:domain:medigitalapps.com",
-    "dns:domain:va02.ingress.herokuapp.com",
-    "measure:domain:va02.ingress.herokuapp.com",
-    "dns:domain:va03.ingress.herokuapp.com",
-    "measure:domain:va03.ingress.herokuapp.com",
-    "dns:domain:webtask.auth0.com",
-    "measure:domain:webtask.auth0.com",
     "dns:domain:www.volasim.com",
-    "dns:domain:blockroster.net",
-    "dns:domain:bondmuscle.com",
-    "dns:domain:bronzemonth.com",
-    "dns:domain:browniebell.com",
-    "dns:domain:bypassbirch.com",
-    "dns:domain:bypasscalculate.com",
-    "dns:domain:bypasscommerce.com",
-    "dns:domain:calmbase.org",
-    "dns:domain:cartoondrop.net",
-    "dns:domain:chickenstrawberry.com",
-    "dns:domain:breadgroomer.com",
-    "dns:domain:citecivilization.com",
-    "dns:domain:closetmeat.com",
-    "dns:domain:commonclever.com",
-    "measure:domain:commonclever.com"
+    "dns:domain:concretebottle.com",
+    "dns:domain:conquerconfess.com",
+    "dns:domain:containsnow.com",
+    "dns:domain:contradictionblindness.com",
+    "dns:domain:controlium.net",
+    "dns:domain:convincechaotic.com",
+    "dns:domain:cookie-sync.xyz",
+    "dns:domain:cookiesurfer.com",
+    "measure:domain:cookiesurfer.com",
+    "dns:domain:cooperatedisinfect.net",
+    "dns:domain:cottonbread.com",
+    "dns:domain:cranberrybear.com",
+    "dns:domain:cropcritique.com",
+    "dns:domain:crossoverdue.com",
+    "dns:domain:d147nolwbekx2b.cloudfront.net",
+    "dns:domain:d19oo8r6k9oumb.cloudfront.net",
+    "dns:domain:d1fcoizt7mje85.cloudfront.net",
+    "dns:domain:d1fzw0miu1r9rc.cloudfront.net",
+    "dns:domain:d1x4e580sn23dn.cloudfront.net",
+    "dns:domain:d23625plpxg1yn.cloudfront.net",
+    "dns:domain:d2epnp0vokbtl7.cloudfront.net",
+    "dns:domain:d2f4zpg1mgzwov.cloudfront.net",
+    "dns:domain:d39619tdxn6mhj.cloudfront.net",
+    "dns:domain:d8lmy5wyiokrq.cloudfront.net",
+    "dns:domain:damageconsider.com"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -122,87 +122,43 @@
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:bt.myweb3id.io"
+      "query": "dns:domain:pqv2.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:bt.platc-tester.com"
+      "query": "dns:domain:sun.cn.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:checkmyimp.com"
+      "query": "dns:domain:tracker-eu.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:cn.admin.mtrtb.com"
+      "query": "dns:domain:tracker.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:cn.creatives.mtrtb.com"
+      "query": "dns:domain:viewa.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:cn.druid.mtrtb.com"
+      "query": "dns:domain:viewp.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:cn.k8s.dashboard.mtrtb.com"
+      "query": "dns:domain:vpn.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:cn.mtrtb.com"
+      "query": "dns:domain:www.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:cn.tracker.mtrtb.com"
+      "query": "measure:domain:www.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:cn.turnilo.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:myweb3id.io"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:noas.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:platc-tester.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:ppv2.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:1790180408009733-8822372887-52.ppv2.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:1790814041700313-3401190136-138.ppv2.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:admin.mtrtb.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:ads-impressions.com"
-    },
-    {
-      "error": "ValueError",
-      "query": "dns:domain:ads-monitor.xyz"
+      "query": "dns:domain:www.tracker.mtrtb.com"
     }
   ],
   "limits": {
@@ -211,10 +167,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-28T16:45:13.415241+00:00",
-  "pending_tasks": 236,
+  "observed_at": "2026-12-29T15:04:38.851700+00:00",
+  "pending_tasks": 226,
   "providers": {
-    "at": "2026-12-28T14:52:39.757484+00:00",
+    "at": "2026-12-29T13:59:35.373448+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -246,7 +202,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-28T14:52:22.659097+00:00",
+    "generated_at": "2026-12-29T13:59:19.882110+00:00",
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
@@ -270,9 +226,9 @@
   ],
   "queue_state": {
     "budget_deferred": 0,
-    "cooldown": 25,
+    "cooldown": 15,
     "next_run": 0,
-    "stopped": 484,
+    "stopped": 494,
     "urlscan_waiting": 211
   },
   "status": "partial"
