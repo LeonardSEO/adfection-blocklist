@@ -1,18 +1,6 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-12-23T12:42:34.145120+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "edge-ly6iz04.feature-flag.platform.lucanet.cloud",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/b9e8b9d23f675bd3f09139057a85c72ff3982604458547d7a6f8578517befb75",
-      "value": "b9e8b9d23f675bd3f09139057a85c72ff3982604458547d7a6f8578517befb75"
-    },
-    {
       "fetched_at": "2026-12-24T12:48:37.057457+00:00",
       "kind": "certificate",
       "names": [
@@ -103,12 +91,40 @@
       ],
       "url": "https://api.platform.censys.io/v3/global/asset/certificate/3e1216ae3d05b5a9898c70f1fbfb6b0f73b8fed412c5a6ac1b7908cd4c7ba193",
       "value": "3e1216ae3d05b5a9898c70f1fbfb6b0f73b8fed412c5a6ac1b7908cd4c7ba193"
+    },
+    {
+      "fetched_at": "2026-12-30T13:11:58.392807+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "auth0.com",
+          "observed_at": null
+        },
+        {
+          "name": "edge.tenants.auth0.com",
+          "observed_at": null
+        },
+        {
+          "name": "guardian.auth0.com",
+          "observed_at": null
+        },
+        {
+          "name": "webtask.auth0.com",
+          "observed_at": null
+        },
+        {
+          "name": "auth0.com",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2",
+      "value": "5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2"
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-29T13:59:19.882110+00:00",
+  "generated_at": "2026-12-30T13:11:41.549416+00:00",
   "provider_report": {
-    "at": "2026-12-29T13:59:35.373448+00:00",
+    "at": "2026-12-30T13:11:59.773815+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
