@@ -1,13 +1,23 @@
 {
-  "candidate_count": 792,
+  "candidate_count": 801,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
-    "dns:domain:edge-ly6iz04.feature-flag.platform.lucanet.cloud",
+    "dns:domain:guardian.auth0.com",
+    "measure:domain:guardian.auth0.com",
+    "dns:domain:webtask.auth0.com",
+    "measure:domain:webtask.auth0.com",
+    "dns:domain:blog.mydsp.io",
+    "measure:domain:blog.mydsp.io",
+    "dns:domain:va02.ingress.herokuapp.com",
+    "measure:domain:va02.ingress.herokuapp.com",
+    "dns:domain:va03.ingress.herokuapp.com",
+    "measure:domain:va03.ingress.herokuapp.com",
     "dns:domain:www.commonclever.com",
     "measure:domain:www.commonclever.com",
     "dns:domain:www.cookiesurfer.com",
     "measure:domain:www.cookiesurfer.com",
+    "dns:domain:edge.tenants.auth0.com",
     "dns:domain:abelia.compute.herokuapp.com",
     "dns:domain:acacia.compute.herokuapp.com",
     "dns:domain:agave.compute.herokuapp.com",
@@ -36,7 +46,7 @@
     "dns:domain:camellia.compute.herokuapp.com",
     "dns:domain:cherry.compute.herokuapp.com",
     "dns:domain:crocus.compute.herokuapp.com",
-    "dns:domain:edge.tenants.auth0.com",
+    "dns:domain:edge-ly6iz04.feature-flag.platform.lucanet.cloud",
     "dns:domain:eucalyptus.compute.herokuapp.com",
     "dns:domain:ficus.compute.herokuapp.com",
     "dns:domain:fuchsia.compute.herokuapp.com",
@@ -73,31 +83,31 @@
     "dns:domain:spruce.compute.herokuapp.com",
     "dns:domain:willow.compute.herokuapp.com",
     "dns:domain:www.volasim.com",
-    "dns:domain:concretebottle.com",
-    "dns:domain:conquerconfess.com",
-    "dns:domain:containsnow.com",
-    "dns:domain:contradictionblindness.com",
-    "dns:domain:controlium.net",
-    "dns:domain:convincechaotic.com",
-    "dns:domain:cookie-sync.xyz",
-    "dns:domain:cookiesurfer.com",
-    "measure:domain:cookiesurfer.com",
-    "dns:domain:cooperatedisinfect.net",
-    "dns:domain:cottonbread.com",
-    "dns:domain:cranberrybear.com",
-    "dns:domain:cropcritique.com",
-    "dns:domain:crossoverdue.com",
-    "dns:domain:d147nolwbekx2b.cloudfront.net",
-    "dns:domain:d19oo8r6k9oumb.cloudfront.net",
-    "dns:domain:d1fcoizt7mje85.cloudfront.net",
-    "dns:domain:d1fzw0miu1r9rc.cloudfront.net",
-    "dns:domain:d1x4e580sn23dn.cloudfront.net",
-    "dns:domain:d23625plpxg1yn.cloudfront.net",
-    "dns:domain:d2epnp0vokbtl7.cloudfront.net",
-    "dns:domain:d2f4zpg1mgzwov.cloudfront.net",
-    "dns:domain:d39619tdxn6mhj.cloudfront.net",
-    "dns:domain:d8lmy5wyiokrq.cloudfront.net",
-    "dns:domain:damageconsider.com"
+    "dns:domain:dcv2rnj2ograe.cloudfront.net",
+    "dns:domain:deardrill.com",
+    "dns:domain:dediccatedconsideration.com",
+    "dns:domain:deducedefend.com",
+    "dns:domain:deliverconcern.net",
+    "dns:domain:densefoot.com",
+    "dns:domain:desireeclipse.com",
+    "dns:domain:detaincharity.net",
+    "dns:domain:deterdiffusion.com",
+    "dns:domain:devotionbelief.com",
+    "dns:domain:discover-tech.io",
+    "measure:domain:discover-tech.io",
+    "dns:domain:discovertech-alb-100966113.us-east-1.elb.amazonaws.com",
+    "dns:domain:discovertech.us.auth0.com",
+    "measure:domain:discovertech.us.auth0.com",
+    "dns:domain:distractionfar.com",
+    "dns:domain:drivesplash.com",
+    "dns:domain:drummerjourney.com",
+    "dns:domain:dtech.adtimizer.co",
+    "dns:domain:dtech.adtimizer.com",
+    "dns:domain:dumplingbell.com",
+    "measure:domain:dumplingbell.com",
+    "dns:domain:electric-prime.com",
+    "dns:domain:elifluousscintillam.com",
+    "dns:domain:eminententwine.com"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -122,43 +132,47 @@
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:pqv2.mtrtb.com"
+      "query": "dns:domain:bt.myweb3id.io"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:sun.cn.mtrtb.com"
+      "query": "dns:domain:bt.platc-tester.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:tracker-eu.mtrtb.com"
+      "query": "dns:domain:checkmyimp.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:tracker.mtrtb.com"
+      "query": "dns:domain:cn.admin.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:viewa.mtrtb.com"
+      "query": "dns:domain:cn.creatives.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:viewp.mtrtb.com"
+      "query": "dns:domain:cn.druid.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:vpn.mtrtb.com"
+      "query": "dns:domain:cn.k8s.dashboard.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:www.mtrtb.com"
+      "query": "dns:domain:cn.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "measure:domain:www.mtrtb.com"
+      "query": "dns:domain:cn.tracker.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:www.tracker.mtrtb.com"
+      "query": "dns:domain:cn.turnilo.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "dns:domain:druid.mtrtb.com"
     }
   ],
   "limits": {
@@ -167,10 +181,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-29T15:04:38.851700+00:00",
-  "pending_tasks": 226,
+  "observed_at": "2026-12-30T14:24:13.928191+00:00",
+  "pending_tasks": 227,
   "providers": {
-    "at": "2026-12-29T13:59:35.373448+00:00",
+    "at": "2026-12-30T13:11:59.773815+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -202,7 +216,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-29T13:59:19.882110+00:00",
+    "generated_at": "2026-12-30T13:11:41.549416+00:00",
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
@@ -226,7 +240,7 @@
   ],
   "queue_state": {
     "budget_deferred": 0,
-    "cooldown": 15,
+    "cooldown": 16,
     "next_run": 0,
     "stopped": 494,
     "urlscan_waiting": 211
