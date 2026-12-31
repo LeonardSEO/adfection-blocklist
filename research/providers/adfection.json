@@ -1,22 +1,6 @@
 {
   "censys": [
     {
-      "fetched_at": "2026-12-24T12:48:37.057457+00:00",
-      "kind": "certificate",
-      "names": [
-        {
-          "name": "mydsp.io",
-          "observed_at": null
-        },
-        {
-          "name": "mydsp.io",
-          "observed_at": null
-        }
-      ],
-      "url": "https://api.platform.censys.io/v3/global/asset/certificate/d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17",
-      "value": "d9d89168274bad0679bc5d2169cdb2290f1a6008637eec632b0f5a874393ad17"
-    },
-    {
       "fetched_at": "2026-12-25T12:39:23.607661+00:00",
       "kind": "certificate",
       "names": [
@@ -119,12 +103,268 @@
       ],
       "url": "https://api.platform.censys.io/v3/global/asset/certificate/5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2",
       "value": "5b1c1effbb135082ae84f394a75297a2ba22263b92aa5df3a9424a750e392ab2"
+    },
+    {
+      "fetched_at": "2026-12-31T13:29:51.592027+00:00",
+      "kind": "certificate",
+      "names": [
+        {
+          "name": "abelia.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "acacia.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "agave.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "alder.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "aloe.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "amaryllis.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "anemone.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "anise.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "apple.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "ash.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "aster.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "avocado.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "azalea.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "banyan.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "baobab.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "barberry.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "barley.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "basil.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "bayberry.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "beet.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "begonia.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "birch.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "borage.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "bougainvillea.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "camellia.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "cherry.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "crocus.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "eucalyptus.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "ficus.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "fuchsia.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "geranium.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "ginger.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "gingko.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "heather.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "hibiscus.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "holly.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "honeysuckle.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "hydrangea.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "iris.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "ivy.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "jacaranda.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "lavender.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "lilac.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "lotus.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "magnolia.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "neem.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "oak.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "orchid.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "pear.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "peony.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "pine.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "plum.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "plumeria.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "primrose.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "redbud.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "redwood.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "rhododendron.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "rose.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "shamrock.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "spruce.compute.herokuapp.com",
+          "observed_at": null
+        },
+        {
+          "name": "willow.compute.herokuapp.com",
+          "observed_at": null
+        }
+      ],
+      "url": "https://api.platform.censys.io/v3/global/asset/certificate/1b6281bc53f13e9796d10a5eb64f43f098ac612ce29ffcecf2a7bb698781137a",
+      "value": "1b6281bc53f13e9796d10a5eb64f43f098ac612ce29ffcecf2a7bb698781137a"
     }
   ],
   "disabled": [],
-  "generated_at": "2026-12-30T13:11:41.549416+00:00",
+  "generated_at": "2026-12-31T13:29:36.444471+00:00",
   "provider_report": {
-    "at": "2026-12-30T13:11:59.773815+00:00",
+    "at": "2026-12-31T13:29:52.915691+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
