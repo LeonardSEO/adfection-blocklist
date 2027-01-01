@@ -1,10 +1,8 @@
 {
-  "candidate_count": 805,
+  "candidate_count": 817,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
-    "dns:domain:www.commonclever.com",
-    "measure:domain:www.commonclever.com",
     "dns:domain:www.cookiesurfer.com",
     "measure:domain:www.cookiesurfer.com",
     "dns:domain:edge.tenants.auth0.com",
@@ -82,27 +80,34 @@
     "measure:domain:va02.ingress.herokuapp.com",
     "dns:domain:va03.ingress.herokuapp.com",
     "measure:domain:va03.ingress.herokuapp.com",
+    "dns:domain:www.commonclever.com",
+    "measure:domain:www.commonclever.com",
     "dns:domain:www.volasim.com",
-    "dns:domain:globaldatapoints.com",
-    "dns:domain:goatsandals.com",
-    "dns:domain:golfconcert.com",
-    "dns:domain:groundbreakinginitative.com",
-    "dns:domain:guitarcalculate.com",
-    "dns:domain:hostilefauna.com",
-    "dns:domain:icecreamtester.com",
-    "measure:domain:icecreamtester.com",
-    "dns:domain:imp.powerium.net",
-    "dns:domain:enjoymultiplecats.com",
-    "dns:domain:events-ui.discover-tech.io",
-    "dns:domain:exhibitexpanse.com",
-    "dns:domain:fallaciousessential.net",
-    "dns:domain:fearevolve.com",
-    "dns:domain:fileswaper.com",
-    "dns:domain:finalsalami.com",
-    "dns:domain:flexibleelevator.com",
-    "dns:domain:foamdirection.com",
-    "dns:domain:forecastgarden.com",
-    "dns:domain:front-ngrok.tracookiepixel.xyz"
+    "dns:domain:infoanalytics.live",
+    "dns:domain:insightenterprisells.com",
+    "dns:domain:isolatelecture.com",
+    "dns:domain:jellybat.net",
+    "measure:domain:jellybat.net",
+    "dns:domain:jobmarcher.com",
+    "dns:domain:journeyjest.net",
+    "dns:domain:js.cookie-sync.xyz",
+    "dns:domain:js.tracookiepixel.xyz",
+    "dns:domain:kartingrumble.com",
+    "dns:domain:keyadapter.com",
+    "dns:domain:labyrinthextravagance.org",
+    "dns:domain:leafconfuse.net",
+    "dns:domain:lessonhandle.com",
+    "dns:domain:logger.controlium.net",
+    "dns:domain:mushroompalm.com",
+    "dns:domain:mydsp.io",
+    "measure:domain:mydsp.io",
+    "dns:domain:myipinfo.io",
+    "measure:domain:myipinfo.io",
+    "dns:domain:logger.powerium.net",
+    "dns:domain:macrodrop.net",
+    "dns:domain:macromint.net",
+    "dns:domain:maturitygenesis.com",
+    "dns:domain:measurecabin.com"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -127,27 +132,43 @@
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:druid.mtrtb.com"
+      "query": "dns:domain:bt.myweb3id.io"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:1790180408009733-8822372887-52.ppv2.mtrtb.com"
+      "query": "dns:domain:bt.platc-tester.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:1790814041700313-3401190136-138.ppv2.mtrtb.com"
+      "query": "dns:domain:checkmyimp.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:admin.mtrtb.com"
+      "query": "dns:domain:cn.admin.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:ads-impressions.com"
+      "query": "dns:domain:cn.creatives.mtrtb.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:ads-monitor.xyz"
+      "query": "dns:domain:cn.druid.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "dns:domain:cn.k8s.dashboard.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "dns:domain:cn.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "dns:domain:cn.tracker.mtrtb.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "dns:domain:cn.turnilo.mtrtb.com"
     }
   ],
   "limits": {
@@ -156,10 +177,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-31T14:36:44.353831+00:00",
-  "pending_tasks": 222,
+  "observed_at": "2027-01-01T15:00:02.892667+00:00",
+  "pending_tasks": 212,
   "providers": {
-    "at": "2026-12-31T13:29:52.915691+00:00",
+    "at": "2027-01-01T13:58:27.086948+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -191,7 +212,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-31T13:29:36.444471+00:00",
+    "generated_at": "2027-01-01T13:58:09.864660+00:00",
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
@@ -215,9 +236,9 @@
   ],
   "queue_state": {
     "budget_deferred": 0,
-    "cooldown": 11,
+    "cooldown": 1,
     "next_run": 0,
-    "stopped": 499,
+    "stopped": 509,
     "urlscan_waiting": 211
   },
   "status": "partial"
